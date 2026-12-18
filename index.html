@@ -583,6 +583,27 @@ h2.title { font-size: 24px; font-weight: 900; margin: 6px 0 12px; }
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
   .node.current::before { display: none; }
 }
+
+/* ---- new-word intro cards ---- */
+.intro { display: flex; flex-direction: column; gap: 10px; }
+.intro-card {
+  --gc: var(--blue); border: 2px solid var(--line); border-bottom-width: 5px; border-radius: 22px; background: var(--card);
+  padding: 22px 16px 18px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; margin-top: 6px;
+}
+.intro-card.g-der { --gc: #1f8fe0; } .intro-card.g-die { --gc: #e5484d; } .intro-card.g-das { --gc: #2bb673; }
+.intro-card .ie { font-size: 76px; line-height: 1.1; }
+.intro-de {
+  font: inherit; font-size: 30px; font-weight: 900; color: var(--gc); background: none; border: 0; padding: 6px 10px; min-height: 48px;
+  display: inline-flex; align-items: center; gap: 10px; border-radius: 14px; cursor: pointer;
+}
+.intro-de:active { background: var(--bg2); }
+.intro-de .spk { width: 28px; height: 28px; flex: none; }
+.intro-de .spk svg { width: 28px; height: 28px; }
+.intro-card .ipa { color: var(--muted); font-size: 16px; }
+.intro-card .pl { font-size: 16px; }
+.intro-card .tr { font-size: 19px; font-weight: 700; display: flex; flex-direction: column; gap: 2px; margin-top: 4px; }
+.intro-card .gtag { margin-top: 6px; font-size: 13px; font-weight: 800; color: #fff; background: var(--gc); padding: 3px 12px; border-radius: 10px; }
+.intro-tip { font-size: 14px; margin: 4px 0 0; }
 </style>
 </head>
 <body>
@@ -732,6 +753,7 @@ var I = {
   book: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 4.5C4 3.7 4.7 3 5.5 3H11v16H5.5c-.8 0-1.5.5-1.5 1.2zM20 4.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5c.8 0 1.5.5 1.5 1.2z"/></svg>',
   trophy: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 3h10v2h3v3a4 4 0 0 1-4 4h-.3A5 5 0 0 1 13 14.9V18h3v3H8v-3h3v-3.1A5 5 0 0 1 8.3 12H8a4 4 0 0 1-4-4V5h3zm0 4H6v1a2 2 0 0 0 1 1.7zm10 0v2.7A2 2 0 0 0 18 8V7z"/></svg>',
   dumbbell: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 10h2V7h3v10H4v-3H2zm20 0h-2V7h-3v10h3v-3h2zM8 11h8v2H8z"/></svg>',
+  crown: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 7l4.5 4L12 4l4.5 7L21 7l-2 11H5zM5 19.5h14V21H5z"/></svg>',
   lock: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 10V8a5 5 0 0 1 10 0v2h1a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zm2 0h6V8a3 3 0 0 0-6 0z"/></svg>',
   check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
   x: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',
@@ -1025,6 +1047,7 @@ function buildCourse(secs, loaded) {
         enF.forEach(function (x) { if (typeof x === "string") addLex(LEX.en, x); });
       });
     });
+    addRepetition(unit);
     sec.units.push(unit);
   });
   COURSE.sections = COURSE.sections.filter(function (s) { return s.units.length; });
@@ -1039,15 +1062,23 @@ function buildCourse(secs, loaded) {
 
 /* --------------------------- course model --------------------------- */
 function isDone(l) { return !!(state.done[l.id] || state.skipped[l.unit.id]); }
+/* lessons left behind (e.g. repetition nodes added after the learner went further) stay open, not blocking */
+function maxDoneIndex() {
+  var m = -1;
+  for (var i = 0; i < COURSE.lessons.length; i++) if (state.done[COURSE.lessons[i].id]) m = i;
+  return m;
+}
 function currentLesson() {
-  for (var i = 0; i < COURSE.lessons.length; i++) if (!isDone(COURSE.lessons[i])) return COURSE.lessons[i];
+  var m = maxDoneIndex();
+  for (var i = 0; i < COURSE.lessons.length; i++) if (!isDone(COURSE.lessons[i]) && i > m) return COURSE.lessons[i];
   return null;
 }
 function lessonState(l) {
   if (state.done[l.id]) return "done";
   if (state.skipped[l.unit.id]) return "passed";
   var c = currentLesson();
-  return c === l ? "current" : "locked";
+  if (c === l) return "current";
+  return l.index < maxDoneIndex() ? "open" : "locked";
 }
 function unitStarted(u) { return u.lessons.some(function (l) { return isDone(l); }) || currentLesson() && currentLesson().unit === u; }
 function unitComplete(u) { return u.lessons.every(isDone); }
@@ -1275,7 +1306,7 @@ function openGuide(unit) {
 
 /* ------------------------------ path ------------------------------ */
 var ZIG = [0, 1, 2, 1, 0, -1, -2, -1];
-function nodeIcon(l) { return l.kind === "story" ? I.book : l.kind === "review" ? I.trophy : I.star; }
+function nodeIcon(l) { return l.kind === "story" ? I.book : l.kind === "review" ? I.trophy : l.kind === "drill" ? (l.mastery ? I.crown : I.dumbbell) : I.star; }
 function renderPath(v, opts) {
   if (!COURSE.units.length) {
     v.innerHTML = '<div class="empty-msg"><div style="font-size:56px">📦</div>Aucune unité n\'a pu être chargée pour le moment.<br>Réessaie un peu plus tard.</div>';
@@ -1349,12 +1380,14 @@ function onNodeTap(lessonId) {
   var l = COURSE.lessonById[lessonId]; if (!l) return;
   var st = lessonState(l);
   var u = l.unit;
-  var kindLabel = l.kind === "story" ? "Histoire" : l.kind === "review" ? "Révision" : "Leçon";
+  var kindLabel = l.kind === "story" ? "Histoire" : l.kind === "review" ? "Révision" : l.kind === "drill" ? (l.mastery ? "Maîtrise" : "Répétition") : "Leçon";
   var head = '<div class="center" style="color:' + esc(u.section.color) + ';font-weight:900;font-size:13px;text-transform:uppercase;letter-spacing:.8px">' +
     esc(u.title) + "</div><h3 class=\"center\">" + esc(l.title || kindLabel) + '</h3><p class="center muted">' + kindLabel + " " + (l.pos + 1) + " sur " + u.lessons.length +
-    (l.exercises.length ? " · " + l.exercises.length + " exercices" : "") + "</p>";
+    (l.kind === "drill" ? " · environ 15 exercices" : l.exercises.length ? " · " + l.exercises.length + " exercices" : "") + "</p>" +
+    (l.kind === "drill" ? '<p class="center muted" style="margin-top:0">' + (l.mastery ? "Tous les mots de l'unité, en priorité ceux que tu connais le moins." : "Pour bien retenir : " + esc(l.focus.slice(0, 6).map(function (w) { return w.de; }).join(", ")) + (l.focus.length > 6 ? "…" : "")) + "</p>" :
+     l.newWords && l.newWords.length && !state.done[l.id] ? '<p class="center muted" style="margin-top:0">✨ ' + l.newWords.length + " nouveaux mots</p>" : "");
   var btns = "";
-  if (st === "current") btns = '<button class="btn" data-start>Commencer · +' + xpBase(l) + " XP</button>";
+  if (st === "current" || st === "open") btns = '<button class="btn" data-start>Commencer · +' + xpBase(l) + " XP</button>";
   else if (st === "done" || st === "passed") btns = '<button class="btn gold" data-start>' + (st === "done" ? "Revoir" : "Faire") + " · +" + xpBase(l) + " XP</button>";
   else btns = '<p class="center muted" style="margin:0">🔒 Termine les leçons précédentes pour débloquer celle-ci.</p>' +
     (u.index > (currentLesson() ? currentLesson().unit.index : 0) ? '<div class="btns"><button class="btn ghost" data-skipu>🔑 Tester pour sauter ici</button></div>' : "");
@@ -1375,8 +1408,9 @@ var S = null; /* the running session */
 function startLesson(l) {
   refillHearts();
   if (state.hearts <= 0) { outOfHearts(false); return; }
-  var items = l.exercises.map(function (ex, i) { return { ex: ex, unit: l.unit, key: l.id + "#" + i }; });
-  runSession({ kind: "lesson", lesson: l, items: items, useHearts: true, requeue: true, story: l.story });
+  var items = l.kind === "drill" ? genDrill(l) : l.exercises.map(function (ex, i) { return { ex: ex, unit: l.unit, key: l.id + "#" + i }; });
+  if (!items.length) { toast("Pas assez de mots pour cette répétition."); return; }
+  runSession({ kind: "lesson", lesson: l, items: items, useHearts: true, requeue: true, story: l.story, intro: introItems(l) });
 }
 
 function outOfHearts(inLesson) {
@@ -1417,7 +1451,8 @@ function runSession(o) {
   if (rr) rr.addEventListener("click", safe(function () { showStorySheet(S.story); }));
   $("#mainBtn").addEventListener("click", safe(onMain));
   updateBar();
-  if (o.story) showStory(); else nextItem();
+  S.intro = (o.intro || []).slice(); S.introTotal = S.intro.length;
+  if (S.intro.length) nextIntro(); else if (o.story) showStory(); else nextItem();
 }
 function closeSession() {
   if (S && S.root && S.root.parentNode) S.root.remove();
@@ -1465,6 +1500,11 @@ function onMain() {
   if (S.phase === "answer") doCheck();
   else if (S.phase === "feedback") afterFeedback();
   else if (S.phase === "story") storyStep();
+  else if (S.phase === "intro") { if (S.intro.length) nextIntro(); else if (S.story) showStory(); else nextItem(); }
+}
+function nextIntro() {
+  var it = S.intro.shift();
+  showIntro(it, S.introTotal - S.intro.length, S.introTotal);
 }
 
 /* ---- story intro ---- */
@@ -1642,10 +1682,10 @@ function finishSession() {
     if (perfect) state.stats.perfect++;
     if (l.kind === "story") state.stats.stories++;
     var text = l.exercises.map(exText).join(" ") + (l.story ? " " + norm(l.story.lines.map(function (x) { return x.de; }).join(" ")) + " " : "");
-    var ws = wordsIn(l.unit, text);
+    var ws = l.kind === "drill" ? l.pool.map(function (w) { return w.de; }) : wordsIn(l.unit, text).concat((l.newWords || []).map(function (w) { return w.de; }));
     if (l.pos === l.unit.lessons.length - 1 || unitComplete(l.unit)) ws = l.unit.vocab.map(function (w) { return w.de; });
     ws.forEach(learnWord);
-    title = l.kind === "story" ? "Histoire terminée !" : "Leçon terminée !";
+    title = l.kind === "story" ? "Histoire terminée !" : l.kind === "drill" ? (l.mastery ? "Unité maîtrisée !" : "Répétition terminée !") : "Leçon terminée !";
     sub = perfect ? "Sans aucune faute, impressionnant ! (+5 XP bonus)" : firstTime ? "Une leçon de plus sur ton chemin." : "Bonne révision !";
     emoji = l.kind === "story" ? "📖" : perfect ? "🌟" : "🏆";
     if (firstTime && unitComplete(l.unit)) { sub = "Unité « " + l.unit.title + " » terminée ! 🎉"; emoji = "🥇"; }
@@ -2109,7 +2149,7 @@ function startPractice(opts) {
       items.push({ ex: l.exercises[+k.split("#")[1]], unit: l.unit, key: k, fromMissed: true });
     });
     /* random exercises from completed lessons (non-story) */
-    var doneL = COURSE.lessons.filter(function (l) { return state.done[l.id] && l.kind !== "story"; });
+    var doneL = COURSE.lessons.filter(function (l) { return state.done[l.id] && l.kind !== "story" && l.exercises.length; });
     if (doneL.length && items.length < 4) {
       for (var t = 0; t < 3; t++) {
         var l = doneL[Math.floor(Math.random() * doneL.length)];
@@ -2515,6 +2555,213 @@ function boot() {
   } catch (e) { start({}); }
 }
 if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot); else boot();
+
+/* ------------------- repetition: new words + drill lessons ------------------- */
+/*
+ * Each unit is reorganised so that its vocabulary is spread over its lessons:
+ *   Leçon 1 → Répétition 1 → Leçon 2 → Répétition 2 → Leçon 3 → Répétition 3 → Histoire → Révision → Maîtrise
+ * - Every content lesson owns a set of "new words" (shown as intro cards the first time).
+ * - Répétition N drills the words of lesson N (focus) + earlier words of the unit.
+ * - Maîtrise drills every word of the unit, production-heavy.
+ * Drill exercises are generated when the lesson starts, weighted by word strength.
+ */
+function addRepetition(unit) {
+  var content = unit.lessons.filter(function (l) { return l.kind === "lesson"; });
+  if (!content.length || unit.vocab.length < 4) return;
+  var assigned = {};
+  var cap = Math.ceil(unit.vocab.length / content.length) + 2;
+  var overflow = [];
+  content.forEach(function (l) {
+    var found = wordsIn(unit, l.exercises.map(exText).join(" "));
+    l.newWords = overflow.splice(0, cap);
+    unit.vocab.forEach(function (w) {
+      if (assigned[w.de] || found.indexOf(w.de) === -1) return;
+      assigned[w.de] = 1;
+      if (l.newWords.length < cap) l.newWords.push(w); else overflow.push(w);
+    });
+  });
+  unit.vocab.forEach(function (w) { if (!assigned[w.de]) { assigned[w.de] = 1; overflow.push(w); } });
+  /* words never seen in lesson exercises: give them to the lessons with fewest words */
+  overflow.forEach(function (w) {
+    var t = content.slice().sort(function (a, b) { return a.newWords.length - b.newWords.length; })[0];
+    t.newWords.push(w);
+  });
+  var out = [], cum = [];
+  unit.lessons.forEach(function (l) {
+    out.push(l);
+    if (l.kind !== "lesson") return;
+    var n = content.indexOf(l) + 1;
+    cum = cum.concat(l.newWords);
+    out.push(mkDrill(unit, unit.id + "-r" + n, "Répétition " + n, l.newWords, cum.slice(), false));
+  });
+  out.push(mkDrill(unit, unit.id + "-m", "Maîtrise de l'unité", unit.vocab.slice(), unit.vocab.slice(), true));
+  unit.lessons = out;
+}
+function mkDrill(unit, id, title, focus, pool, mastery) {
+  var d = { id: id, title: title, kind: "drill", mastery: !!mastery, exercises: [], story: null, unit: unit, focus: focus, pool: pool };
+  COURSE.lessonById[id] = d;
+  return d;
+}
+
+/* ---- intro cards ("Nouveau mot") ---- */
+function genderOf(de) {
+  var m = /^(der|die|das) /.exec(de || "");
+  return m ? m[1] : "";
+}
+function introItems(l) {
+  if (!l.newWords || !l.newWords.length) return [];
+  /* show words the learner has not met yet; on a replay show nothing */
+  if (state.done[l.id]) return [];
+  return l.newWords.filter(function (w) { return !state.words[w.de]; }).map(function (w) { return { intro: true, w: w, unit: l.unit }; });
+}
+function showIntro(item, pos, total) {
+  var w = item.w, g = genderOf(w.de);
+  S.phase = "intro";
+  var a = $("#exArea");
+  a.innerHTML = "";
+  $("#lMain").scrollTop = 0;
+  resetFoot();
+  a.appendChild(el(
+    '<div class="intro">' +
+    '<div class="ex-kind"><span class="new">Nouveau mot</span> ' + pos + " / " + total + "</div>" +
+    '<div class="intro-card' + (g ? " g-" + g : "") + '">' +
+    (w.emoji ? '<div class="ie" aria-hidden="true">' + esc(w.emoji) + "</div>" : "") +
+    '<button class="intro-de" data-say="' + esc(w.de) + '">' + esc(w.de) + '<span class="spk" aria-hidden="true">' + I.speaker + "</span></button>" +
+    (w.ipa ? '<div class="ipa">🗣️ ' + esc(w.ipa) + "</div>" : "") +
+    (w.pl ? '<div class="pl">Pluriel : <b>' + esc(w.pl) + "</b></div>" : "") +
+    '<div class="tr">' + (w.en ? "<div>🇬🇧 " + esc(w.en) + "</div>" : "") + (w.fr ? "<div>🇫🇷 " + esc(w.fr) + "</div>" : "") + "</div>" +
+    (g ? '<div class="gtag">' + (g === "der" ? "masculin" : g === "die" ? "féminin" : "neutre") + " · " + g + "</div>" : "") +
+    "</div>" +
+    '<p class="center muted intro-tip">Touche le mot pour l\'écouter, répète-le à voix haute.</p>' +
+    "</div>"
+  ));
+  learnWord(w.de);
+  setMain(S.intro.length ? "Mot suivant" : "C'est parti !", true);
+  if (state.settings.autoplay) setTimeout(function () { speak(w.de); }, 200);
+}
+
+/* ---- drill generation ---- */
+function allVocabUpTo(unit) {
+  var out = [];
+  COURSE.units.forEach(function (u) { if (u.index <= unit.index) out = out.concat(u.vocab); });
+  return out;
+}
+function drillDistract(w, k, field, pools) {
+  var used = {}; used[w[field]] = 1;
+  var res = [];
+  for (var p = 0; p < pools.length && res.length < k; p++) {
+    shuffle(pools[p].slice()).forEach(function (o) {
+      if (res.length >= k || !o || !o[field] || used[o[field]] || o.de === w.de) return;
+      used[o[field]] = 1; res.push(o);
+    });
+  }
+  return res;
+}
+function exRecognise(w, pools) {
+  if (w.emoji && Math.random() < 0.6) {
+    var ds = drillDistract(w, 3, "emoji", pools);
+    if (ds.length >= 2) {
+      var ch = shuffle([w].concat(ds));
+      return { type: "pick", prompt: "Quelle image correspond à „" + w.de + "“ ?", choices: ch.map(function (o) { return { emoji: o.emoji, label: o.de }; }), answer: ch.indexOf(w) };
+    }
+  }
+  if (w.en) {
+    var d2 = drillDistract(w, 3, "en", pools);
+    if (d2.length >= 2) {
+      var c2 = shuffle([w].concat(d2));
+      return { type: "mc", prompt: "Que veut dire „" + w.de + "“ ?", speak: w.de, choices: c2.map(function (o) { return o.en; }), answer: c2.indexOf(w) };
+    }
+  }
+  return { type: "listen", audio: w.de, answer: w.de, mode: "type", en: w.en || w.fr };
+}
+function exArticle(w) {
+  var g = genderOf(w.de);
+  if (!g) return null;
+  var noun = w.de.slice(g.length + 1);
+  var ch = ["der", "die", "das"];
+  return { type: "fill", text: "___ " + noun, choices: ch, answer: ch.indexOf(g), en: w.en, note: "Apprends toujours le nom avec son article : " + w.de + (w.pl ? " (pluriel : " + w.pl + ")" : "") + "." };
+}
+function exProduce(w, pools, level) {
+  /* level 0: choose the German word; 1: listen & type; 2: type from English */
+  if (level === 0 && w.en) {
+    var ds = drillDistract(w, 3, "de", pools);
+    if (ds.length >= 2) {
+      var ch = shuffle([w].concat(ds));
+      return { type: "mc", prompt: "Comment dit-on « " + w.en + " » en allemand ?", choices: ch.map(function (o) { return o.de; }), answer: ch.indexOf(w) };
+    }
+  }
+  if (level === 1) return { type: "listen", audio: w.de, answer: w.de, mode: "type", en: w.en || w.fr };
+  if (w.en) return { type: "type", from: "en", text: w.en, answer: w.de, note: (w.fr ? "🇫🇷 " + w.fr : "") + (w.pl ? " · pluriel : " + w.pl : "") || undefined };
+  return { type: "listen", audio: w.de, answer: w.de, mode: "type", en: w.fr };
+}
+function sentenceItems(l, words, n) {
+  /* real sentences from the unit's content lessons that use these words */
+  var u = l.unit, out = [];
+  var stems = words.map(function (w) { return w.de; });
+  var cands = [];
+  u.lessons.forEach(function (cl) {
+    if (cl.kind !== "lesson" && cl.kind !== "review") return;
+    if (cl.index > l.index && !state.done[cl.id]) return; /* only lessons already reached */
+    cl.exercises.forEach(function (ex, i) {
+      if (["build", "fill", "order", "listen", "type"].indexOf(ex.type) === -1) return;
+      var hit = wordsIn(u, exText(ex)).filter(function (d) { return stems.indexOf(d) !== -1; });
+      if (hit.length) cands.push({ ex: ex, unit: u, key: cl.id + "#" + i, hits: hit.length });
+    });
+  });
+  cands.sort(function (a, b) { return b.hits - a.hits + (Math.random() - 0.5) * 2; });
+  return cands.slice(0, n).map(function (c) { return { ex: c.ex, unit: c.unit, key: c.key }; });
+}
+function genDrill(l) {
+  var u = l.unit;
+  var pools = [l.pool, u.vocab, allVocabUpTo(u)];
+  var byWeak = function (list) {
+    return list.map(function (w) { return { w: w, s: wordEff(state.words[w.de]) + Math.random() * 0.8 }; })
+      .sort(function (a, b) { return a.s - b.s; }).map(function (o) { return o.w; });
+  };
+  var focus = l.mastery ? byWeak(l.focus).slice(0, 10) : byWeak(l.focus).slice(0, 9);
+  var older = byWeak(l.pool.filter(function (w) { return l.focus.indexOf(w) === -1; })).slice(0, l.mastery ? 0 : 3);
+  focus.forEach(function (w) { learnWord(w.de); });
+  older.forEach(function (w) { learnWord(w.de); });
+  var it = function (ex, w) { ex._words = w ? [w.de] : ex._words; return { ex: ex, unit: u }; };
+  var matchOf = function (ws) {
+    ws = ws.filter(function (w) { return w.en || w.fr; }).slice(0, 5);
+    if (ws.length < 4) return null;
+    return it({ type: "match", pairs: ws.map(function (w) { return [w.de, w.en || w.fr]; }), _words: ws.map(function (w) { return w.de; }) });
+  };
+  var a = [], b = [], c = [];
+  if (!l.mastery) {
+    /* round 1: recognise every focus word */
+    focus.forEach(function (w) { a.push(it(exRecognise(w, pools), w)); });
+    /* round 2: produce it (choose → listen → type, depending on how well it is known) */
+    focus.forEach(function (w) {
+      var s = wordEff(state.words[w.de]);
+      var ex = (genderOf(w.de) && Math.random() < 0.35) ? exArticle(w) : exProduce(w, pools, s <= 1 ? 0 : s === 2 ? 1 : 2);
+      b.push(it(ex, w));
+    });
+    /* older words of the unit */
+    older.forEach(function (w) { b.push(it(exProduce(w, pools, Math.random() < 0.5 ? 1 : 2), w)); });
+    /* round 3: harder production for the weakest focus words + real sentences */
+    focus.slice(0, 4).forEach(function (w) { c.push(it(exProduce(w, pools, 2), w)); });
+    sentenceItems(l, focus, 3).forEach(function (x) { c.push(x); });
+  } else {
+    focus.forEach(function (w) {
+      var ex = genderOf(w.de) && Math.random() < 0.3 ? exArticle(w) : exProduce(w, pools, Math.random() < 0.4 ? 1 : 2);
+      b.push(it(ex, w));
+    });
+    sentenceItems(l, l.pool, 5).forEach(function (x) { c.push(x); });
+  }
+  var m1 = matchOf(shuffle(focus.slice()));
+  var m2 = matchOf(shuffle(l.mastery ? byWeak(l.pool).slice(0, 8) : focus.concat(older)).filter(function (w) { return !m1 || m1.ex._words.indexOf(w.de) === -1 || focus.length < 8; }));
+  var items = [];
+  if (m1) items.push(m1);
+  items = items.concat(shuffle(a), shuffle(b));
+  if (m2) items.push(m2);
+  items = items.concat(shuffle(c));
+  var cap = l.mastery ? 16 : 18;
+  items = items.slice(0, cap);
+  items.forEach(function (x, i) { if (!x.key) x.key = "drill" + i; });
+  return items;
+}
 
 })();
 </script>
