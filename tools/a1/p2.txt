@@ -1,0 +1,253 @@
+# Wir sind Eltern | Children, parents and « we »
+G wir :: **wir** = we. The verb looks like the infinitive:\nwir kommen · wir wohnen · wir haben\nException: wir **sind**.
+G Two forms for one job :: **der** Student (man) · **die** Student**in** (woman)\nAdd **-in** for a woman.
+W die Eltern; der Sohn; die Tochter; das Kind; wir; verheiratet; die Geschwister; die Studentin
+X Kinder
+S Meine Eltern wohnen in Frankreich. = My parents live in France.
+S Das Kind ist drei Jahre alt. = The child is three years old.
+S Hast du eine Tochter? = Do you have a daughter?
+S Mein Sohn heißt Paul. = My son's name is Paul.
+S Wir sind verheiratet. = We are married.
+S Wir haben zwei Kinder. = We have two children.
+S Lena ist Studentin. = Lena is a student.
+S Hast du Geschwister? = Do you have siblings?
+S Wir wohnen in Berlin und sprechen Deutsch. = We live in Berlin and speak German.
+R Vater und Mutter sind meine … = Eltern; Geschwister; Kinder
+O Sohn; Tochter; Kind; *Land = The others are children.
+T Das Kind
+Frau Weber: Lena, bist du verheiratet? = Lena, are you married?
+Lena: Nein, ich bin Studentin. = No, I'm a student.
+Frau Weber: Und hast du Kinder? = And do you have children?
+Lena: Ja, ein Kind. Es ist sieben Jahre alt. = Yes, one child. It is seven years old.
+Frau Weber: Wie heißt das Kind? = What is the child's name?
+Lena: Kartoffel! = Kartoffel!
+Q+ Lena ist Studentin. = Lena is a student.
+Q- Lena ist verheiratet. = Lena is married.
+# Ich esse gern Käse | First foods, and saying what you like
+G gern :: Verb + **gern** = like doing it:\nIch esse **gern** Käse. = I like (eating) cheese.
+G essen :: ich esse · du **isst** · er/sie **isst** · wir essen\nAfter essen, a der word takes **einen**: Ich esse **einen** Apfel.
+W essen; das Brot; der Käse; der Apfel; gern; lecker; die Banane; das Ei
+X esse isst den
+S Ich esse Brot. = I eat bread.
+S Du isst einen Apfel. = You are eating an apple.
+S Isst du Käse? = Do you eat cheese?
+S Wir essen Brot und Käse. = We eat bread and cheese.
+S Ich esse gern Käse. = I like eating cheese.
+S Das Ei ist sehr lecker. = The egg is very tasty.
+S Das Kind isst gern Bananen. = The child likes eating bananas.
+S Wer isst mein Ei? = Who is eating my egg?
+S Der Apfel ist nicht lecker. = The apple is not tasty.
+R Ich bin aus Frankreich und sehr lecker. Was bin ich? = der Käse; das Ei; der Ingenieur
+O Apfel; Brot; Ei; *Handy = Please don't eat your phone.
+T Wo ist der Käse?
+Luc: Lena, wo ist mein Käse? = Lena, where is my cheese?
+Lena: Der Käse aus Frankreich? = The cheese from France?
+Luc: Ja! Isst du meinen Käse? = Yes! Are you eating my cheese?
+Lena: Nein, ich esse einen Apfel. = No, I'm eating an apple.
+Paul: Ich esse ein Ei und Brot. = I'm eating an egg and bread.
+Kartoffel: Miau … sehr lecker! = Meow … very tasty!
+Q+ Kartoffel isst den Käse. = Kartoffel is eating the cheese.
+Q- Lena isst eine Banane. = Lena is eating a banana.
+# Was trinkst du? | Drinks and « no / not any »
+G kein :: **kein** = no, not any. It works like ein:\nkein Bier · **keine** Milch · keinen Kaffee
+G trinken :: ich trinke · du trinkst · er/sie trinkt\nder → **den / einen / keinen** after trinken: Ich trinke **den** Kaffee.
+W trinken; das Wasser; der Kaffee; der Tee; die Milch; der Saft; das Bier; kein / keine
+X trinke trinkst trinkt keinen
+S Ich trinke gern Kaffee. = I like drinking coffee.
+S Was trinkst du? = What are you drinking?
+S Das Kind trinkt Wasser. = The child drinks water.
+S Der Tee ist gut. = The tea is good.
+S Trinkst du Tee und Kaffee? = Do you drink tea and coffee?
+S Ich trinke kein Bier. = I don't drink beer.
+S Die Katze trinkt keine Milch. = The cat doesn't drink milk.
+S Der Saft ist lecker. = The juice is tasty.
+S Wir haben keinen Kaffee! = We have no coffee!
+S Meine Oma trinkt gern Bier. = My grandma likes drinking beer.
+R Kinder trinken mich gern. = die Milch; das Bier; der Käse
+O Tee; Kaffee; Saft; *Brot = You don't drink bread.
+T Kein Kaffee
+Paul: Guten Morgen. Kaffee, bitte. = Good morning. Coffee, please.
+Lena: Wir haben keinen Kaffee. = We have no coffee.
+Paul: Kein Kaffee? Und Tee? = No coffee? And tea?
+Lena: Kein Tee und keine Milch. = No tea and no milk.
+Paul: Was trinkst du? = What are you drinking?
+Lena: Wasser. = Water.
+Paul: Gute Nacht. = Good night.
+Q+ Lena trinkt Wasser. = Lena is drinking water.
+Q- Paul trinkt Kaffee. = Paul is drinking coffee.
+# Ich möchte Kuchen! | Say what you would like
+G möchten :: ich **möchte** · du **möchtest** · er/sie **möchte**\nIch möchte Kuchen. = I'd like cake.\nAnother verb goes to the end: Ich möchte Wasser **trinken**.
+W möchten; der Fisch; die Kartoffel; das Fleisch; das Gemüse; die Wurst; der Kuchen; das Brötchen
+X möchte möchtest Kartoffeln
+S Ich möchte Fisch, bitte. = I'd like fish, please.
+S Möchtest du eine Kartoffel? = Would you like a potato?
+S Paul möchte Fleisch essen. = Paul would like to eat meat.
+S Wir möchten kein Fleisch. = We don't want any meat.
+S Kinder essen nicht gern Gemüse. = Children don't like eating vegetables.
+S Möchtest du ein Brötchen und Käse? = Would you like a roll and cheese?
+S Die Wurst ist sehr lecker. = The sausage is very tasty.
+S Oma möchte Kuchen und Kaffee. = Grandma would like cake and coffee.
+S Ich möchte die Wurst, nicht das Gemüse! = I'd like the sausage, not the vegetables!
+R Ich bin Gemüse … und eine Katze! = Kartoffel; Wurst; Fisch
+O Fisch; Fleisch; Wurst; *Gemüse = The others are not for vegetarians.
+T Kartoffel isst keine Kartoffeln
+Lena: Kartoffel, möchtest du Gemüse? = Kartoffel, would you like vegetables?
+Kartoffel: … = …
+Lena: Möchtest du Kartoffeln? = Would you like potatoes?
+Kartoffel: … = …
+Lena: Fisch? = Fish?
+Kartoffel: Miau! Miau! Miau! = Meow! Meow! Meow!
+Paul: Ich möchte Fisch, bitte! = I'd like fish, please!
+Lena: Nein, Paul. Du isst Gemüse. = No, Paul. You're eating vegetables.
+Q+ Die Katze möchte Fisch. = The cat would like fish.
+Q- Paul isst Fisch. = Paul is eating fish.
+# Im Café | Order something to eat and drink
+G Ordering :: **Ich nehme** die Suppe. = I'll take the soup.\n**Ich hätte gern** einen Kaffee. = I'd like a coffee (very polite).\nich nehme · du n**imm**st · er/sie n**imm**t
+W das Café; der Kellner; nehmen; die Suppe; der Salat; die Cola; Ich hätte gern …; noch
+X nehme nimmst nimmt im
+S Wir sind im Café. = We are in the café.
+S Ich nehme die Suppe. = I'll take the soup.
+S Was nimmst du? = What are you having?
+S Der Kellner heißt Paul. = The waiter's name is Paul.
+S Ich hätte gern einen Salat. = I'd like a salad.
+S Ich hätte gern eine Cola, bitte. = I'd like a cola, please.
+S Noch eine Suppe, bitte! = Another soup, please!
+S Möchten Sie noch einen Kaffee? = Would you like another coffee? (formal)
+S Der Kellner isst meinen Salat! = The waiter is eating my salad!
+R Ich komme und sage: Guten Tag, was möchten Sie? = der Kellner; das Kind; der Ingenieur
+O Cola; Saft; Tee; *Salat = The others are drinks.
+T Paul ist Kellner
+Paul: Guten Tag! Was möchten Sie? = Hello! What would you like?
+Luc: Ich hätte gern die Suppe. = I'd like the soup.
+Paul: Wir haben keine Suppe. = We have no soup.
+Luc: Gut, ich nehme den Salat. = Okay, I'll take the salad.
+Paul: Wir haben keinen Salat. = We have no salad.
+Luc: Was haben Sie? = What do you have?
+Paul: Cola. Und noch eine Cola. = Cola. And another cola.
+Q+ Paul ist Kellner im Café. = Paul is a waiter in the café.
+Q- Luc nimmt die Suppe. = Luc has the soup.
+# Zahlen, bitte! | Ask for the bill and pay
+G Prices :: Das **kostet** drei Euro. = That costs three euros.\nDas macht zehn Euro **zusammen**. = Ten euros all together.
+G Paying in Germany :: The waiter asks **Zusammen oder getrennt?** (together or separately?).\nYou tip by rounding up and saying **Stimmt so.** (keep the change).
+W die Rechnung; zahlen; kosten; der Euro; zusammen; getrennt; das Trinkgeld; Stimmt so.
+X kostet zahle zahlst zahlt oder
+S Die Rechnung, bitte! = The bill, please!
+S Ich möchte zahlen. = I'd like to pay.
+S Was kostet der Kaffee? = What does the coffee cost?
+S Der Kuchen kostet vier Euro. = The cake costs four euros.
+S Wer zahlt die Rechnung? = Who is paying the bill?
+S Zusammen oder getrennt? = Together or separately?
+S Wir zahlen getrennt, bitte. = We'll pay separately, please.
+S Zehn Euro, stimmt so. = Ten euros, keep the change.
+S Der Kellner möchte Trinkgeld. = The waiter would like a tip.
+R Der Kellner isst mich nicht, aber er möchte mich. = das Trinkgeld; die Suppe; der Fisch
+O zahlen; kosten; Rechnung; *Katze = The others are about money.
+T Wer zahlt?
+Lena: Die Rechnung, bitte! = The bill, please!
+Paul: Zusammen oder getrennt? = Together or separately?
+Luc: Getrennt. = Separately.
+Lena: Zusammen! Luc zahlt. = Together! Luc is paying.
+Luc: Wie bitte? = Pardon?
+Paul: Das sind elf Euro. = That's eleven euros.
+Luc: Zwölf Euro. Stimmt so. = Twelve euros. Keep the change.
+Q+ Luc zahlt die Rechnung. = Luc pays the bill.
+Q- Paul hat kein Trinkgeld. = Paul gets no tip.
+# Im Restaurant | A glass, a cup, a bottle, a piece
+G Portions :: No « of » in German:\nein **Glas** Wasser · eine **Tasse** Kaffee · eine **Flasche** Wein · ein **Stück** Kuchen
+W die Speisekarte; das Glas; die Tasse; die Flasche; das Stück; der Wein; die Kellnerin; Was darf es sein?
+S Die Speisekarte, bitte. = The menu, please.
+S Ich hätte gern ein Glas Wasser. = I'd like a glass of water.
+S Eine Tasse Tee, bitte. = A cup of tea, please.
+S Wir nehmen eine Flasche Cola. = We'll take a bottle of cola.
+S Guten Abend, was darf es sein? = Good evening, what will it be?
+S Noch ein Stück Kuchen, bitte! = Another piece of cake, please!
+S Der Wein kommt aus Frankreich. = The wine comes from France.
+S Die Kellnerin hat keine Speisekarte. = The waitress has no menu.
+S Was kostet eine Flasche Wein? = What does a bottle of wine cost?
+R Ich habe Tee oder Kaffee in mir. = die Tasse; die Speisekarte; das Stück
+O Glas; Tasse; Flasche; *Rechnung = You can drink from the others.
+T Noch ein Stück?
+Kellnerin: Guten Abend, was darf es sein? = Good evening, what will it be?
+Helga: Ein Stück Kuchen, bitte. = A piece of cake, please.
+Kellnerin: Und was möchten Sie trinken? = And what would you like to drink?
+Helga: Eine Flasche Wein. = A bottle of wine.
+Lena: Oma! Ein Glas! = Grandma! One glass!
+Helga: Gut. Ein Glas Wein … und noch ein Stück Kuchen. = Fine. A glass of wine … and another piece of cake.
+Q+ Oma trinkt ein Glas Wein. = Grandma drinks a glass of wine.
+Q- Oma isst keinen Kuchen. = Grandma eats no cake.
+# Von 13 bis 100 | Big numbers, backwards
+G 13 to 19 :: unit + **zehn**: dreizehn, vierzehn, fünfzehn\nCareful: **sech**zehn and **sieb**zehn lose a piece.
+G The famous flip :: 21 = **einundzwanzig**: one-and-twenty!\n30 dreißig · 40 vierzig · 50 fünfzig · 100 hundert
+W dreizehn; sechzehn; siebzehn; zwanzig; einundzwanzig; dreißig; vierzig; hundert
+X fünfzig
+S Zehn plus drei ist dreizehn. = Ten plus three is thirteen.
+S Das Kind ist sechzehn Jahre alt. = The child is sixteen years old.
+S Der Wein kostet siebzehn Euro. = The wine costs seventeen euros.
+S Sechzehn plus vier ist zwanzig. = Sixteen plus four is twenty.
+S Meine Schwester ist einundzwanzig. = My sister is twenty-one.
+S Zwanzig plus zwanzig ist vierzig. = Twenty plus twenty is forty.
+S Mein Vater ist nicht dreißig! = My father is not thirty!
+S Hundert Euro? Nein, danke! = A hundred euros? No, thanks!
+S Die Rechnung ist vierzig Euro. = The bill is forty euros.
+R zehn plus sieben ist … = siebzehn; sechzehn; zwanzig
+O zwanzig; dreißig; vierzig; *dreizehn = The others end in a zero.
+T Wie alt ist Oma?
+Luc: Lena, wie alt ist deine Oma? = Lena, how old is your grandma?
+Lena: Sie sagt, sie ist dreißig. = She says she is thirty.
+Luc: Dreißig? Und du bist einundzwanzig? = Thirty? And you are twenty-one?
+Helga: Ich bin nicht dreißig! = I am not thirty!
+Luc: Gut. Vierzig? = Okay. Forty?
+Helga: Hundert! Und noch ein Bier, bitte! = A hundred! And another beer, please!
+Q+ Lena ist einundzwanzig. = Lena is twenty-one.
+Q- Luc ist hundert Jahre alt. = Luc is a hundred years old.
+# Wie spät ist es? | Tell the time without missing the train
+G Clock time :: Es ist drei **Uhr**. = It's three o'clock.\n**um** acht Uhr = at eight o'clock\nzehn **nach** drei = 3:10 · zehn **vor** drei = 2:50
+G The halb trap :: **halb vier = 3:30**, half way to four!\n🇫🇷 « Halb vier » = trois heures et demie, pas quatre heures et demie.
+W die Uhr; Wie spät ist es?; um; halb; nach; vor; das Viertel; jetzt
+S Entschuldigung, wie spät ist es? = Excuse me, what time is it?
+S Es ist acht Uhr. = It is eight o'clock.
+S Wir essen um sieben Uhr. = We eat at seven o'clock.
+S Es ist halb vier. = It is half past three.
+S Es ist Viertel nach neun. = It is a quarter past nine.
+S Jetzt ist es Viertel vor zehn. ~ Es ist jetzt Viertel vor zehn. = Now it is a quarter to ten.
+S Es ist zehn nach drei. = It is ten past three.
+S Ich möchte jetzt Kaffee trinken! ~ Jetzt möchte ich Kaffee trinken! = I'd like to drink coffee now!
+S Kommst du um halb acht? = Are you coming at half past seven?
+R 6:30 = halb sieben; halb sechs; sieben Uhr
+R 2:15 = Viertel nach zwei; Viertel vor zwei; halb zwei
+O nach; vor; um; *Uhr = The others are small words before a time. Uhr is the noun.
+T Halb vier!
+Lena: Luc, wir essen um halb vier Kuchen. = Luc, we're eating cake at half past three.
+Luc: Halb vier, sehr gut! = « Halb vier », very good!
+Lena: Es ist vier Uhr. Wo bist du? = It's four o'clock. Where are you?
+Luc: Es ist nicht halb fünf! = It isn't half past four!
+Lena: Halb vier ist drei Uhr dreißig! = « Halb vier » is three thirty!
+Luc: Und wo ist jetzt der Kuchen? = And where is the cake now?
+Kartoffel: Miau. = Meow.
+Q+ Halb vier ist drei Uhr dreißig. = « Halb vier » is 3:30.
+Q- Luc isst Kuchen. = Luc eats cake.
+# Montag bis Sonntag | The days of the week
+G On Monday :: **am** Montag = on Monday\nAll the days are **der** words.
+G The verb is second :: Am Montag **trinke ich** Tee.\nIf the time comes first, the verb stays in place two and ich moves behind it.
+W am; der Montag; der Dienstag; der Mittwoch; der Donnerstag; der Freitag; der Samstag; der Sonntag
+S Kommst du am Montag? = Are you coming on Monday?
+S Am Dienstag kommt meine Mutter. ~ Meine Mutter kommt am Dienstag. = My mother is coming on Tuesday.
+S Am Mittwoch esse ich Fisch. ~ Ich esse am Mittwoch Fisch. = On Wednesday I eat fish.
+S Kommst du am Donnerstag? = Are you coming on Thursday?
+S Am Montag trinke ich Tee. ~ Ich trinke am Montag Tee. = On Monday I drink tea.
+S Am Freitag trinken wir Bier. ~ Wir trinken am Freitag Bier. = On Friday we drink beer.
+S Am Samstag essen wir im Restaurant. ~ Wir essen am Samstag im Restaurant. = On Saturday we eat in the restaurant.
+S Am Sonntag kommt Oma um drei Uhr. ~ Oma kommt am Sonntag um drei Uhr. = On Sunday grandma is coming at three o'clock.
+S Der Freitag ist sehr gut! = Friday is very good!
+R Ich komme nach Freitag. = der Samstag; der Donnerstag; der Montag
+R Ich komme vor Mittwoch. = der Dienstag; der Donnerstag; der Sonntag
+O Montag; Mittwoch; Freitag; *Uhr = The others are days.
+T Pauls Woche
+Lena: Paul, kommst du am Montag? = Paul, are you coming on Monday?
+Paul: Nein, Montag ist schlecht. = No, Monday is bad.
+Lena: Und am Dienstag oder am Mittwoch? = And on Tuesday or on Wednesday?
+Paul: Schlecht, sehr schlecht. = Bad, very bad.
+Lena: Am Freitag essen wir Kuchen. = On Friday we're eating cake.
+Paul: Freitag ist sehr gut! Um wie viel Uhr? = Friday is very good! At what time?
+Q+ Am Freitag isst Paul Kuchen. = On Friday Paul eats cake.
+Q- Paul kommt am Montag. = Paul is coming on Monday.

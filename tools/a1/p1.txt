@@ -1,0 +1,254 @@
+# Hallo! | Say hi, say bye, and meet a cat called Kartoffel
+G Your first words :: **Hallo** = hi, **Tschüss** = bye. Both are friendly and work all day long.\nTschüss sounds like « tchuss », with the French « u ».
+G Bitte and danke :: **bitte** = please, and also « you're welcome ».\n**danke** = thank you.\nA final **-e** is always pronounced: DAN-ke, BI-te.
+W Hallo; Tschüss; ja; nein; danke; bitte; gut; und
+X miau
+S Hallo, Lena! = Hello, Lena!
+S Tschüss, Paul! = Bye, Paul!
+S Ja, hallo! = Yes, hello!
+S Nein, tschüss! = No, bye!
+S Ja, bitte! = Yes, please!
+S Nein, danke. = No, thank you.
+S Danke, gut! = Good, thank you!
+S Hallo, Luc und Lena! = Hello, Luc and Lena!
+S Lena und Paul? Ja, gut! = Lena and Paul? Yes, good!
+O ja; danke; bitte; *Lena = The others are words. Lena is a person!
+T Hallo, Kartoffel!
+Luc: Hallo! = Hello!
+Kartoffel: Miau! = Meow!
+Luc: Lena? = Lena?
+Lena: Nein! Kartoffel! = No! Kartoffel!
+Luc: Kartoffel? Gut … Hallo, Kartoffel! = Kartoffel? Okay … Hello, Kartoffel!
+Kartoffel: Miau und tschüss! = Meow and bye!
+Q+ Kartoffel: Miau! = Kartoffel says meow.
+Q- Lena: Hallo, Paul! = Lena says hello to Paul.
+# Ich heiße Luc | Say who you are and ask someone's name
+G ich, du :: **ich** = I · **du** = you (friends, family, children)\nich **bin** = I am · du **bist** = you are\nThe ch in **ich** is soft, like a cat hissing quietly.
+G My name is… :: **Ich heiße Luc.** = My name is Luc.\n**Wie heißt du?** = What's your name?\nThe letter **ß** is just a strong « ss ».
+W ich; du; Ich bin …; wer; Ich heiße …; Wie heißt du?; der Name; Frau / Herr
+X bist ist das
+S Ich bin Luc. = I am Luc.
+S Wer bist du? = Who are you?
+S Bist du Lena? = Are you Lena?
+S Nein, ich bin Paul. = No, I am Paul.
+S Wer ist das? = Who is that?
+S Ich heiße Lena. = My name is Lena.
+S Hallo, wie heißt du? = Hello, what's your name?
+S Der Name ist gut. = The name is good.
+S Das ist Frau Weber. = That is Mrs Weber.
+S Ich heiße Luc, und du? = My name is Luc, and you?
+O ich; du; wer; *tschüss = ich, du and wer are about people. Tschüss is a goodbye.
+T Wer bist du?
+Frau Weber: Hallo! Wer bist du? = Hello! Who are you?
+Luc: Ich heiße Luc. = My name is Luc.
+Frau Weber: Luc? Gut. Ich bin Frau Weber. = Luc? Good. I am Mrs Weber.
+Luc: Und wer ist das? = And who is that?
+Frau Weber: Das ist Kartoffel. = That is Kartoffel.
+Luc: Der Name ist … gut! = The name is … good!
+Kartoffel: Miau. Danke. = Meow. Thank you.
+Q+ Das ist Frau Weber. = Is Mrs Weber in the story?
+Q- Luc heißt Kartoffel. = Luc's name is Kartoffel.
+# Guten Tag! | Greet people at any time of day
+G The clock decides :: **Guten Morgen** until about 10 · **Guten Tag** during the day · **Guten Abend** from about 6 pm\n**Gute Nacht** only when someone goes to bed.
+G How are you? :: **Wie geht's?** = How's it going?\nAnswer: **Sehr gut, danke!** or **Schlecht …**\n**Auf Wiedersehen** is the formal goodbye.
+W Guten Morgen; Guten Tag; Guten Abend; Gute Nacht; Wie geht's?; sehr gut; schlecht; Auf Wiedersehen
+X mir es
+S Guten Morgen, Lena! = Good morning, Lena!
+S Guten Tag, Frau Weber! = Hello, Mrs Weber! (daytime)
+S Guten Abend, Herr Weber! = Good evening, Mr Weber!
+S Gute Nacht, Kartoffel! = Good night, Kartoffel!
+S Guten Tag, ich heiße Luc. = Hello, my name is Luc. (daytime)
+S Hallo Paul, wie geht's? = Hi Paul, how's it going?
+S Sehr gut, danke! Und du? = Very well, thanks! And you?
+S Nein, schlecht! = No, badly!
+S Auf Wiedersehen, Frau Weber! = Goodbye, Mrs Weber!
+S Danke und gute Nacht! = Thank you and good night!
+O Guten Morgen; Guten Tag; Guten Abend; *Auf Wiedersehen = The others are for arriving. Auf Wiedersehen is for leaving.
+T Guten Morgen … oder Gute Nacht?
+Luc: Guten Morgen, Paul! Wie geht's? = Good morning, Paul! How's it going?
+Paul: Schlecht. Gute Nacht. = Badly. Good night.
+Luc: Gute Nacht? Nein! Guten Morgen! = Good night? No! Good morning!
+Paul: Nein, danke. = No, thank you.
+Kartoffel: Miau! = Meow!
+Paul: Tschüss, Luc. Tschüss, Kartoffel. = Bye, Luc. Bye, Kartoffel.
+Q+ Paul: schlecht! = Paul is not doing well.
+Q- Paul: sehr gut, danke! = Paul is doing very well.
+# Null bis sieben | Count from 0 to 7
+G Numbers :: 0 null · 1 eins · 2 zwei · 3 drei · 4 vier · 5 fünf · 6 sechs · 7 sieben
+G Sounds :: **z** = « ts »: zwei = TSVAI\n**ei** = « eye »: eins, drei\n**ie** = « ee »: vier, sieben\n**v** in vier = « f ».
+W null; eins; zwei; drei; vier; fünf; sechs; sieben
+X plus
+S Eins, zwei, drei! = One, two, three!
+S Eins plus zwei ist drei. = One plus two is three.
+S Null plus drei ist drei. = Zero plus three is three.
+S Drei, zwei, eins, null! = Three, two, one, zero!
+S Zwei plus zwei ist vier. = Two plus two is four.
+S Fünf plus zwei ist sieben. = Five plus two is seven.
+S Drei plus drei ist sechs. = Three plus three is six.
+S Ist das vier? Nein, das ist fünf. = Is that four? No, that's five.
+S Vier, fünf, sechs, sieben … gute Nacht! = Four, five, six, seven … good night!
+R zwei plus drei ist … = fünf; sechs; vier
+R drei plus vier ist … = sieben; fünf; sechs
+O eins; drei; sieben; *zwei = One, three and seven are odd numbers.
+T Paul zählt
+Lena: Paul, eins plus eins ist …? = Paul, one plus one is …?
+Paul: Drei! = Three!
+Lena: Nein! Eins plus eins ist zwei. = No! One plus one is two.
+Paul: Gut. Zwei plus zwei ist fünf! = Good. Two plus two is five!
+Lena: Nein, Paul. Vier! = No, Paul. Four!
+Kartoffel: Miau, miau, miau, miau. = Meow, meow, meow, meow.
+Lena: Vier! Kartoffel ist sehr gut! = Four! Kartoffel is very good!
+Q+ Kartoffel ist sehr gut. = Kartoffel is very good.
+Q- Eins plus eins ist drei. = One plus one is three.
+# Woher kommst du? | Say where you come from and where you live
+G Verb endings :: Take off **-en** and add an ending:\nich komm**e** · du komm**st** · er/sie komm**t**\nich wohn**e** · du wohn**st** · er/sie wohn**t**
+G aus and in :: **Ich komme aus Frankreich.** = I come from France.\n**Ich wohne in Berlin.** = I live in Berlin.\n**Woher?** = from where? · **Wo?** = where?
+W kommen; aus; woher; Frankreich; Deutschland; wohnen; in; wo
+X komme kommst kommt wohne wohnst wohnt
+S Woher kommst du? = Where do you come from?
+S Ich komme aus Frankreich. = I come from France.
+S Luc kommt aus Frankreich. = Luc comes from France.
+S Kommst du aus Lyon? = Do you come from Lyon?
+S Lena kommt aus Deutschland. = Lena comes from Germany.
+S Wo wohnst du? = Where do you live?
+S Ich wohne in Berlin. = I live in Berlin.
+S Paul wohnt in Deutschland. = Paul lives in Germany.
+S Wer wohnt in Lyon? = Who lives in Lyon?
+S Ich komme aus Lyon und wohne in Berlin. = I come from Lyon and live in Berlin.
+O woher; wo; wer; *aus = woher, wo and wer are question words.
+T Woher kommt Kartoffel?
+Frau Weber: Luc, woher kommst du? = Luc, where do you come from?
+Luc: Ich komme aus Frankreich, aus Lyon. = I come from France, from Lyon.
+Frau Weber: Und wo wohnst du? = And where do you live?
+Luc: Ich wohne in Berlin. = I live in Berlin.
+Frau Weber: Sehr gut. Und woher kommt Kartoffel? = Very good. And where does Kartoffel come from?
+Kartoffel: Miau aus Deutschland! = Meow from Germany!
+Q+ Luc kommt aus Frankreich. = Luc comes from France.
+Q- Luc wohnt in Lyon. = Luc lives in Lyon.
+# Ich spreche Deutsch | Talk about languages and say « not »
+G A verb that changes :: ich spreche · du spr**i**chst · er/sie spr**i**cht\nSome verbs swap e for i with du, er and sie.
+G nicht :: **nicht** = not. It comes after the verb:\nIch komme **nicht** aus Berlin.\n**er** = he · **sie** = she
+W sprechen; Deutsch; Französisch; Englisch; er / sie; nicht; der Ingenieur; die Stadt
+X viel sage sagt mich mir heute aber siebzig oder meinen dein spreche sprichst spricht eine
+S Ich spreche Deutsch. = I speak German.
+S Sprichst du Englisch? = Do you speak English?
+S Luc spricht Französisch. = Luc speaks French.
+S Wer spricht Deutsch und Englisch? = Who speaks German and English?
+S Er spricht nicht. = He doesn't speak.
+S Sie kommt nicht aus Berlin. = She doesn't come from Berlin.
+S Er ist Ingenieur. = He is an engineer.
+S Berlin ist eine Stadt in Deutschland. = Berlin is a city in Germany.
+S Sie spricht nicht Französisch. = She doesn't speak French.
+R Lyon ist eine … = Stadt; Name; Ingenieur
+O Deutsch; Englisch; Französisch; *Ingenieur = The others are languages.
+T Kartoffel spricht!
+Luc: Lena, sprichst du Französisch? = Lena, do you speak French?
+Lena: Nein. Ich spreche Deutsch und Englisch. = No. I speak German and English.
+Luc: Und Paul? = And Paul?
+Lena: Er spricht … nicht gut. = He speaks … not well.
+Kartoffel: Bonjour! = Bonjour!
+Luc: Wer ist das? Kartoffel spricht Französisch! = Who is that? Kartoffel speaks French!
+Q+ Lena spricht Englisch. = Lena speaks English.
+Q- Lena spricht Französisch. = Lena speaks French.
+# Acht bis zwölf | Finish counting to 12 and give your number
+G Numbers :: 8 acht · 9 neun · 10 zehn · 11 elf · 12 zwölf\nThe ch in **acht** is a throaty sound, like the Spanish « j ».
+G der, die, das :: Every noun has a gender: **der** (masculine), **die** (feminine), **das** (neuter).\nAlways learn the noun with its article: **das** Handy, **die** Zahl.
+W acht; neun; zehn; elf; zwölf; die Zahl; das Handy; die Telefonnummer
+S Acht, neun, zehn! = Eight, nine, ten!
+S Acht plus zwei ist zehn. = Eight plus two is ten.
+S Neun plus eins ist zehn, nicht elf. = Nine plus one is ten, not eleven.
+S Fünf plus vier ist neun. = Five plus four is nine.
+S Zehn plus zwei ist zwölf. = Ten plus two is twelve.
+S Die Zahl ist elf. = The number is eleven.
+S Das Handy ist gut. = The mobile phone is good.
+S Wie ist die Telefonnummer? = What is the phone number?
+S Wo ist das Handy? = Where is the mobile phone?
+R sechs plus sechs ist … = zwölf; elf; zehn
+O acht; elf; zwölf; *Handy = You can't count to Handy.
+T Die Telefonnummer
+Luc: Wie ist die Telefonnummer, Paul? = What's the phone number, Paul?
+Paul: Null, eins, sieben … = Zero, one, seven …
+Luc: Null, eins, sieben, gut. = Zero, one, seven, good.
+Paul: Acht, neun, zehn, elf, zwölf! = Eight, nine, ten, eleven, twelve!
+Luc: Paul! Das ist nicht die Telefonnummer! = Paul! That's not the phone number!
+Paul: Nein. Wo ist das Handy? = No. Where is the mobile phone?
+Kartoffel: Miau. = Meow.
+Q- Luc: Das ist die Telefonnummer! = Luc got the right phone number.
+Q+ Paul: Wo ist das Handy? = Paul is looking for the phone.
+# Meine Familie | Introduce your family (and the cat)
+G mein or meine? :: **mein** for der and das words: mein Vater, mein Bruder\n**meine** for die words: meine Mutter, meine Schwester
+G sein = to be :: ich **bin** · du **bist** · er/sie **ist** · wir/sie/Sie **sind**
+W die Mutter; der Vater; mein / meine; die Familie; der Bruder; die Schwester; die Katze|the cat|le chat|dee KAT-se|🐈|die Katzen; sein
+X sind
+S Das ist meine Mutter. = That is my mother.
+S Mein Vater heißt Paul. = My father's name is Paul.
+S Meine Familie wohnt in Lyon. = My family lives in Lyon.
+S Meine Mutter spricht nicht Deutsch. = My mother doesn't speak German.
+S Mein Bruder ist Ingenieur. = My brother is an engineer.
+S Meine Schwester wohnt in Berlin. = My sister lives in Berlin.
+S Die Katze heißt Kartoffel. = The cat's name is Kartoffel.
+S Wo ist meine Katze? = Where is my cat?
+S Lena und Paul sind Bruder und Schwester. ~ Paul und Lena sind Bruder und Schwester. = Lena and Paul are brother and sister.
+R Miau! Wer bin ich? = die Katze; der Vater; die Schwester
+O Mutter; Bruder; Schwester; *Stadt = The others are family.
+T Ein Foto
+Luc: Lena, das ist meine Familie. = Lena, this is my family.
+Lena: Wer ist das? = Who is that?
+Luc: Das ist meine Mutter, und das ist mein Vater. = That's my mother, and that's my father.
+Lena: Und das? Ist das dein Bruder? = And that? Is that your brother?
+Luc: Nein! Das ist meine Schwester! = No! That's my sister!
+Lena: Nein … danke … tschüss! = No … thanks … bye!
+Kartoffel: Miau. = Meow.
+Q+ Das ist Lucs Schwester. = It is Luc's sister in the photo.
+Q- Das ist Lucs Bruder. = It is Luc's brother in the photo.
+# Wie alt bist du? | Ages, grandparents and the verb « to have »
+G haben :: ich **habe** · du **hast** · er/sie **hat**\nIch habe **eine** Katze. · Ich habe **einen** Bruder.\nA der word takes **einen** here. You'll see more of that soon.
+G Age uses « to be » :: Ich **bin** zwölf Jahre alt. = I am twelve years old.\n🇫🇷 Pas « avoir 12 ans » : l'allemand dit « être ».
+W haben; der Mann; die Frau; alt; das Jahr; die Oma; der Opa; dein / deine
+X habe hast hat ein einen Jahre
+S Ich habe eine Katze. = I have a cat.
+S Hast du einen Bruder? = Do you have a brother?
+S Der Mann hat eine Schwester. = The man has a sister.
+S Die Frau ist nicht alt. = The woman is not old.
+S Wie alt ist der Mann? = How old is the man?
+S Wie heißt deine Oma? = What is your grandma's name?
+S Mein Opa ist sehr alt. = My grandpa is very old.
+S Die Katze ist sieben Jahre alt. = The cat is seven years old.
+S Wo wohnt dein Opa? = Where does your grandpa live?
+R Meine Mutter hat eine Mutter. Wer ist das? = meine Oma; mein Opa; meine Schwester
+O Opa; Vater; Mann; *Oma = The others are men.
+T Oma Helga
+Lena: Luc, das ist meine Oma. = Luc, this is my grandma.
+Luc: Guten Tag! Wie alt sind … = Hello! How old are …
+Lena: Luc! Nein! = Luc! No!
+Helga: Ich bin zwölf Jahre alt. = I am twelve years old.
+Luc: Zwölf? = Twelve?
+Helga: Ja! Und Opa ist elf. = Yes! And grandpa is eleven.
+Q+ Das ist Lenas Oma. = This is Lena's grandma.
+Q- Helga ist sehr alt, zwölf Jahre! = Helga is really twelve.
+# Wie bitte? | Survive when you don't understand
+G Sie, the polite « you » :: With people you don't know, use **Sie** with a capital S.\nWoher kommen **Sie**? · Wie heißen **Sie**?\nThe verb simply looks like the infinitive.
+G Survival kit :: **Entschuldigung** = excuse me, sorry\n**Wie bitte?** = pardon?\n**Noch einmal, bitte.** = once more, please
+W Sie; Entschuldigung; Wie bitte?; Noch einmal, bitte.; was; Wie schreibt man das?; der Buchstabe; das Land
+X heißen Buchstaben
+S Wie heißen Sie? = What is your name? (formal)
+S Entschuldigung, wer sind Sie? = Excuse me, who are you? (formal)
+S Woher kommen Sie, Herr Weber? = Where do you come from, Mr Weber?
+S Wie bitte? Noch einmal, bitte. = Pardon? Once more, please.
+S Was ist das? = What is that?
+S Wie schreibt man das? = How do you spell that?
+S Der Buchstabe ist gut. = The letter is good.
+S Frankreich ist ein Land. = France is a country.
+S Entschuldigung, was sprechen Sie? = Excuse me, what do you speak? (formal)
+R Deutschland ist ein … = Land; Name; Buchstabe
+O was; wer; wo; *Sie = The others are question words.
+T Wie schreibt man das?
+Herr Weber: Guten Tag. Wie heißen Sie? = Hello. What is your name?
+Luc: Luc Chrzanowski. = Luc Chrzanowski.
+Herr Weber: Wie bitte? = Pardon?
+Luc: Chrzanowski. = Chrzanowski.
+Herr Weber: Noch einmal, bitte. Wie schreibt man das? = Once more, please. How do you spell that?
+Luc: Das sind elf Buchstaben … = That's eleven letters …
+Herr Weber: Guten Tag, Herr Luc! = Hello, Mr Luc!
+Q+ Der Name hat elf Buchstaben. = The name has eleven letters.
+Q- Luc ist Herr Weber. = Luc is Mr Weber.

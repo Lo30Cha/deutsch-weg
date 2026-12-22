@@ -1,0 +1,279 @@
+# Heute und morgen | Talk about your week
+G Verb in second place :: Heute **arbeite ich**. · Morgen **arbeite ich** nicht.\n🇫🇷 On dit littéralement « aujourd'hui travaille je ».
+G arbeiten :: ich arbeite · du arbeit**est** · er/sie arbeit**et**\nAn extra -e- makes it easier to say.\n**Wann?** = when?
+W heute; morgen; wann; arbeiten; die Woche; das Wochenende; lernen; frei
+X arbeite arbeitest arbeitet lerne lernst lernt habe
+S Ich arbeite heute nicht. ~ Heute arbeite ich nicht. = I'm not working today.
+S Wann arbeitest du? = When do you work?
+S Morgen arbeite ich in Berlin. ~ Ich arbeite morgen in Berlin. = Tomorrow I'm working in Berlin.
+S Arbeitet Paul heute? = Is Paul working today?
+S Ich lerne Deutsch. = I'm learning German.
+S Am Wochenende habe ich frei. ~ Ich habe am Wochenende frei. = At the weekend I'm off.
+S Die Woche hat sieben Tage. = The week has seven days.
+S Wann lernst du Französisch? = When do you learn French?
+S Heute habe ich frei, morgen nicht. = Today I'm off, tomorrow I'm not.
+R Samstag und Sonntag sind das … = Wochenende; Jahr; Frühstück
+O heute; morgen; jetzt; *lernen = The others say when.
+T Paul arbeitet morgen
+Lena: Paul, arbeitest du heute? = Paul, are you working today?
+Paul: Nein, heute habe ich frei. = No, today I'm off.
+Lena: Und wann arbeitest du? = And when do you work?
+Paul: Morgen! = Tomorrow!
+Lena: Morgen ist Samstag. = Tomorrow is Saturday.
+Paul: Gut! Am Wochenende habe ich frei. = Good! At the weekend I'm off.
+Q+ Paul arbeitet heute nicht. = Paul isn't working today.
+Q- Paul arbeitet am Wochenende. = Paul works at the weekend.
+# Aufstehen! | Your morning, and verbs that split in two
+G Split verbs :: **auf|stehen** = to get up. The first part jumps to the end:\nIch **stehe** um sieben Uhr **auf**.
+G gehen and dann :: ich gehe · du gehst · er/sie geht\n**dann** = then. The verb follows it: Dann **gehe** ich.
+W aufstehen; früh; spät; frühstücken; duschen; gehen; die Arbeit; dann
+X stehe stehst steht auf frühstücke frühstückst frühstückt dusche duscht duschst gehe gehst geht zur
+S Ich stehe früh auf. = I get up early.
+S Wann stehst du auf? = When do you get up?
+S Am Sonntag steht Paul spät auf. ~ Paul steht am Sonntag spät auf. = On Sunday Paul gets up late.
+S Wir frühstücken um acht Uhr. = We have breakfast at eight o'clock.
+S Ich dusche und dann frühstücke ich. = I shower and then I have breakfast.
+S Um neun Uhr gehe ich zur Arbeit. ~ Ich gehe um neun Uhr zur Arbeit. = At nine o'clock I go to work.
+S Lena duscht früh. = Lena showers early.
+S Dann geht Luc zur Arbeit. = Then Luc goes to work.
+S Die Katze duscht nicht gern! = The cat doesn't like showering!
+R Sieben Uhr! Guten Morgen! Ich … auf. = stehe; gehe; dusche
+O duschen; frühstücken; aufstehen; *spät = The others are things you do in the morning.
+T Pauls Morgen
+Lena: Paul, es ist elf Uhr! = Paul, it's eleven o'clock!
+Paul: Elf Uhr? Das ist früh. = Eleven o'clock? That's early.
+Lena: Ich stehe um sechs Uhr auf. = I get up at six o'clock.
+Paul: Und dann? = And then?
+Lena: Dann dusche ich und gehe zur Arbeit. = Then I shower and go to work.
+Paul: Ich frühstücke jetzt … Suppe. = I'm having breakfast now … soup.
+Q+ Lena steht früh auf. = Lena gets up early.
+Q- Paul steht um sechs Uhr auf. = Paul gets up at six.
+# Immer müde | How often you do things
+G How often? :: **immer** always · **oft** often · **manchmal** sometimes\nThey come after the verb: Ich koche **oft**.
+G Home, two ways :: Ich gehe **nach Hause**. = I'm going home. (moving)\nIch bin **zu Hause**. = I am at home. (staying)\nschlafen: ich schlafe · du schl**ä**fst · er/sie schl**ä**ft
+W kochen; schlafen; nach Hause; zu Hause; immer; oft; manchmal; müde
+X koche kochst kocht schlafe schläfst schläft
+S Ich gehe jetzt nach Hause. ~ Jetzt gehe ich nach Hause. = I'm going home now.
+S Bist du zu Hause? = Are you at home?
+S Heute kocht Paul. ~ Paul kocht heute. = Today Paul is cooking.
+S Das Kind schläft. = The child is sleeping.
+S Die Katze schläft immer. = The cat is always sleeping.
+S Ich bin oft müde. = I am often tired.
+S Manchmal kochen wir zusammen. ~ Wir kochen manchmal zusammen. = Sometimes we cook together.
+S Am Sonntag bin ich immer zu Hause. ~ Ich bin am Sonntag immer zu Hause. = On Sunday I'm always at home.
+S Luc arbeitet oft und schläft nicht gut. = Luc often works and doesn't sleep well.
+R Ich bin nicht im Café und nicht in der Stadt. Ich bin … = zu Hause; lecker; getrennt
+O immer; oft; manchmal; *müde = The others say how often.
+T Paul kocht
+Paul: Heute koche ich! = Today I'm cooking!
+Lena: Du? Du kochst nie. Du schläfst immer. = You? You never cook. You're always sleeping.
+Paul: Nein, manchmal koche ich. = No, sometimes I cook.
+Luc: Und was essen wir? = And what are we eating?
+Paul: Brot. = Bread.
+Lena: Brot und …? = Bread and …?
+Paul: Noch ein Brot. Ich bin müde. = Another bread. I'm tired.
+Q+ Paul ist müde. = Paul is tired.
+Q- Lena kocht heute. = Lena is cooking today.
+# Von früh bis spät | Morning, noon, evening, and what you do
+G Parts of the day :: **am** Morgen · **am** Mittag · **am** Abend\nMorgen with a capital = the morning; morgen = tomorrow.
+G More split verbs :: **ein|kaufen**: Ich kaufe ein.\n**fern|sehen**: Ich sehe fern · du s**ie**hst fern.\nfahren: ich fahre · du f**ä**hrst · er/sie f**ä**hrt
+W der Morgen; der Mittag; der Abend; machen; einkaufen; fernsehen; fahren; das Frühstück
+X mache machst macht kaufe kaufst kauft ein sehe siehst sieht fern fahre fährst fährt
+S Was machst du heute Abend? = What are you doing this evening?
+S Am Morgen trinke ich Kaffee. ~ Ich trinke am Morgen Kaffee. = In the morning I drink coffee.
+S Am Mittag esse ich einen Salat. ~ Ich esse am Mittag einen Salat. = At noon I eat a salad.
+S Am Abend machen wir Suppe. ~ Wir machen am Abend Suppe. = In the evening we make soup.
+S 2:Ich kaufe am Samstag ein. ~ Am Samstag kaufe ich ein. = I go shopping on Saturday.
+S 2:Am Abend sieht Oma fern. ~ Oma sieht am Abend fern. = In the evening grandma watches TV.
+S 2:Fährst du nach Berlin? = Are you driving to Berlin?
+S 2:Das Frühstück ist lecker. = The breakfast is tasty.
+S 2:Er fährt am Morgen zur Arbeit. ~ Am Morgen fährt er zur Arbeit. = He drives to work in the morning.
+R Brot, Ei und Kaffee am Morgen: das … = Frühstück; Handy; Bier
+O Morgen; Mittag; Abend; *Frühstück = The others are parts of the day.
+T Was macht Oma?
+Lena: Oma, was machst du heute? = Grandma, what are you doing today?
+Helga: Am Morgen kaufe ich ein. = In the morning I go shopping.
+Lena: Und am Mittag? = And at noon?
+Helga: Am Mittag fahre ich nach Hause und koche. = At noon I drive home and cook.
+Lena: Und am Abend siehst du fern? = And in the evening you watch TV?
+Helga: Nein! Am Abend trinke ich Bier im Café! = No! In the evening I drink beer in the café!
+Q+ Oma kauft am Morgen ein. = Grandma goes shopping in the morning.
+Q- Am Abend sieht Oma fern. = Grandma watches TV in the evening.
+# Meine Wohnung | Rooms, big and small
+G es gibt :: **Es gibt** ein Bad. = There is a bathroom.\nA der word takes einen: Es gibt **einen** Park.
+G Describing :: After « is », the adjective never changes:\nDie Küche ist **groß**. · Das Bad ist **klein**.
+W die Wohnung; das Zimmer; die Küche; das Bad; groß; klein; es gibt; neu
+X hier
+S Meine Wohnung ist in Berlin. = My flat is in Berlin.
+S Wo ist das Bad? = Where is the bathroom?
+S Die Wohnung hat drei Zimmer. = The flat has three rooms.
+S Paul ist in der Küche. = Paul is in the kitchen.
+S Die Küche ist sehr klein. = The kitchen is very small.
+S Das Zimmer ist nicht groß. = The room is not big.
+S Es gibt kein Bad! = There is no bathroom!
+S Ist die Wohnung neu? = Is the flat new?
+S In Berlin gibt es eine Wohnung. ~ Es gibt eine Wohnung in Berlin. = There is a flat in Berlin.
+R Hier koche ich. = die Küche; das Bad; das Handy
+R Hier dusche ich. = das Bad; die Küche; das Café
+O Küche; Bad; Zimmer; *Kuchen = Küche is a kitchen, Kuchen is a cake. Mind the ü!
+T Die neue Wohnung
+Frau Weber: Hier ist die Wohnung. = Here is the flat.
+Luc: Ist das die Küche? Sie ist sehr klein. = Is that the kitchen? It is very small.
+Frau Weber: Nein, das ist das Bad. = No, that's the bathroom.
+Luc: Und wo ist die Küche? = And where is the kitchen?
+Frau Weber: Das Bad ist die Küche. = The bathroom is the kitchen.
+Luc: Gut. Ich dusche und koche zusammen! = Okay. I'll shower and cook at the same time!
+Q+ Das Bad ist sehr klein. = The bathroom is very small.
+Q- Es gibt eine große Küche. = There is a big kitchen.
+# Tisch, Stuhl, Bett | Furniture and what you need
+G brauchen :: Ich **brauche** einen Tisch. = I need a table.\nder → **einen** · die → **eine** · das → **ein**
+G Say no to furniture :: Ich brauche **keinen** Tisch, **keine** Lampe, **kein** Bett.
+W der Tisch; der Stuhl; das Bett; brauchen; das Sofa; der Schrank; die Lampe; der Kühlschrank
+X brauche brauchst braucht auf dem
+S Ich brauche einen Tisch. = I need a table.
+S Brauchst du ein Bett? = Do you need a bed?
+S Der Stuhl ist neu. = The chair is new.
+S Das Bett ist zu Hause. = The bed is at home.
+S Wir brauchen einen Kühlschrank. = We need a fridge.
+S Die Katze schläft auf dem Sofa. = The cat sleeps on the sofa.
+S Der Schrank ist groß, das Zimmer ist klein. = The wardrobe is big, the room is small.
+S Die Lampe kostet zwanzig Euro. = The lamp costs twenty euros.
+S Mein Kühlschrank hat keinen Käse! = My fridge has no cheese!
+R Die Milch und der Käse sind hier. = der Kühlschrank; das Bett; die Lampe
+O Tisch; Stuhl; Schrank; *Suppe = You can't sit on soup.
+T Paul braucht nichts
+Luc: Paul, hast du einen Tisch? = Paul, do you have a table?
+Paul: Nein, ich esse im Bett. = No, I eat in bed.
+Luc: Hast du einen Stuhl? = Do you have a chair?
+Paul: Nein, ich habe ein Bett. = No, I have a bed.
+Luc: Was brauchst du? = What do you need?
+Paul: Einen Kühlschrank … am Bett! = A fridge … by the bed!
+Q+ Paul hat ein Bett. = Paul has a bed.
+Q- Paul isst am Tisch. = Paul eats at the table.
+# Schön hell hier! | Describe a home you like
+G zu + adjective :: **zu** = too: Das ist **zu teuer**. = That's too expensive.
+G Building words :: German glues words together, and the last one gives the gender:\nschlafen + **das** Zimmer = **das** Schlafzimmer
+W das Fenster; der Balkon; hell; dunkel; das Schlafzimmer; das Wohnzimmer; gemütlich; teuer
+X zu
+S Das Fenster ist sehr groß. = The window is very big.
+S Die Küche ist hell. = The kitchen is bright.
+S Mein Zimmer ist dunkel. = My room is dark.
+S Es gibt einen Balkon. = There is a balcony.
+S Das Wohnzimmer ist gemütlich. = The living room is cosy.
+S Die Wohnung ist zu teuer. = The flat is too expensive.
+S Das Schlafzimmer hat kein Fenster. = The bedroom has no window.
+S Wir frühstücken auf dem Balkon. = We have breakfast on the balcony.
+S Das Sofa ist teuer, aber gemütlich. = The sofa is expensive but cosy.
+R Hier steht das Bett. = das Schlafzimmer; der Balkon; die Küche
+O hell; dunkel; gemütlich; *Fenster = The others describe a room.
+T Zu teuer
+Frau Weber: Das Wohnzimmer ist hell und gemütlich. = The living room is bright and cosy.
+Luc: Sehr gut! Und das Schlafzimmer? = Very good! And the bedroom?
+Frau Weber: Klein und dunkel. Gut schlafen! = Small and dark. Good for sleeping!
+Luc: Gibt es einen Balkon? = Is there a balcony?
+Frau Weber: Ja, aber dort wohnt Kartoffel. = Yes, but Kartoffel lives there.
+Luc: Und was kostet die Wohnung? = And what does the flat cost?
+Frau Weber: Hundert Euro … und Fisch! = A hundred euros … and fish!
+Q+ Das Wohnzimmer ist hell. = The living room is bright.
+Q- Die Katze wohnt in der Küche. = The cat lives in the kitchen.
+# In der Stadt | Places in town
+G Where? in + dem/der :: **im** Park (in dem) · **im** Kino · **in der** Bank\nder and das become **dem**, die becomes **der** when you say where you are.
+G Asking for a place :: **Wo ist hier** der Bahnhof? = Where is the station around here?\n**Gibt es hier** ein Café? = Is there a café here?
+W der Bahnhof; der Supermarkt; das Restaurant; der Park; das Kino; die Bank; die Post; die Apotheke
+X spielen ins
+S Wo ist der Bahnhof? = Where is the station?
+S Das Restaurant ist sehr teuer. = The restaurant is very expensive.
+S Gibt es hier einen Supermarkt? = Is there a supermarket here?
+S Die Kinder spielen im Park. = The children are playing in the park.
+S Oma ist in der Apotheke. = Grandma is in the pharmacy.
+S Am Samstag gehen wir ins Kino. ~ Wir gehen am Samstag ins Kino. = On Saturday we're going to the cinema.
+S Die Bank ist neu und groß. = The bank is new and big.
+S Lena arbeitet in der Post. = Lena works in the post office.
+S Entschuldigung, wo ist hier eine Apotheke? = Excuse me, where is there a pharmacy here?
+R Hier kaufe ich Brot, Milch und Käse. = der Supermarkt; die Bank; das Kino
+O Bank; Post; Apotheke; *Banane = You can eat a Banane, not a Bank.
+T Wo ist der Bahnhof?
+Luc: Entschuldigung, wo ist der Bahnhof? = Excuse me, where is the station?
+Helga: Der Bahnhof? Hier ist das Kino. = The station? Here is the cinema.
+Luc: Ja, aber ich brauche den Bahnhof. = Yes, but I need the station.
+Helga: Im Park gibt es ein Café! = There's a café in the park!
+Luc: Und der Bahnhof …? = And the station …?
+Helga: Du brauchst keinen Bahnhof. Du brauchst Kuchen! = You don't need a station. You need cake!
+Q+ Es gibt ein Café im Park. = There is a café in the park.
+Q- Luc möchte ins Kino. = Luc wants to go to the cinema.
+# Bus oder Fahrrad? | Getting around
+G mit :: **mit dem** Bus · **mit dem** Auto · **mit der** U-Bahn\nmit always gives dem (der/das) or der (die).
+G Going places :: Ich **fahre** mit dem Fahrrad. (on wheels)\nIch **gehe zu Fuß**. (on foot)
+W der Bus; die U-Bahn; das Auto; das Fahrrad; die Straßenbahn; die Haltestelle; zu Fuß; weit
+X mit einem
+S Der Bus kommt um acht Uhr. = The bus comes at eight o'clock.
+S Ich fahre mit dem Fahrrad. = I go by bike.
+S Fährst du mit der U-Bahn? = Are you taking the underground?
+S Das Auto ist zu teuer. = The car is too expensive.
+S Wo ist die Haltestelle? = Where is the stop?
+S Wir gehen zu Fuß nach Hause. = We walk home.
+S Ist der Bahnhof weit? = Is the station far?
+S Die Straßenbahn fährt am Sonntag nicht. ~ Am Sonntag fährt die Straßenbahn nicht. = The tram doesn't run on Sunday.
+S Oma fährt mit dem Auto, sehr spät! = Grandma drives the car, very late!
+R Hier kommt der Bus. = die Haltestelle; der Kühlschrank; das Schlafzimmer
+O Bus; Auto; Fahrrad; *Haltestelle = The others move.
+T Oma fährt
+Helga: Luc, ich fahre nach Hause. Kommst du? = Luc, I'm driving home. Are you coming?
+Luc: Fahren wir mit dem Bus? = Are we taking the bus?
+Helga: Nein, mit dem Fahrrad! = No, by bike!
+Luc: Mit einem Fahrrad? Wir sind zwei! = With one bike? There are two of us!
+Helga: Ja, du gehst zu Fuß. = Yes, you're walking.
+Luc: Ist es weit? = Is it far?
+Helga: Tschüss! = Bye!
+Q+ Oma hat ein Fahrrad. = Grandma has a bike.
+Q- Luc fährt mit dem Bus. = Luc takes the bus.
+# Links, rechts, geradeaus | Ask for and give directions
+G Giving directions :: Gehen Sie **geradeaus**, dann **links**. = Go straight on, then left.\nVerb first + Sie = a polite instruction.
+G neben :: **neben dem** Park · **neben der** Post = next to\n**in der Nähe** = nearby
+W links; rechts; geradeaus; die Straße; die Ampel; neben; in der Nähe; der Platz
+X an
+S Gehen Sie links! = Go left! (formal)
+S Die Bank ist rechts. = The bank is on the right.
+S Gehen Sie geradeaus, dann rechts. = Go straight on, then right. (formal)
+S Die Straße ist sehr dunkel. = The street is very dark.
+S Die Ampel ist sehr hell. = The traffic light is very bright.
+S Das Café ist neben dem Kino. = The café is next to the cinema.
+S Gibt es eine Apotheke in der Nähe? ~ Gibt es in der Nähe eine Apotheke? = Is there a pharmacy nearby?
+S Der Platz ist groß und hell. = The square is big and bright.
+S An der Ampel gehen Sie links. ~ Gehen Sie an der Ampel links. = At the traffic light, go left. (formal)
+R Wir fahren nicht. Wir warten … hier ist eine … = Ampel; Milch; Nase
+O links; rechts; geradeaus; *müde = Müde is not a direction. It is a state of mind.
+T Links ist rechts
+Luc: Entschuldigung, wo ist die Post? = Excuse me, where is the post office?
+Paul: Geradeaus und an der Ampel links. = Straight on and left at the traffic light.
+Luc: Links? Da ist ein Park. = Left? There is a park there.
+Paul: Dann rechts. = Then right.
+Luc: Rechts ist deine Wohnung! = On the right is your flat!
+Paul: Sehr gut! Ich bin müde. Tschüss! = Very good! I'm tired. Bye!
+Q+ Rechts ist Pauls Wohnung. = Paul's flat is on the right.
+Q- Links ist die Post. = The post office is on the left.
+# Was machst du gern? | Hobbies and free time
+G gern again :: Ich spiele **gern** Fußball. = I like playing football.\nIch lese **nicht gern**. = I don't like reading.
+G lesen :: ich lese · du l**ie**st · er/sie l**ie**st\nZeit haben: Ich habe **keine Zeit**. = I have no time.
+W spielen; der Fußball; die Musik; hören; lesen; das Buch; die Zeit; das Hobby
+X spiele spielst spielt höre hörst hört lese liest
+S Ich spiele gern Fußball. = I like playing football.
+S Was hörst du? = What are you listening to?
+S Lena hört Musik. = Lena is listening to music.
+S Die Kinder spielen in der Küche. = The children are playing in the kitchen.
+S Am Abend lese ich ein Buch. ~ Ich lese am Abend ein Buch. = In the evening I read a book.
+S Hast du heute Zeit? = Do you have time today?
+S Mein Hobby ist Musik. = My hobby is music.
+S Paul liest nicht gern. = Paul doesn't like reading.
+S Ich habe keine Zeit, ich lerne Deutsch! = I have no time, I'm learning German!
+R Ich habe hundert … und du liest mich. Was bin ich? = das Buch; der Fußball; das Bett
+O lesen; hören; spielen; *Zeit = The others are activities.
+T Pauls Hobby
+Luc: Paul, spielst du Fußball? = Paul, do you play football?
+Paul: Nein, das ist nicht mein Hobby. = No, that's not my hobby.
+Luc: Liest du gern? = Do you like reading?
+Paul: Manchmal lese ich … die Speisekarte. = Sometimes I read … the menu.
+Luc: Und was ist dein Hobby? = And what is your hobby?
+Paul: Schlafen. Ich bin sehr gut! = Sleeping. I'm very good!
+Q+ Pauls Hobby ist Schlafen. = Paul's hobby is sleeping.
+Q- Paul spielt gern Fußball. = Paul likes playing football.

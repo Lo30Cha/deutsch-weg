@@ -5,20 +5,12 @@ window.COURSE_SECTIONS = [
   "cefr": "A1",
   "color": "#58cc02",
   "files": [
-   "a1-u01.js",
-   "a1-u02.js",
-   "a1-u03.js",
-   "a1-u04.js",
-   "a1-u05.js",
-   "a1-u06.js",
-   "a1-u07.js",
-   "a1-u08.js",
-   "a1-u09.js",
-   "a1-u10.js",
-   "a1-u11.js",
-   "a1-u12.js",
-   "a1-u13.js",
-   "a1-u14.js"
+   "a1-1.js",
+   "a1-2.js",
+   "a1-3.js",
+   "a1-4.js",
+   "a1-5.js",
+   "a1-6.js"
   ]
  },
  {

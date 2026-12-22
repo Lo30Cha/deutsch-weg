@@ -1,0 +1,278 @@
+# Lieber tanzen! | Say what you prefer
+G lieber :: gern → **lieber**: Ich tanze **lieber**. = I prefer dancing.\nIch trinke lieber Tee **als** Kaffee. = I prefer tea to coffee.
+G ins or im? :: Ich gehe **ins** Kino. (moving there)\nIch bin **im** Kino. (already there)
+W schwimmen; tanzen; wandern; reisen; der Film; das Konzert; lieber; toll
+X tanze tanzt schwimme schwimmt schwimmst wandere wandert wanderst reise reist als ins finde
+S Ich schwimme gern. = I like swimming.
+S Tanzt du gern? = Do you like dancing?
+S Am Sonntag wandern wir. ~ Wir wandern am Sonntag. = On Sunday we go hiking.
+S Meine Eltern reisen oft. = My parents travel often.
+S Der Film ist toll! = The film is great!
+S Ich trinke lieber Tee als Kaffee. = I prefer tea to coffee.
+S Gehst du heute ins Konzert? = Are you going to the concert today?
+S Oma tanzt lieber. = Grandma prefers dancing.
+S Paul schläft im Konzert. = Paul sleeps at the concert.
+R Ich mache das im Wasser. = schwimmen; lesen; wandern
+O tanzen; wandern; schwimmen; *Film = The others make you move.
+T Kino oder Konzert?
+Lena: Gehen wir heute Abend ins Kino? = Shall we go to the cinema this evening?
+Luc: Ich gehe lieber ins Konzert. = I'd rather go to the concert.
+Paul: Ich schlafe lieber. = I'd rather sleep.
+Helga: Und ich tanze lieber! = And I'd rather dance!
+Lena: Oma! Es ist elf Uhr! = Grandma! It's eleven o'clock!
+Helga: Toll! Um elf Uhr tanze ich immer. = Great! I always dance at eleven o'clock.
+Q+ Oma tanzt gern. = Grandma likes dancing.
+Q- Luc geht lieber ins Kino. = Luc prefers going to the cinema.
+# Kannst du das? | Can and want
+G können, wollen :: ich **kann**, du **kannst**, er/sie **kann**, wir können\nich **will**, du **willst**, er/sie **will**, wir wollen
+G The end of the sentence :: The second verb goes to the very end:\nIch kann gut **kochen**. · Willst du heute Fußball **spielen**?
+W können; wollen; vielleicht; leider; die Gitarre; der Sport; die Freizeit; am liebsten
+X kann kannst will willst
+S Kannst du schwimmen? = Can you swim?
+S Ich will nach Hause gehen. = I want to go home.
+S Ich kann heute leider nicht. ~ Heute kann ich leider nicht. = Unfortunately I can't today.
+S Vielleicht kommt Lena morgen. ~ Lena kommt vielleicht morgen. = Maybe Lena is coming tomorrow.
+S Luc kann gut Gitarre spielen. = Luc can play the guitar well.
+S Willst du Sport machen? = Do you want to do sport?
+S In der Freizeit lese ich. ~ Ich lese in der Freizeit. = In my free time I read.
+S Am liebsten esse ich Kuchen. ~ Ich esse am liebsten Kuchen. = Most of all I like eating cake.
+S Meine Katze kann leider nicht kochen. = Unfortunately my cat can't cook.
+R Ich mache Musik, aber ich kann nicht sprechen. = die Gitarre; der Kellner; die Oma
+O vielleicht; leider; manchmal; *Gitarre = The others are little words that colour a sentence.
+T Luc kann alles
+Luc: Ich kann kochen, schwimmen und tanzen. = I can cook, swim and dance.
+Lena: Toll! Kannst du auch Gitarre spielen? = Great! Can you also play the guitar?
+Luc: Ja, sehr gut! = Yes, very well!
+Kartoffel: Miau!! = Meow!!
+Lena: Kartoffel will das leider nicht hören. = Unfortunately Kartoffel doesn't want to hear that.
+Luc: Vielleicht kann ich lieber kochen. = Maybe I'd better cook.
+Q+ Die Katze will keine Musik hören. = The cat doesn't want to hear any music.
+Q- Luc kann nicht schwimmen. = Luc can't swim.
+# Rot, blau, grün | Colours everywhere
+G Colours :: After « is », colours don't change: Das Auto ist **rot**.\n**Welche Farbe** hat das Auto? = What colour is the car?
+G Pronunciation :: gr**ü**n has the French « u », wei**ß** = « vaiss », schwar**z** = « shvarts ».
+W die Farbe; rot; blau; grün; gelb; schwarz; weiß; grau
+X welche hell dunkel
+S Der Apfel ist rot. = The apple is red.
+S Welche Farbe hat das Auto? = What colour is the car?
+S Mein Fahrrad ist blau. = My bike is blue.
+S Der Salat ist grün. = The salad is green.
+S Die Banane ist gelb. = The banana is yellow.
+S Ich trinke den Kaffee schwarz. = I drink my coffee black.
+S Die Milch ist weiß. = The milk is white.
+S Die Katze ist grau und weiß. = The cat is grey and white.
+S Die Ampel ist grün, wir gehen! = The light is green, let's go!
+R Ich bin gelb und sehr lecker. = die Banane; der Tisch; die Milch
+R Welche Farbe hat Milch? = weiß; blau; schwarz
+O rot; gelb; grün; *groß = The others are colours.
+T Die Ampel
+Lena: Paul, die Ampel ist rot! = Paul, the light is red!
+Paul: Nein, sie ist gelb. = No, it's yellow.
+Lena: Jetzt ist sie grün. Wir können gehen. = Now it's green. We can go.
+Paul: Welche Farbe hat das Auto? = What colour is the car?
+Lena: Blau. Wer fährt? = Blue. Who's driving?
+Paul: Oma Helga! Wir warten lieber! = Grandma Helga! We'd better wait!
+Q+ Das Auto ist blau. = The car is blue.
+Q- Luc fährt das Auto. = Luc is driving the car.
+# Was trägst du? | Clothes
+G tragen :: Ich **trage** ein Hemd. = I'm wearing a shirt.\ndu tr**ä**gst · er/sie tr**ä**gt
+G One pair, one word :: **die Hose** is singular in German: Die Hose **ist** blau.\nSchuhe is a plural: Die Schuhe **sind** neu.
+W das Hemd; die Hose; die Jacke; der Schuh; das Kleid; der Pullover; das T-Shirt; der Mantel
+X trage trägst trägt Schuhe
+S Das Hemd ist weiß. = The shirt is white.
+S Paul trägt eine Hose. = Paul is wearing trousers.
+S Die Schuhe sind neu. = The shoes are new.
+S Ich brauche eine Jacke. = I need a jacket.
+S Oma trägt ein Kleid. = Grandma is wearing a dress.
+S Der Pullover ist grün und gelb. = The jumper is green and yellow.
+S Trägst du heute einen Mantel? = Are you wearing a coat today?
+S Das T-Shirt kostet zwölf Euro. = The T-shirt costs twelve euros.
+S Die Katze schläft auf dem Mantel. = The cat is sleeping on the coat.
+R Ich habe einen Bruder, und wir gehen immer zusammen zu Fuß. = der Schuh; das Kleid; der Mantel
+O Hose; Hemd; Jacke; *Tasse = You can't wear a cup.
+T Lucs Mantel
+Luc: Lena, wo ist mein Mantel? = Lena, where is my coat?
+Lena: Der Mantel? Welche Farbe hat er? = The coat? What colour is it?
+Luc: Schwarz. = Black.
+Lena: Jetzt ist er grau. = Now it is grey.
+Luc: Grau? = Grey?
+Lena: Ja, Kartoffel schläft auf dem Mantel. = Yes, Kartoffel is sleeping on the coat.
+Q+ Kartoffel schläft auf dem Mantel. = Kartoffel is sleeping on the coat.
+Q- Der Mantel ist rot. = The coat is red.
+# Passt das? | Go shopping for clothes
+G passen, gefallen :: Die Hose **passt**. = The trousers fit.\nDie Hose **gefällt mir**. = I like the trousers. (they please me)
+G dieser, diese, dieses :: **dies-** copies the ending of der, die, das:\ndies**er** Rock · dies**e** Hose · dies**es** Hemd
+W kaufen; das Geschäft; passen; gefallen; die Größe; anprobieren; billig; dieser / diese / dieses
+X katzen passt gefällt probiere an
+S Ich möchte eine Jacke kaufen. = I'd like to buy a jacket.
+S Das Geschäft ist neu. = The shop is new.
+S Die Hose passt nicht. = The trousers don't fit.
+S Das Kleid gefällt mir. = I like the dress.
+S Kann ich das anprobieren? = Can I try that on?
+S Dieses Hemd ist zu klein. = This shirt is too small.
+S Welche Größe haben Sie? = What size are you? (formal)
+S Diese Schuhe sind billig. = These shoes are cheap.
+S Dieser Mantel ist toll, aber zu teuer. = This coat is great but too expensive.
+R Nicht teuer, sondern … = billig; dunkel; müde
+O kaufen; zahlen; anprobieren; *schlafen = The others happen in a shop.
+T Größe Kartoffel
+Luc: Dieser Pullover gefällt mir. = I like this jumper.
+Verkäuferin: Möchten Sie ihn anprobieren? = Would you like to try it on?
+Luc: Ja. … Er ist zu klein! = Yes. … It's too small!
+Verkäuferin: Das ist ein Pullover für Katzen. = That is a jumper for cats.
+Luc: Toll! Ist er billig? = Great! Is it cheap?
+Verkäuferin: Zwanzig Euro. = Twenty euros.
+Kartoffel: Miau! Das passt! = Meow! It fits!
+Q+ Der Pullover ist für Katzen. = The jumper is for cats.
+Q- Der Pullover ist zu groß. = The jumper is too big.
+# Was sind Sie von Beruf? | Jobs
+G No article :: Ich bin **Ingenieur**. = I am **an** engineer.\nNo ein/eine with jobs. 🇫🇷 Comme en français : « je suis ingénieur ».
+G -in for women :: der Lehrer → die Lehrer**in** · der Koch → die K**ö**ch**in**\n**von Beruf** = by profession · **bei** = at (a company)
+W der Beruf; der Lehrer; die Lehrerin; der Koch; der Verkäufer; die Ingenieurin; das Büro; die Firma
+X von bei
+S Was sind Sie von Beruf? = What do you do for a living? (formal)
+S Meine Mutter ist Lehrerin. = My mother is a teacher.
+S Der Koch arbeitet am Abend. ~ Am Abend arbeitet der Koch. = The cook works in the evening.
+S Der Lehrer spricht drei Sprachen. = The teacher speaks three languages.
+S Mein Büro ist klein und hell. = My office is small and bright.
+S Die Firma ist in Berlin. = The company is in Berlin.
+S Die Ingenieurin arbeitet bei Siemens. = The engineer works at Siemens.
+S Der Verkäufer trägt ein Hemd. = The salesman is wearing a shirt.
+S Leider ist mein Koch müde. ~ Mein Koch ist leider müde. = Unfortunately my cook is tired.
+R Ich arbeite in der Küche. = der Koch; der Lehrer; die Ingenieurin
+O Lehrer; Koch; Verkäufer; *Kühlschrank = A Kühlschrank also works all day, but it is not a person.
+T Was ist Kartoffel von Beruf?
+Frau Weber: Luc, was sind Sie von Beruf? = Luc, what do you do for a living?
+Luc: Ich bin Ingenieur. Die Firma ist in Berlin. = I'm an engineer. The company is in Berlin.
+Frau Weber: Toll! Und Paul? = Great! And Paul?
+Luc: Kellner … und manchmal Koch. = Waiter … and sometimes cook.
+Frau Weber: Und die Katze? = And the cat?
+Luc: Sie ist Lehrerin: Sie lernt nicht, sie spricht! = She is a teacher: she doesn't learn, she talks!
+Q+ Luc ist Ingenieur. = Luc is an engineer.
+Q- Paul ist Lehrer. = Paul is a teacher.
+# Im Büro | First day at work
+G müssen :: ich **muss** · du **musst** · er/sie **muss** · wir müssen\nThe other verb goes to the end: Ich muss heute **arbeiten**.
+G At work :: **der Termin** = an appointment, a date in the diary\n**die Besprechung** = a meeting\n**pünktlich** = on time. Germans take this one seriously!
+W der Chef; die Kollegin; der Kollege; müssen; der Termin; die Besprechung; die E-Mail; pünktlich
+X muss musst schreibe schreibt schreiben
+S Mein Chef ist immer pünktlich. = My boss is always on time.
+S Ich muss heute arbeiten. ~ Heute muss ich arbeiten. = I have to work today.
+S Meine Kollegin heißt Anna. = My colleague's name is Anna.
+S Der Kollege kommt aus Österreich. = The colleague comes from Austria.
+S Musst du eine E-Mail schreiben? = Do you have to write an email?
+S Die Besprechung ist um zehn Uhr. = The meeting is at ten o'clock.
+S Ich habe am Dienstag einen Termin. ~ Am Dienstag habe ich einen Termin. = I have an appointment on Tuesday.
+S Mein Kollege ist leider nicht pünktlich. = My colleague is unfortunately not on time.
+S Der Chef schläft in der Besprechung! = The boss is sleeping in the meeting!
+R Acht Uhr ist acht Uhr. Ich bin immer … = pünktlich; grau; lecker
+O Chef; Kollege; Kollegin; *Termin = The others are people.
+T Die Besprechung
+Frau Weber: Guten Morgen, Luc. Die Besprechung ist um neun. = Good morning, Luc. The meeting is at nine.
+Luc: Gut, ich bin pünktlich! = Good, I'm on time!
+Frau Weber: Es ist zehn nach neun. = It's ten past nine.
+Luc: Entschuldigung! Die U-Bahn … = Sorry! The underground …
+Frau Weber: Sie wohnen neben dem Büro! = You live next to the office!
+Luc: Ja … Kartoffel muss immer frühstücken. = Yes … Kartoffel always has to have breakfast.
+Q+ Luc ist nicht pünktlich. = Luc is not on time.
+Q- Die Besprechung ist um zehn. = The meeting is at ten.
+# Wann hast du Geburtstag? | Dates and birthdays
+G Dates :: der **erste**, der **zweite**, der **dritte** … der vier**te**\n**am ersten** Januar = on the first of January
+G Months :: Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember\n**im** Januar = in January. All of them are der words.
+W der Monat; der Januar; das Datum; der Geburtstag; der erste; der zweite; der dritte; schön
+X Geburtstage Mai Juni Juli August ersten zweiten dritten hat
+S Wann hast du Geburtstag? = When is your birthday?
+S Ich habe im Januar Geburtstag. ~ Im Januar habe ich Geburtstag. = My birthday is in January.
+S Der Monat hat dreißig Tage. = The month has thirty days.
+S Das Datum ist nicht gut. = The date is not good.
+S Heute ist der erste Mai. = Today is the first of May.
+S Am zweiten Juni kommt Oma. ~ Oma kommt am zweiten Juni. = Grandma is coming on the second of June.
+S Der dritte Termin ist am Freitag. ~ Am Freitag ist der dritte Termin. = The third appointment is on Friday.
+S Das Kleid ist sehr schön! = The dress is very beautiful!
+S Mein Geburtstag ist ein schöner Tag. = My birthday is a beautiful day.
+R Ich komme jedes Jahr, und dann gibt es Kuchen. = der Geburtstag; der Termin; das Datum
+O erste; zweite; dritte; *Geburtstag = The others are ordinal numbers.
+T Omas Geburtstag
+Lena: Oma, wann hast du Geburtstag? = Grandma, when is your birthday?
+Helga: Heute! = Today!
+Lena: Heute ist der dritte Mai. = Today is the third of May.
+Helga: Ja, und am zweiten Juni auch. = Yes, and on the second of June too.
+Lena: Zwei Geburtstage? Du bist jetzt sehr alt! = Two birthdays? You're very old now!
+Helga: Nein, ich esse gern Kuchen! = No, I like eating cake!
+Q+ Oma isst gern Kuchen. = Grandma likes eating cake.
+Q- Heute ist der erste Januar. = Today is the first of January.
+# Von Kopf bis Fuß | Parts of the body
+G Body parts and articles :: Mostly der and das: **der** Kopf, **der** Fuß, **das** Auge, **das** Bein.\nTwo common die words: **die** Hand, **die** Nase.
+G Plurals :: das Auge → die Aug**en** · das Ohr → die Ohr**en** · die Hand → die H**ä**nd**e**
+W der Kopf; das Auge; die Nase; die Hand; der Fuß; das Ohr; der Bauch; das Bein
+X Augen Ohren Beine Hände lang
+S Der Kopf ist groß. = The head is big.
+S Du hast schöne Augen. = You have beautiful eyes.
+S Meine Nase ist rot. = My nose is red.
+S Die Hand ist klein. = The hand is small.
+S Die Katze hat vier Beine. = The cat has four legs.
+S Meine Ohren sind sehr groß. = My ears are very big.
+S Der Fuß passt nicht in den Schuh. = The foot doesn't fit in the shoe.
+S Pauls Bauch hört man im Büro! = You can hear Paul's belly in the office!
+S Hast du zwei Hände frei? = Do you have two hands free?
+R Ich höre Musik. Ich brauche meine … = Ohren; Füße; Augen
+O Auge; Nase; Ohr; *Fuß = The others are on your head.
+T Kartoffel beim Yoga
+Lena: Kopf links, Bein rechts! = Head left, leg right!
+Luc: Mein Bein? Wo ist mein Bein? = My leg? Where is my leg?
+Lena: Hand auf den Bauch! = Hand on your belly!
+Luc: Das ist Pauls Bauch! = That is Paul's belly!
+Paul: Ich schlafe … = I'm sleeping …
+Lena: Kartoffel kann das sehr gut! = Kartoffel can do that very well!
+Q+ Paul schläft. = Paul is sleeping.
+Q- Luc macht das sehr gut. = Luc does it very well.
+# Aua! | At the doctor's
+G Mein Kopf tut weh :: **weh|tun** splits: Mein Kopf **tut weh**. = My head hurts.\nPlural: Meine Beine **tun weh**.
+G Was fehlt Ihnen? :: The doctor asks **Was fehlt Ihnen?** = What's wrong?\n**zum** Arzt gehen = to go to the doctor
+W krank; gesund; der Arzt; wehtun; die Ärztin; der Rücken; der Hals; der Zahn
+X tut weh tun zum
+S Ich bin heute krank. ~ Heute bin ich krank. = I am ill today.
+S Mein Bauch tut weh. = My belly hurts.
+S Gemüse ist gesund. = Vegetables are healthy.
+S Er muss zum Arzt gehen. = He has to go to the doctor.
+S Mein Rücken tut sehr weh. = My back hurts a lot.
+S Die Ärztin ist sehr gut. = The doctor (woman) is very good.
+S Der Hals ist rot. = The throat is red.
+S Der Zahn tut am Abend weh. ~ Am Abend tut der Zahn weh. = The tooth hurts in the evening.
+S Bist du krank oder müde? = Are you ill or tired?
+R Kuchen, Kuchen, Kuchen … jetzt tut er weh! = der Zahn; der Tisch; der Arzt
+O Rücken; Hals; Zahn; *Arzt = The others can hurt. The doctor helps.
+T Paul ist krank
+Ärztin: Guten Tag. Was tut weh? = Hello. What hurts?
+Paul: Der Kopf, der Hals und der Rücken. = My head, my throat and my back.
+Ärztin: Und der Bauch? = And your belly?
+Paul: Mein Bauch möchte Kuchen. = My belly would like cake.
+Ärztin: Sie sind gesund, Herr Paul. = You are healthy, Mr Paul.
+Paul: Gesund? Muss ich jetzt arbeiten? = Healthy? Do I have to work now?
+Q+ Paul ist gesund. = Paul is healthy.
+Q- Pauls Bauch tut weh. = Paul's belly hurts.
+# Gute Besserung! | Advice, permission, and the end of A1
+G sollen, dürfen :: **sollen** = should (someone told you to): Ich **soll** Tee trinken.\n**dürfen** = to be allowed to: Du **darfst** nicht arbeiten.\nich/er **soll, darf** · du **sollst, darfst**
+G You made it :: These are all the modal verbs of A1: können, wollen, müssen, sollen, dürfen.\nAll of them send the second verb to the end.
+W die Tablette; das Fieber; sollen; Gute Besserung!; die Erkältung; dürfen; der Arm; der Körper
+X soll sollst darf darfst
+S Ich habe Fieber. = I have a fever.
+S Du sollst eine Tablette nehmen. = You should take a tablet.
+S Du bist krank? Gute Besserung! = You're ill? Get well soon!
+S Paul soll viel Wasser trinken. = Paul should drink a lot of water.
+S Ich habe eine Erkältung. = I have a cold.
+S Darf ich nach Hause gehen? = May I go home?
+S Mein Arm tut weh. = My arm hurts.
+S Sport ist gut für den Körper. = Sport is good for the body.
+S Du darfst heute nicht arbeiten. ~ Heute darfst du nicht arbeiten. = You're not allowed to work today.
+R Du bist krank. Ich sage: … = Gute Besserung!; Stimmt so.; Was darf es sein?
+O Fieber; Erkältung; krank; *gesund = The others mean a day in bed.
+T Alle für Luc
+Luc: Ich habe Fieber. Mein Körper tut weh. = I have a fever. My body hurts.
+Lena: Du sollst Tee trinken und schlafen. = You should drink tea and sleep.
+Paul: Schlafen! Das kann ich gut! = Sleeping! I'm good at that!
+Helga: Hier ist Suppe. Und Kuchen. = Here is soup. And cake.
+Luc: Danke! Darf ich Käse essen? = Thank you! May I eat cheese?
+Lena: Den Käse hat leider Kartoffel. = Unfortunately Kartoffel has the cheese.
+Kartoffel: Miau. Gute Besserung! = Meow. Get well soon!
+Q+ Luc hat Fieber. = Luc has a fever.
+Q- Luc isst Käse. = Luc eats cheese.

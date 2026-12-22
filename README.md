@@ -2,9 +2,10 @@
 
 Appli d'apprentissage de l'allemand, style Duolingo, du niveau zéro jusqu'au B1. Pensée d'abord pour le téléphone.
 
-- 38 unités (14 A1, 12 A2, 12 B1), 190 leçons, environ 2 050 exercices et 870 mots.
-- Chaque unité : 3 leçons (avec cartes « Nouveau mot »), une répétition après chaque leçon, une histoire en dialogue, une révision, une leçon « Maîtrise » et un guide de grammaire.
-- Les répétitions sont générées à partir des mots de l'unité, en priorité ceux que tu connais le moins.
+- 114 petites unités (42 A1, 36 A2, 36 B1), 1 378 leçons, 6 à 9 mots nouveaux par unité.
+- Chaque unité fait revenir ses mots dans 9 à 14 leçons : découverte, répétition, mémoire, phrases, écoute, histoire, dialogue à jouer, chrono, écriture, maîtrise.
+- Les leçons « Rappel » font revenir les mots et les phrases des unités précédentes, à intervalles croissants.
+- Rythme conseillé : 2 leçons et 1 pratique par jour, soit environ 23 mois.
 - Série, cœurs, XP, objectif du jour, pratique des points faibles, liste de vocabulaire, profil et badges.
 - Audio : voix allemande (de-DE) du navigateur ou du téléphone.
 - Progression enregistrée dans le navigateur (export/import dans Profil).
@@ -13,10 +14,14 @@ Appli d'apprentissage de l'allemand, style Duolingo, du niveau zéro jusqu'au B1
 
 - `index.html` : l'interface (HTML, CSS et JS sans dépendance ni build).
 - `content/index.js` : le manifeste des sections et des fichiers d'unités.
-- `content/<niveau>-uNN.js` : une unité par fichier.
+- `content/<niveau>-uNN.js` : plusieurs unités par fichier. Fichiers générés : le A1 vient de `tools/a1/*.txt`.
 - `docs/SCHEMA.md` : le format des données (types d'exercices).
 - `docs/CURRICULUM.md` : le programme unité par unité.
 
 ## Lancer en local
 
 Ouvrir `index.html` dans un navigateur, ou servir le dossier : `python3 -m http.server`.
+
+## Modifier
+
+- Contenu A1 : `tools/a1/*.txt`, puis `compile.js`. Interface : `tools/ui/src`, puis `build.js`. Les chemins en tête des deux scripts sont à adapter.

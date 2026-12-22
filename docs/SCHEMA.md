@@ -111,3 +111,10 @@ German text in any field can be spoken by the UI with the browser's de-DE voice.
 Content writers: mix types in every lesson (at least 4 different types per lesson), progress
 from recognition (pick, mc, match) to production (build, type, listen). Every new word appears
 in the unit vocab. Keep sentences natural, correct German; correct umlauts and ß.
+
+## Ajouts de décembre 2026
+
+- Un fichier peut contenir plusieurs unités.
+- Unité : `sentences: [{de, en, alt?}]` (phrases réutilisées par les leçons générées), `oldId` (ancienne unité, pour garder la progression).
+- Leçon : `words` (mots introduits), `tips` (numéros des sections du guide montrées en « Point clé »).
+- Les autres leçons (répétition, mémoire, dialogue, rappel…) sont générées par `tools/ui/src/app5.js`.

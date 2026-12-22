@@ -604,6 +604,35 @@ h2.title { font-size: 24px; font-weight: 900; margin: 6px 0 12px; }
 .intro-card .tr { font-size: 19px; font-weight: 700; display: flex; flex-direction: column; gap: 2px; margin-top: 4px; }
 .intro-card .gtag { margin-top: 6px; font-size: 13px; font-weight: 800; color: #fff; background: var(--gc); padding: 3px 12px; border-radius: 10px; }
 .intro-tip { font-size: 14px; margin: 4px 0 0; }
+
+/* ---- small units, daily plan, games ---- */
+.unit-banner { cursor: pointer; }
+.unit-banner.mini { margin-bottom: 10px; padding-block: 10px; }
+.unit-banner.mini p { display: none; }
+.unit-banner.mini h3 { font-size: 17px; }
+.plan { border: 2px solid var(--line); border-radius: var(--radius); padding: 12px 14px; margin: 14px 0 0; }
+.pds { display: flex; gap: 8px; margin-top: 8px; }
+.pd { flex: 1; min-height: 48px; display: flex; align-items: center; justify-content: center; gap: 5px; border: 2px solid var(--line); border-radius: 14px; background: var(--card); color: var(--text); font: inherit; font-size: 15px; font-weight: 800; }
+button.pd { border-color: var(--blue); color: var(--blue); }
+.pd.on, button.pd.on { background: var(--pri-tint); border-color: var(--pri); color: var(--text); }
+.pd svg { width: 15px; height: 15px; color: var(--pri); flex: none; }
+.tip-card { border: 2px solid var(--line); border-radius: 22px; background: var(--card); padding: 18px 16px; margin-top: 6px; }
+.tip-card h3 { margin: 0 0 8px; font-size: 24px; line-height: 1.2; }
+.tip-card .body { white-space: pre-line; font-size: 17px; line-height: 1.55; margin-bottom: 14px; }
+.reply { margin: 6px 0 10px; } .reply b { font-size: 15px; color: var(--muted); } .reply .speech { margin-top: 4px; }
+.reply-me { font-size: 16px; margin-bottom: 8px; }
+.hear { display: flex; justify-content: center; padding: 14px 0 22px; } .hear .spk { width: 92px; height: 92px; border-radius: 26px; } .hear .spk svg { width: 46px; height: 46px; }
+.memory { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 10px; }
+.mcard { min-height: 104px; border: 0; border-radius: 16px; background: var(--blue); box-shadow: 0 5px 0 var(--blue-d); color: var(--text); font: inherit; font-size: 15px; padding: 6px 4px; overflow-wrap: anywhere; hyphens: auto; touch-action: manipulation; }
+.mcard .f { display: flex; flex-direction: column; align-items: center; gap: 2px; } .mcard .em { font-size: 34px; line-height: 1.1; }
+.mcard.up { background: var(--card); box-shadow: 0 0 0 2px var(--blue) inset; }
+.mcard.ok { background: var(--pri-tint); box-shadow: 0 0 0 2px var(--pri) inset; }
+.btop { display: flex; justify-content: space-between; font-size: 24px; font-weight: 900; margin-top: 8px; } .btop .bs { color: var(--pri); }
+.bbar { height: 12px; border-radius: 6px; background: var(--grey); overflow: hidden; margin: 6px 0 30px; } .bbar i { display: block; height: 100%; width: 100%; background: var(--gold); }
+.bword { font-size: 34px; line-height: 1.2; font-weight: 900; text-align: center; min-height: 82px; display: flex; align-items: center; justify-content: center; }
+.bans { display: grid; gap: 12px; margin-top: 18px; } .bans .choice { min-height: 64px; justify-content: center; text-align: center; font-size: 18px; }
+.cando { text-align: left; margin-top: 18px; display: grid; gap: 8px; color: var(--text); }
+.l-foot.nobtn { visibility: hidden; }
 </style>
 </head>
 <body>
@@ -754,6 +783,11 @@ var I = {
   trophy: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 3h10v2h3v3a4 4 0 0 1-4 4h-.3A5 5 0 0 1 13 14.9V18h3v3H8v-3h3v-3.1A5 5 0 0 1 8.3 12H8a4 4 0 0 1-4-4V5h3zm0 4H6v1a2 2 0 0 0 1 1.7zm10 0v2.7A2 2 0 0 0 18 8V7z"/></svg>',
   dumbbell: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 10h2V7h3v10H4v-3H2zm20 0h-2V7h-3v10h3v-3h2zM8 11h8v2H8z"/></svg>',
   crown: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 7l4.5 4L12 4l4.5 7L21 7l-2 11H5zM5 19.5h14V21H5z"/></svg>',
+  game: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 3h7v8H4zm9 0h7v8h-7zM4 13h7v8H4zm9 0h7v8h-7z"/></svg>',
+  chat: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3h14a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-7l-5 4.5V17H5a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3z"/></svg>',
+  loop: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.5-3.5M4 13a8 8 0 0 0 14.5 3.5M5 3v5h5M19 21v-5h-5"/></svg>',
+  timer: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 1.5M9.5 2.5h5"/></svg>',
+  pen: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M15.5 3.5l5 5L9 20l-6 1 1-6z"/></svg>',
   lock: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 10V8a5 5 0 0 1 10 0v2h1a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zm2 0h6V8a3 3 0 0 0-6 0z"/></svg>',
   check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
   x: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',
@@ -777,7 +811,7 @@ function defaultState() {
   return {
     v: 1, xp: 0, hearts: HEART_MAX, heartsTs: Date.now(),
     streak: 0, bestStreak: 0, lastDay: "", days: {},
-    done: {}, skipped: {}, words: {}, missed: {}, badges: {},
+    done: {}, skipped: {}, words: {}, missed: {}, badges: {}, chrono: {}, plan: { d: "", l: 0, p: 0 }, contentV: 2,
     stats: { lessons: 0, perfect: 0, practice: 0, stories: 0, tests: 0, seconds: 0 },
     settings: { goal: 20, sfx: true, autoplay: true, rate: 0.9, theme: "auto" },
     created: Date.now()
@@ -786,6 +820,7 @@ function defaultState() {
 function fixState(s) {
   var d = defaultState();
   if (!s || typeof s !== "object") return d;
+  if (!s.contentV) s.contentV = 1; /* saved before the small-unit course */
   for (var k in d) { if (!(k in s) || s[k] === null || typeof s[k] !== typeof d[k]) s[k] = d[k]; }
   for (var k2 in d.settings) { if (!(k2 in s.settings)) s.settings[k2] = d.settings[k2]; }
   for (var k3 in d.stats) { if (typeof s.stats[k3] !== "number") s.stats[k3] = 0; }
@@ -1023,14 +1058,15 @@ function buildCourse(secs, loaded) {
     var unit = {
       id: String(u.id), title: u.title || u.id, description: u.description || "", guide: u.guide || null,
       vocab: (Array.isArray(u.vocab) ? u.vocab : []).filter(function (w) { return w && w.de; }),
-      section: sec, lessons: []
+      section: sec, lessons: [], oldId: u.oldId || null,
+      sentences: (Array.isArray(u.sentences) ? u.sentences : []).filter(function (s) { return s && s.de && s.en; })
     };
     u.lessons.forEach(function (l) {
       if (!l || !l.id || COURSE.lessonById[l.id]) return;
       var exs = (Array.isArray(l.exercises) ? l.exercises : []).filter(validExercise);
       var story = l.kind === "story" && l.story && Array.isArray(l.story.lines) ? l.story : null;
       if (!exs.length && !story) return;
-      var lesson = { id: String(l.id), title: l.title || "", kind: (l.kind === "story" || l.kind === "review") ? l.kind : "lesson", exercises: exs, story: story, unit: unit };
+      var lesson = { id: String(l.id), title: l.title || "", kind: (l.kind === "story" || l.kind === "review") ? l.kind : "lesson", exercises: exs, story: story, unit: unit, words: Array.isArray(l.words) ? l.words : null, tips: Array.isArray(l.tips) ? l.tips : null };
       unit.lessons.push(lesson);
       COURSE.lessonById[lesson.id] = lesson;
     });
@@ -1063,12 +1099,15 @@ function buildCourse(secs, loaded) {
 /* --------------------------- course model --------------------------- */
 function isDone(l) { return !!(state.done[l.id] || state.skipped[l.unit.id]); }
 /* lessons left behind (e.g. repetition nodes added after the learner went further) stay open, not blocking */
+var PATH = null; /* set while the path is drawn, so each node does not rescan the course */
 function maxDoneIndex() {
+  if (PATH) return PATH.max;
   var m = -1;
   for (var i = 0; i < COURSE.lessons.length; i++) if (state.done[COURSE.lessons[i].id]) m = i;
   return m;
 }
 function currentLesson() {
+  if (PATH) return PATH.cur;
   var m = maxDoneIndex();
   for (var i = 0; i < COURSE.lessons.length; i++) if (!isDone(COURSE.lessons[i]) && i > m) return COURSE.lessons[i];
   return null;
@@ -1108,7 +1147,7 @@ function learnedVocab() {
 
 
 /* ------------------------------ shell ------------------------------ */
-var UI = { tab: "learn", vocabQuery: "" };
+var UI = { tab: "learn", vocabQuery: "", open: {} };
 var TABS = [
   { id: "learn", label: "Apprendre", icon: I.path },
   { id: "practice", label: "Pratique", icon: I.practice },
@@ -1262,7 +1301,7 @@ function showCourseSheet() {
   var done = COURSE.lessons.filter(isDone).length;
   openSheet(
     '<div class="big-emoji">🇩🇪</div><h3 class="center">Allemand · de zéro à B1</h3><p class="center muted">' +
-    done + " / " + COURSE.lessons.length + " leçons terminées · " + COURSE.units.length + " unités chargées</p>" +
+    done + " / " + COURSE.lessons.length + " leçons terminées · " + COURSE.units.length + " unités</p><p class=\"center\"><b>" + esc(endEstimate()) + "</b></p>" +
     COURSE.sections.map(function (s) {
       var n = 0, t = 0; s.units.forEach(function (u) { u.lessons.forEach(function (l) { t++; if (isDone(l)) n++; }); });
       return '<div class="setting"><div class="lbl"><b>' + esc(s.title) + "</b><span>" + s.units.length + " unités</span></div><b>" + Math.round(100 * n / Math.max(1, t)) + "%</b></div>";
@@ -1306,7 +1345,7 @@ function openGuide(unit) {
 
 /* ------------------------------ path ------------------------------ */
 var ZIG = [0, 1, 2, 1, 0, -1, -2, -1];
-function nodeIcon(l) { return l.kind === "story" ? I.book : l.kind === "review" ? I.trophy : l.kind === "drill" ? (l.mastery ? I.crown : I.dumbbell) : I.star; }
+function nodeIcon(l) { return l.kind === "story" ? I.book : l.kind === "review" ? I.trophy : l.kind === "drill" ? I[MODES[l.mode].ic] : I.star; }
 function renderPath(v, opts) {
   if (!COURSE.units.length) {
     v.innerHTML = '<div class="empty-msg"><div style="font-size:56px">📦</div>Aucune unité n\'a pu être chargée pour le moment.<br>Réessaie un peu plus tard.</div>';
@@ -1315,15 +1354,20 @@ function renderPath(v, opts) {
   var cur = currentLesson();
   var curUnitIdx = cur ? cur.unit.index : COURSE.units.length;
   var h = "";
+  PATH = null; PATH = { max: maxDoneIndex(), cur: cur };
   var step = Math.min(44, Math.max(30, (Math.min(window.innerWidth, 560) - 120) / 5));
   COURSE.sections.forEach(function (sec) {
     h += '<div class="section-head">' + esc(sec.title) + "</div>";
     sec.units.forEach(function (u) {
       var locked = u.index > curUnitIdx && !unitComplete(u);
       var unitNo = sec.units.indexOf(u) + 1;
-      h += '<div class="unit-banner' + (locked ? " locked" : "") + '" style="--uc:' + esc(sec.color) + '" id="u-' + esc(u.id) + '">' +
-        '<div class="txt"><div class="k">' + esc(sec.cefr || sec.id.toUpperCase()) + " · Unité " + unitNo + "</div><h3>" + esc(u.title) + "</h3><p>" + esc(u.description) + "</p></div>" +
+      var isCur = cur && cur.unit === u, openU = UI.open[u.id] === undefined ? isCur : UI.open[u.id];
+      var nDone = u.lessons.filter(isDone).length;
+      if (isCur) h += planHtml();
+      h += '<div class="unit-banner' + (locked ? " locked" : "") + (openU ? "" : " mini") + '" role="button" tabindex="0" aria-expanded="' + openU + '" data-unit="' + esc(u.id) + '" style="--uc:' + esc(sec.color) + '" id="u-' + esc(u.id) + '">' +
+        '<div class="txt"><div class="k">' + esc(sec.cefr || sec.id.toUpperCase()) + " · Unité " + unitNo + (locked ? "" : " · " + nDone + "/" + u.lessons.length) + "</div><h3>" + esc(u.title) + "</h3><p>" + esc(u.description) + "</p></div>" +
         '<button class="gbtn" data-guide="' + esc(u.id) + '" aria-label="Guide de l\'unité">' + I.guide + "<span>Guide</span></button></div>";
+      if (!openU) return;
       if (locked) h += '<button class="skipbtn" data-skip="' + esc(u.id) + '">🔑 Tester pour sauter ici</button>';
       h += '<div class="path">';
       var mid = Math.floor(u.lessons.length / 2);
@@ -1349,6 +1393,7 @@ function renderPath(v, opts) {
   if (!cur) h += '<div class="empty-msg"><div style="font-size:56px">🏆</div>Tu as terminé tout le cours disponible. Félicitations !</div>';
   if (COURSE.failed.length) h += '<p class="foot-note">' + COURSE.failed.length + " unité(s) pas encore disponible(s).</p>";
   v.innerHTML = h;
+  PATH = null;
 
   /* floating "back to current" button */
   if (cur) {
@@ -1380,12 +1425,12 @@ function onNodeTap(lessonId) {
   var l = COURSE.lessonById[lessonId]; if (!l) return;
   var st = lessonState(l);
   var u = l.unit;
-  var kindLabel = l.kind === "story" ? "Histoire" : l.kind === "review" ? "Révision" : l.kind === "drill" ? (l.mastery ? "Maîtrise" : "Répétition") : "Leçon";
+  var kindLabel = l.kind === "story" ? "Histoire" : l.kind === "review" ? "Révision" : l.kind === "drill" ? MODES[l.mode].t : "Leçon";
   var head = '<div class="center" style="color:' + esc(u.section.color) + ';font-weight:900;font-size:13px;text-transform:uppercase;letter-spacing:.8px">' +
     esc(u.title) + "</div><h3 class=\"center\">" + esc(l.title || kindLabel) + '</h3><p class="center muted">' + kindLabel + " " + (l.pos + 1) + " sur " + u.lessons.length +
-    (l.kind === "drill" ? " · environ 15 exercices" : l.exercises.length ? " · " + l.exercises.length + " exercices" : "") + "</p>" +
-    (l.kind === "drill" ? '<p class="center muted" style="margin-top:0">' + (l.mastery ? "Tous les mots de l'unité, en priorité ceux que tu connais le moins." : "Pour bien retenir : " + esc(l.focus.slice(0, 6).map(function (w) { return w.de; }).join(", ")) + (l.focus.length > 6 ? "…" : "")) + "</p>" :
-     l.newWords && l.newWords.length && !state.done[l.id] ? '<p class="center muted" style="margin-top:0">✨ ' + l.newWords.length + " nouveaux mots</p>" : "");
+    (l.exercises.length ? " · " + l.exercises.length + " exercices" : "") + "</p>" +
+    '<p class="center muted" style="margin-top:0">' + (l.kind === "drill" ? esc(MODES[l.mode].d) :
+      l.newWords && l.newWords.length ? "Nouveaux mots : " + esc(l.newWords.map(function (w) { return w.de; }).join(", ")) : l.kind === "story" ? "Lis, écoute, puis réponds aux questions." : "") + "</p>";
   var btns = "";
   if (st === "current" || st === "open") btns = '<button class="btn" data-start>Commencer · +' + xpBase(l) + " XP</button>";
   else if (st === "done" || st === "passed") btns = '<button class="btn gold" data-start>' + (st === "done" ? "Revoir" : "Faire") + " · +" + xpBase(l) + " XP</button>";
@@ -1451,7 +1496,7 @@ function runSession(o) {
   if (rr) rr.addEventListener("click", safe(function () { showStorySheet(S.story); }));
   $("#mainBtn").addEventListener("click", safe(onMain));
   updateBar();
-  S.intro = (o.intro || []).slice(); S.introTotal = S.intro.length;
+  S.intro = (o.intro || []).slice();
   if (S.intro.length) nextIntro(); else if (o.story) showStory(); else nextItem();
 }
 function closeSession() {
@@ -1503,8 +1548,7 @@ function onMain() {
   else if (S.phase === "intro") { if (S.intro.length) nextIntro(); else if (S.story) showStory(); else nextItem(); }
 }
 function nextIntro() {
-  var it = S.intro.shift();
-  showIntro(it, S.introTotal - S.intro.length, S.introTotal);
+  showIntro(S.intro.shift());
 }
 
 /* ---- story intro ---- */
@@ -1582,6 +1626,7 @@ function nextItem() {
   a.innerHTML = "";
   $("#lMain").scrollTop = 0;
   setMain("Vérifier", false);
+  $("#lFoot").classList.toggle("nobtn", item.ex.type === "memory" || item.ex.type === "blitz");
   var ctx = {
     area: a,
     ready: function (on) { if (S && S.phase === "answer") setMain("Vérifier", !!on); },
@@ -1594,7 +1639,8 @@ function nextItem() {
     var kind = item.ex.type === "listen" && item.ex.mode !== "type" ? "Touche ce que tu entends" : KIND_LABEL[item.ex.type];
     if (item.ex.type === "type" && item.ex.from === "de") kind = "Écris en anglais";
     else if (item.ex.type === "type") kind = "Écris en allemand";
-    a.appendChild(el('<div class="ex-kind">' + (item.isNew ? '<span class="new">Nouveau</span>' : "") + (item.fromMissed ? "🔁 " : "") + esc(kind) + "</div>"));
+    if (item.ex.prev) kind = "À toi de répondre";
+    a.appendChild(el('<div class="ex-kind">' + (item.fromMissed ? "🔁 " : "") + esc(kind) + "</div>"));
     S.r = RENDER[item.ex.type](item.ex, ctx);
   } catch (e) {
     reportError(e);
@@ -1627,6 +1673,7 @@ function touchItemWords(item, ok) {
 var PRAISE = ["Excellent !", "Bravo !", "Parfait !", "Super !", "Génial !", "Bien joué !"];
 function showFeedback(res) {
   S.phase = "feedback";
+  $("#lFoot").classList.remove("nobtn");
   var item = S.item;
   if (res.ok) {
     if (!S.failed[item.key]) S.firstOk++;
@@ -1681,11 +1728,12 @@ function finishSession() {
     state.stats.lessons++;
     if (perfect) state.stats.perfect++;
     if (l.kind === "story") state.stats.stories++;
+    todayPlan().l++;
     var text = l.exercises.map(exText).join(" ") + (l.story ? " " + norm(l.story.lines.map(function (x) { return x.de; }).join(" ")) + " " : "");
     var ws = l.kind === "drill" ? l.pool.map(function (w) { return w.de; }) : wordsIn(l.unit, text).concat((l.newWords || []).map(function (w) { return w.de; }));
     if (l.pos === l.unit.lessons.length - 1 || unitComplete(l.unit)) ws = l.unit.vocab.map(function (w) { return w.de; });
     ws.forEach(learnWord);
-    title = l.kind === "story" ? "Histoire terminée !" : l.kind === "drill" ? (l.mastery ? "Unité maîtrisée !" : "Répétition terminée !") : "Leçon terminée !";
+    title = l.kind === "story" ? "Histoire terminée !" : l.kind === "drill" ? (l.mastery ? "Unité maîtrisée !" : MODES[l.mode].t + " : terminé !") : "Leçon terminée !";
     sub = perfect ? "Sans aucune faute, impressionnant ! (+5 XP bonus)" : firstTime ? "Une leçon de plus sur ton chemin." : "Bonne révision !";
     emoji = l.kind === "story" ? "📖" : perfect ? "🌟" : "🏆";
     if (firstTime && unitComplete(l.unit)) { sub = "Unité « " + l.unit.title + " » terminée ! 🎉"; emoji = "🥇"; }
@@ -1693,6 +1741,7 @@ function finishSession() {
     xp = 10 + (perfect ? 5 : 0);
     state.hearts = HEART_MAX; state.heartsTs = Date.now();
     state.stats.practice++;
+    todayPlan().p++;
     title = "Pratique terminée !"; sub = "Tes cœurs sont rechargés ❤️ et tes mots renforcés."; emoji = "💪";
   } else if (s.kind === "test") {
     var pass = acc >= 80;
@@ -1714,7 +1763,8 @@ function finishSession() {
   var newBadges = checkBadges();
   if (s.root && s.root.parentNode) s.root.remove();
   S = null;
-  showEnd({ title: title, sub: sub, emoji: emoji, xp: xp, acc: acc, time: fmtTime(ms), fail: fail, badges: newBadges, kind: s.kind, extra: extra });
+  showEnd({ title: title, sub: sub, emoji: emoji, xp: xp, acc: acc, time: fmtTime(ms), fail: fail, badges: newBadges, kind: s.kind, extra: extra,
+    say: s.lesson && s.lesson.mastery ? shuffle(s.lesson.unit.sentences.slice()).slice(0, 4) : [] });
 }
 function showEnd(o) {
   if (!o.fail) SFX.play("done");
@@ -1733,6 +1783,9 @@ function showEnd(o) {
     '<div class="es" style="--c:var(--pri)"><div class="k">Précision</div><div class="v">🎯' + o.acc + "%</div></div>" +
     '<div class="es" style="--c:var(--blue)"><div class="k">Temps</div><div class="v">⏱' + esc(o.time) + "</div></div></div>" +
     (o.extra && o.extra.length ? '<p class="sub" style="margin-top:18px;color:var(--text)">' + o.extra.map(esc).join("<br>") + "</p>" : "") +
+    (o.say.length ? '<div class="cando"><b>Tu sais maintenant dire</b>' + o.say.map(function (x) {
+      return '<button class="ex-item" data-say="' + esc(x.de) + '"><span class="spk" aria-hidden="true">' + I.speaker + '</span><span><span class="de">' + esc(x.de) + '</span><br><span class="en">' + esc(x.en) + "</span></span></button>";
+    }).join("") + "</div>" : "") +
     (o.badges.length ? '<p class="sub" style="margin-top:18px">Nouveau badge : <b>' + o.badges.map(function (b) { return esc(b.e + " " + b.t); }).join(", ") + "</b></p>" : "") +
     '</div><div class="foot"><button class="btn" data-cont>Continuer</button></div></div>');
   $("#layer").appendChild(e);
@@ -1775,6 +1828,10 @@ function choiceList(ctx, labels, opts) {
 RENDER.mc = function (ex, ctx) {
   var a = ctx.area;
   a.appendChild(el('<div class="prompt">' + rich(ex.prompt || "Choisis la bonne réponse") + "</div>"));
+  if (ex.hear) {
+    a.appendChild(el('<div class="hear"><button class="spk" data-say="' + esc(ex.hear) + '" aria-label="Écouter le mot">' + I.speaker + "</button></div>"));
+    setTimeout(function () { speak(ex.hear); }, 200);
+  }
   if (ex.speak) {
     a.appendChild(el(promptBubble(ex.speak)));
     if (ctx.autoplay) setTimeout(function () { speak(ex.speak); }, 200);
@@ -1782,7 +1839,7 @@ RENDER.mc = function (ex, ctx) {
   var cl = choiceList(ctx, ex.choices.map(String));
   a.appendChild(cl.el);
   return {
-    check: function () { var ok = cl.get() === ex.answer; return { ok: ok, answer: String(ex.choices[ex.answer]), say: null }; },
+    check: function () { var ok = cl.get() === ex.answer; return { ok: ok, answer: String(ex.choices[ex.answer]), say: ex.hear || (/^Comment dit-on/.test(ex.prompt) ? String(ex.choices[ex.answer]) : null) }; },
     lock: function () { cl.lock(ex.answer); }
   };
 };
@@ -1877,7 +1934,8 @@ function exactMatch(text, targets) {
 
 RENDER.build = function (ex, ctx) {
   var a = ctx.area, fromDe = ex.from === "de";
-  a.appendChild(el(promptBubble(ex.text || "", { de: fromDe })));
+  replyContext(ex, a);
+  a.appendChild(el(promptBubble(ex.text || "", { de: fromDe, hint: ex.hint })));
   if (fromDe && ctx.autoplay) setTimeout(function () { speak(ex.text); }, 200);
   var words = tokens(ex.answer).concat(Array.isArray(ex.extra) ? ex.extra.map(String) : []);
   var wb = wordBank(ctx, words, { speak: !fromDe });
@@ -1929,7 +1987,8 @@ function typeBox(ctx, german, placeholder) {
 
 RENDER.type = function (ex, ctx) {
   var a = ctx.area, fromDe = ex.from === "de";
-  a.appendChild(el(promptBubble(ex.text || "", { de: fromDe })));
+  replyContext(ex, a);
+  a.appendChild(el(promptBubble(ex.text || "", { de: fromDe, hint: ex.hint })));
   if (fromDe && ctx.autoplay) setTimeout(function () { speak(ex.text); }, 200);
   var ta = typeBox(ctx, !fromDe, fromDe ? "Écris en anglais…" : "Écris en allemand…");
   var targets = [ex.answer].concat(ex.accept || []);
@@ -2390,6 +2449,7 @@ function renderProfile(v) {
     [["auto", "Auto"], ["light", "Clair"], ["dark", "Sombre"]].map(function (t) { return '<button data-theme-set="' + t[0] + '" class="' + (S_.theme === t[0] ? "on" : "") + '">' + t[1] + "</button>"; }).join("") + "</div></div>" +
     '<div class="setting col"><div class="lbl"><b>Sauvegarde</b><span>La progression est stockée dans ce navigateur. Exporte-la pour la transférer.</span></div>' +
     '<div class="row2"><button class="btn ghost small" data-export>📤 Exporter</button><button class="btn ghost small" data-import>📥 Importer</button></div></div>' +
+    '<div class="setting col"><button class="btn ghost small" data-restart>↩️ Reprendre le cours depuis le début</button><span class="muted">Tu gardes tes XP, ta série et tes mots.</span></div>' +
     '<div class="setting col"><button class="btn ghost danger small" data-reset>🗑️ Réinitialiser ma progression</button></div>' +
     "</div>" +
     '<p class="foot-note">Deutsch Weg · ' + COURSE.units.length + " unités · " + COURSE.lessons.length + " leçons<br>Temps d'étude : " + Math.round(state.stats.seconds / 60) + " min</p>";
@@ -2407,6 +2467,12 @@ function renderProfile(v) {
   $$("[data-theme-set]", v).forEach(function (b) { b.addEventListener("click", function () { state.settings.theme = b.getAttribute("data-theme-set"); save(); applyTheme(); renderView({ keepScroll: true }); }); });
   v.querySelector("[data-export]").addEventListener("click", showExport);
   v.querySelector("[data-import]").addEventListener("click", showImport);
+  v.querySelector("[data-restart]").addEventListener("click", function () {
+    confirmBox({ title: "Reprendre depuis l'unité 1 ?", text: "Toutes les leçons redeviennent à faire. Tes XP, ta série et tes mots restent.", ok: "Reprendre" }).then(function (ok) {
+      if (!ok) return;
+      state.done = {}; state.skipped = {}; state.missed = {}; save(); go("learn");
+    });
+  });
   v.querySelector("[data-reset]").addEventListener("click", function () {
     confirmBox({ emoji: "⚠️", title: "Tout réinitialiser ?", text: "XP, série, leçons et mots appris seront effacés définitivement. Pense à exporter ta progression avant.", ok: "Oui, tout effacer", cancel: "Annuler", danger: true })
       .then(function (yes) {
@@ -2488,6 +2554,15 @@ document.addEventListener("click", function (e) {
     if (node) { onNodeTap(node.getAttribute("data-lesson")); return; }
     var g = t.closest("[data-guide]");
     if (g) { var u = COURSE.unitById[g.getAttribute("data-guide")]; if (u) openGuide(u); return; }
+    if (t.closest("[data-planp]")) { startPractice(); return; }
+    var ub = t.closest("[data-unit]");
+    if (ub) {
+      var bid = ub.getAttribute("data-unit");
+      UI.open[bid] = ub.classList.contains("mini");
+      renderView({ keepScroll: true });
+      var nb = document.getElementById("u-" + bid); if (nb) nb.focus({ preventScroll: true });
+      return;
+    }
     var sk = t.closest("[data-skip]");
     if (sk) { var u2 = COURSE.unitById[sk.getAttribute("data-skip")]; if (u2) offerSkipTest(u2); return; }
   } catch (err) { reportError(err); }
@@ -2522,7 +2597,7 @@ window.addEventListener("pagehide", saveNow);
 setInterval(function () { try { if (!S && $("#app") && !$("#app").classList.contains("hidden")) { var h = state.hearts; refillHearts(); if (h !== state.hearts) renderTopbar(); } } catch (e) {} }, 60000);
 
 /* ------------------------------ boot ------------------------------ */
-if (window.DW_TEST) window.__dw = { S: function () { return S; }, state: function () { return state; }, course: COURSE, go: go, startLesson: startLesson, render: function () { renderTopbar(); renderView(); }, looksGerman: looksGerman };
+if (window.DW_TEST) window.__dw = { S: function () { return S; }, state: function () { return state; }, course: COURSE, go: go, startLesson: startLesson, genDrill: genDrill, valid: validExercise, migrate: migrateContent, render: function () { renderTopbar(); renderView(); }, looksGerman: looksGerman };
 var booted = false;
 function start(hotData) {
   if (booted) return; booted = true;
@@ -2537,6 +2612,7 @@ function start(hotData) {
   applyTheme();
   var ls = $("#logoSlot"); if (ls) ls.innerHTML = LOGO;
   loadCourse().catch(function (e) { reportError(e); }).then(function () {
+    if (COURSE.units.length) migrateContent();
     refillHearts();
     $("#app").classList.remove("hidden");
     var ld = $("#loading");
@@ -2556,74 +2632,86 @@ function boot() {
 }
 if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot); else boot();
 
-/* ------------------- repetition: new words + drill lessons ------------------- */
+/* ------------------- unit path: one small set of words, seen many ways ------------------- */
 /*
- * Each unit is reorganised so that its vocabulary is spread over its lessons:
- *   Leçon 1 → Répétition 1 → Leçon 2 → Répétition 2 → Leçon 3 → Répétition 3 → Histoire → Révision → Maîtrise
- * - Every content lesson owns a set of "new words" (shown as intro cards the first time).
- * - Répétition N drills the words of lesson N (focus) + earlier words of the unit.
- * - Maîtrise drills every word of the unit, production-heavy.
- * Drill exercises are generated when the lesson starts, weighted by word strength.
+ * A unit teaches at most 8 words (see docs/CURRICULUM.md). Its path is:
+ *   Découverte → Répétition (per lesson) → Mémoire → Phrases → Écoute → Histoire → Dialogue
+ *   → Rappel mots → Rappel phrases → Chrono → Écriture → Révision (if any) → Maîtrise
+ * Every node except lessons, stories and reviews is generated when it starts, weakest words first.
+ * "Rappel" nodes only use words and sentences of earlier units, at growing distances.
  */
+var MODES = {
+  rep: { t: "Répétition", ic: "dumbbell", d: "Les mêmes mots, de plus en plus difficile." },
+  memory: { t: "Mémoire", ic: "game", d: "Jeu : retrouve les paires." },
+  phrases: { t: "Phrases", ic: "chat", d: "Construis les phrases de l'unité." },
+  listen: { t: "Écoute", ic: "speaker", d: "Comprends les mots et les phrases à l'oreille." },
+  dialogue: { t: "Dialogue", ic: "chat", d: "Joue l'histoire : c'est toi qui réponds." },
+  recall: { t: "Rappel · mots", ic: "loop", d: "Les mots des unités précédentes reviennent." },
+  recallS: { t: "Rappel · phrases", ic: "loop", d: "Les phrases des unités précédentes reviennent." },
+  chrono: { t: "Défi chrono", ic: "timer", d: "60 secondes, un maximum de mots." },
+  write: { t: "Écriture", ic: "pen", d: "Écris les phrases toi-même." },
+  mastery: { t: "Maîtrise", ic: "crown", d: "Le bilan de l'unité, tes mots les plus faibles d'abord." }
+};
+function mkDrill(unit, suffix, mode, focus, pool, title) {
+  var d = { id: unit.id + "-" + suffix, title: title || MODES[mode].t, kind: "drill", mode: mode, mastery: mode === "mastery", exercises: [], story: null, unit: unit, focus: focus, pool: pool };
+  COURSE.lessonById[d.id] = d;
+  return d;
+}
 function addRepetition(unit) {
   var content = unit.lessons.filter(function (l) { return l.kind === "lesson"; });
   if (!content.length || unit.vocab.length < 4) return;
-  var assigned = {};
-  var cap = Math.ceil(unit.vocab.length / content.length) + 2;
-  var overflow = [];
-  content.forEach(function (l) {
-    var found = wordsIn(unit, l.exercises.map(exText).join(" "));
-    l.newWords = overflow.splice(0, cap);
-    unit.vocab.forEach(function (w) {
-      if (assigned[w.de] || found.indexOf(w.de) === -1) return;
-      assigned[w.de] = 1;
-      if (l.newWords.length < cap) l.newWords.push(w); else overflow.push(w);
-    });
-  });
-  unit.vocab.forEach(function (w) { if (!assigned[w.de]) { assigned[w.de] = 1; overflow.push(w); } });
-  /* words never seen in lesson exercises: give them to the lessons with fewest words */
-  overflow.forEach(function (w) {
-    var t = content.slice().sort(function (a, b) { return a.newWords.length - b.newWords.length; })[0];
-    t.newWords.push(w);
-  });
-  var out = [], cum = [];
-  unit.lessons.forEach(function (l) {
-    out.push(l);
-    if (l.kind !== "lesson") return;
-    var n = content.indexOf(l) + 1;
+  var all = unit.vocab.slice(), cum = [], out = [], first = !COURSE.sections.some(function (s) { return s.units.length; });
+  content.forEach(function (l, i) {
+    l.newWords = l.words ? all.filter(function (w) { return l.words.indexOf(w.de) !== -1; }) : (i === 0 ? all : []);
     cum = cum.concat(l.newWords);
-    out.push(mkDrill(unit, unit.id + "-r" + n, "Répétition " + n, l.newWords, cum.slice(), false));
+    out.push(l);
+    out.push(mkDrill(unit, "r" + (i + 1), "rep", l.newWords, cum.slice(), content.length > 1 ? "Répétition " + (i + 1) : "Répétition"));
   });
-  out.push(mkDrill(unit, unit.id + "-m", "Maîtrise de l'unité", unit.vocab.slice(), unit.vocab.slice(), true));
+  out.push(mkDrill(unit, "mem", "memory", all, all));
+  if (unit.sentences.length >= 4) out.push(mkDrill(unit, "ph", "phrases", all, all));
+  out.push(mkDrill(unit, "li", "listen", all, all));
+  var story = unit.lessons.filter(function (l) { return l.kind === "story"; })[0];
+  if (story) { out.push(story); out.push(mkDrill(unit, "dlg", "dialogue", all, all)); }
+  if (!first) { out.push(mkDrill(unit, "rc", "recall", [], [])); out.push(mkDrill(unit, "rs", "recallS", [], [])); }
+  out.push(mkDrill(unit, "ch", "chrono", all, all));
+  if (unit.sentences.length >= 4) out.push(mkDrill(unit, "wr", "write", all, all));
+  unit.lessons.forEach(function (l) { if (l.kind === "review") out.push(l); });
+  out.push(mkDrill(unit, "m", "mastery", all, all));
   unit.lessons = out;
 }
-function mkDrill(unit, id, title, focus, pool, mastery) {
-  var d = { id: id, title: title, kind: "drill", mastery: !!mastery, exercises: [], story: null, unit: unit, focus: focus, pool: pool };
-  COURSE.lessonById[id] = d;
-  return d;
-}
 
-/* ---- intro cards ("Nouveau mot") ---- */
+/* ---- before a lesson: the key point, then the new words ---- */
+function introItems(l) {
+  if (state.done[l.id] || l.kind !== "lesson") return [];
+  var secs = (l.unit.guide && l.unit.guide.sections) || [];
+  var tips = (l.tips || []).map(function (i) { return secs[i]; }).filter(Boolean).map(function (s) { return { tip: s }; });
+  var ws = (l.newWords || []).filter(function (w) { return !state.words[w.de]; });
+  return tips.concat(ws.map(function (w, i) { return { w: w, n: i + 1, of: ws.length }; }));
+}
 function genderOf(de) {
   var m = /^(der|die|das) /.exec(de || "");
   return m ? m[1] : "";
 }
-function introItems(l) {
-  if (!l.newWords || !l.newWords.length) return [];
-  /* show words the learner has not met yet; on a replay show nothing */
-  if (state.done[l.id]) return [];
-  return l.newWords.filter(function (w) { return !state.words[w.de]; }).map(function (w) { return { intro: true, w: w, unit: l.unit }; });
-}
-function showIntro(item, pos, total) {
-  var w = item.w, g = genderOf(w.de);
+function showIntro(item) {
   S.phase = "intro";
   var a = $("#exArea");
   a.innerHTML = "";
   $("#lMain").scrollTop = 0;
   resetFoot();
+  setMain(S.intro.length ? "Continuer" : "C'est parti !", true);
+  if (item.tip) {
+    var t = item.tip;
+    a.appendChild(el('<div class="intro"><div class="ex-kind"><span class="new">Point clé</span></div>' +
+      '<div class="tip-card"><h3>' + esc(t.heading || "") + '</h3><div class="body">' + rich(t.body || "") + "</div>" +
+      (t.examples && t.examples.length ? '<div class="ex-list">' + t.examples.slice(0, 2).map(function (x) {
+        return '<button class="ex-item" data-say="' + esc(x.de) + '"><span class="spk" aria-hidden="true">' + I.speaker + '</span><span><span class="de">' + esc(x.de) + '</span><br><span class="en">' + esc(x.en || "") + "</span></span></button>";
+      }).join("") + "</div>" : "") + "</div></div>"));
+    return;
+  }
+  var w = item.w, g = genderOf(w.de);
   a.appendChild(el(
     '<div class="intro">' +
-    '<div class="ex-kind"><span class="new">Nouveau mot</span> ' + pos + " / " + total + "</div>" +
+    '<div class="ex-kind"><span class="new">Nouveau mot</span> ' + item.n + " / " + item.of + "</div>" +
     '<div class="intro-card' + (g ? " g-" + g : "") + '">' +
     (w.emoji ? '<div class="ie" aria-hidden="true">' + esc(w.emoji) + "</div>" : "") +
     '<button class="intro-de" data-say="' + esc(w.de) + '">' + esc(w.de) + '<span class="spk" aria-hidden="true">' + I.speaker + "</span></button>" +
@@ -2632,15 +2720,13 @@ function showIntro(item, pos, total) {
     '<div class="tr">' + (w.en ? "<div>🇬🇧 " + esc(w.en) + "</div>" : "") + (w.fr ? "<div>🇫🇷 " + esc(w.fr) + "</div>" : "") + "</div>" +
     (g ? '<div class="gtag">' + (g === "der" ? "masculin" : g === "die" ? "féminin" : "neutre") + " · " + g + "</div>" : "") +
     "</div>" +
-    '<p class="center muted intro-tip">Touche le mot pour l\'écouter, répète-le à voix haute.</p>' +
-    "</div>"
+    '<p class="center muted intro-tip">Touche le mot pour l\'écouter, répète-le à voix haute.</p></div>'
   ));
   learnWord(w.de);
-  setMain(S.intro.length ? "Mot suivant" : "C'est parti !", true);
   if (state.settings.autoplay) setTimeout(function () { speak(w.de); }, 200);
 }
 
-/* ---- drill generation ---- */
+/* ---- exercises about one word ---- */
 function allVocabUpTo(unit) {
   var out = [];
   COURSE.units.forEach(function (u) { if (u.index <= unit.index) out = out.concat(u.vocab); });
@@ -2651,12 +2737,15 @@ function drillDistract(w, k, field, pools) {
   var res = [];
   for (var p = 0; p < pools.length && res.length < k; p++) {
     shuffle(pools[p].slice()).forEach(function (o) {
-      if (res.length >= k || !o || !o[field] || used[o[field]] || o.de === w.de) return;
+      if (res.length >= k || !o || !o[field] || used[o[field]] || o.de === w.de || (o.en && o.en === w.en)) return;
       used[o[field]] = 1; res.push(o);
     });
   }
   return res;
 }
+function wordNote(w) { return ((w.fr ? "🇫🇷 " + w.fr : "") + (w.pl ? " · pluriel : " + w.pl : "")) || undefined; }
+/* "mein / meine" and "Ich heiße …" cannot be dictated or typed literally */
+function isPattern(w) { return /[\/…]/.test(w.de); }
 function exRecognise(w, pools) {
   if (w.emoji && Math.random() < 0.6) {
     var ds = drillDistract(w, 3, "emoji", pools);
@@ -2665,102 +2754,264 @@ function exRecognise(w, pools) {
       return { type: "pick", prompt: "Quelle image correspond à „" + w.de + "“ ?", choices: ch.map(function (o) { return { emoji: o.emoji, label: o.de }; }), answer: ch.indexOf(w) };
     }
   }
-  if (w.en) {
-    var d2 = drillDistract(w, 3, "en", pools);
-    if (d2.length >= 2) {
-      var c2 = shuffle([w].concat(d2));
-      return { type: "mc", prompt: "Que veut dire „" + w.de + "“ ?", speak: w.de, choices: c2.map(function (o) { return o.en; }), answer: c2.indexOf(w) };
-    }
-  }
-  return { type: "listen", audio: w.de, answer: w.de, mode: "type", en: w.en || w.fr };
+  var d2 = drillDistract(w, 3, "en", pools);
+  var c2 = shuffle([w].concat(d2));
+  return { type: "mc", prompt: "Que veut dire „" + w.de + "“ ?", speak: w.de, choices: c2.map(function (o) { return o.en; }), answer: c2.indexOf(w) };
 }
 function exArticle(w) {
-  var g = genderOf(w.de);
-  if (!g) return null;
-  var noun = w.de.slice(g.length + 1);
+  var g = genderOf(w.de), noun = w.de.slice(4);
+  if (!g || !/^[A-ZÄÖÜ]/.test(noun)) return null;
   var ch = ["der", "die", "das"];
   return { type: "fill", text: "___ " + noun, choices: ch, answer: ch.indexOf(g), en: w.en, note: "Apprends toujours le nom avec son article : " + w.de + (w.pl ? " (pluriel : " + w.pl + ")" : "") + "." };
 }
 function exProduce(w, pools, level) {
-  /* level 0: choose the German word; 1: listen & type; 2: type from English */
-  if (level === 0 && w.en) {
-    var ds = drillDistract(w, 3, "de", pools);
-    if (ds.length >= 2) {
-      var ch = shuffle([w].concat(ds));
-      return { type: "mc", prompt: "Comment dit-on « " + w.en + " » en allemand ?", choices: ch.map(function (o) { return o.de; }), answer: ch.indexOf(w) };
-    }
+  /* level 0: choose the German word; 1: listen and write; 2: write from English */
+  if (level === 1 && !isPattern(w)) return { type: "listen", audio: w.de, answer: w.de, mode: "type", en: w.en || w.fr };
+  if (level === 2) {
+    return { type: "type", from: "en", text: w.en, answer: w.de, accept: / \/ /.test(w.de) ? w.de.split(" / ") : [], note: wordNote(w) };
   }
-  if (level === 1) return { type: "listen", audio: w.de, answer: w.de, mode: "type", en: w.en || w.fr };
-  if (w.en) return { type: "type", from: "en", text: w.en, answer: w.de, note: (w.fr ? "🇫🇷 " + w.fr : "") + (w.pl ? " · pluriel : " + w.pl : "") || undefined };
-  return { type: "listen", audio: w.de, answer: w.de, mode: "type", en: w.fr };
+  var ch = shuffle([w].concat(drillDistract(w, 3, "de", pools)));
+  return { type: "mc", prompt: "Comment dit-on « " + w.en + " » en allemand ?", choices: ch.map(function (o) { return o.de; }), answer: ch.indexOf(w), note: wordNote(w) };
 }
-function sentenceItems(l, words, n) {
-  /* real sentences from the unit's content lessons that use these words */
-  var u = l.unit, out = [];
-  var stems = words.map(function (w) { return w.de; });
-  var cands = [];
-  u.lessons.forEach(function (cl) {
-    if (cl.kind !== "lesson" && cl.kind !== "review") return;
-    if (cl.index > l.index && !state.done[cl.id]) return; /* only lessons already reached */
-    cl.exercises.forEach(function (ex, i) {
-      if (["build", "fill", "order", "listen", "type"].indexOf(ex.type) === -1) return;
-      var hit = wordsIn(u, exText(ex)).filter(function (d) { return stems.indexOf(d) !== -1; });
-      if (hit.length) cands.push({ ex: ex, unit: u, key: cl.id + "#" + i, hits: hit.length });
-    });
+
+/* ---- exercises about one sentence {de, en, alt} ---- */
+function wordCount(s) { return tokens(s).length; }
+function startHint(s) {
+  /* German allows several word orders: say how the expected one starts */
+  if (s.alt && s.alt.length) return undefined;
+  var m = /^(Am|Im|In|Um|Heute|Morgen|Jetzt|Dann|Leider|Vielleicht|Manchmal|Oft|Immer|Hier|Zu|Nach|Gestern|Letzte\S*|Seit|Wenn|Weil|Als|Obwohl|Bevor|Nachdem|Während|Trotz|Wegen)\b/.exec(s.de);
+  return m ? "commence par « " + m[1] + " »" : undefined;
+}
+function sentenceExtras(s, bank) {
+  var used = {};
+  [s.de].concat(s.alt || []).forEach(function (x) { norm(x).split(" ").forEach(function (t) { used[t] = 1; }); });
+  used.sie = 1;
+  var out = [];
+  shuffle(bank.slice()).forEach(function (o) {
+    shuffle(tokens(o.de)).forEach(function (t) { var n = norm(t); if (out.length < 2 && n && !used[n]) { used[n] = 1; out.push(t); } });
   });
-  cands.sort(function (a, b) { return b.hits - a.hits + (Math.random() - 0.5) * 2; });
-  return cands.slice(0, n).map(function (c) { return { ex: c.ex, unit: c.unit, key: c.key }; });
+  return out;
+}
+function exSentence(s, how, bank) {
+  if (how === "listen") return { type: "listen", audio: s.de, answer: s.de, mode: "build", extra: sentenceExtras(s, bank), en: s.en };
+  if (how === "type" && wordCount(s.de) <= 8) return { type: "type", from: "en", text: s.en, answer: s.de, accept: s.alt || [], hint: startHint(s) };
+  return { type: "build", from: "en", text: s.en, answer: s.de, accept: s.alt || [], extra: sentenceExtras(s, bank), hint: startHint(s) };
+}
+
+/* ---- node generators ---- */
+function byWeak(list) {
+  return list.map(function (w) { return { w: w, s: wordEff(state.words[w.de]) + Math.random() * 0.8 }; })
+    .sort(function (a, b) { return a.s - b.s; }).map(function (o) { return o.w; });
+}
+/* earlier units, near ones and far ones, so that words come back at growing intervals */
+function recallUnits(unit) {
+  var out = [], seen = {};
+  [1, 2, 3, 5, 8, 13, 21, 34, 55].forEach(function (d) {
+    var u = COURSE.units[unit.index - d];
+    if (u && !seen[u.id]) { seen[u.id] = 1; out.push(u); }
+  });
+  return out;
 }
 function genDrill(l) {
-  var u = l.unit;
+  var u = l.unit, items = [];
   var pools = [l.pool, u.vocab, allVocabUpTo(u)];
-  var byWeak = function (list) {
-    return list.map(function (w) { return { w: w, s: wordEff(state.words[w.de]) + Math.random() * 0.8 }; })
-      .sort(function (a, b) { return a.s - b.s; }).map(function (o) { return o.w; });
-  };
-  var focus = l.mastery ? byWeak(l.focus).slice(0, 10) : byWeak(l.focus).slice(0, 9);
-  var older = byWeak(l.pool.filter(function (w) { return l.focus.indexOf(w) === -1; })).slice(0, l.mastery ? 0 : 3);
-  focus.forEach(function (w) { learnWord(w.de); });
-  older.forEach(function (w) { learnWord(w.de); });
-  var it = function (ex, w) { ex._words = w ? [w.de] : ex._words; return { ex: ex, unit: u }; };
+  var add = function (ex, w, unit) { if (!ex) return; if (w) ex._words = [w.de]; items.push({ ex: ex, unit: unit || u }); };
   var matchOf = function (ws) {
-    ws = ws.filter(function (w) { return w.en || w.fr; }).slice(0, 5);
-    if (ws.length < 4) return null;
-    return it({ type: "match", pairs: ws.map(function (w) { return [w.de, w.en || w.fr]; }), _words: ws.map(function (w) { return w.de; }) });
+    var seen = {};
+    ws = ws.filter(function (w) { if (!w.en || seen[w.en]) return false; seen[w.en] = 1; return true; }).slice(0, 5);
+    if (ws.length >= 4) items.push({ unit: u, ex: { type: "match", pairs: ws.map(function (w) { return [w.de, w.en]; }), _words: ws.map(function (w) { return w.de; }) } });
   };
-  var a = [], b = [], c = [];
-  if (!l.mastery) {
-    /* round 1: recognise every focus word */
-    focus.forEach(function (w) { a.push(it(exRecognise(w, pools), w)); });
-    /* round 2: produce it (choose → listen → type, depending on how well it is known) */
-    focus.forEach(function (w) {
-      var s = wordEff(state.words[w.de]);
-      var ex = (genderOf(w.de) && Math.random() < 0.35) ? exArticle(w) : exProduce(w, pools, s <= 1 ? 0 : s === 2 ? 1 : 2);
-      b.push(it(ex, w));
+  var m = l.mode;
+  l.focus.forEach(function (w) { learnWord(w.de); });
+  if (m === "rep") {
+    var f = byWeak(l.focus).slice(0, 8), older = byWeak(l.pool.filter(function (w) { return l.focus.indexOf(w) === -1; })).slice(0, 2);
+    shuffle(f.slice()).forEach(function (w) { add(exRecognise(w, pools), w); });
+    matchOf(shuffle(f.concat(older)));
+    shuffle(f.concat(older)).forEach(function (w) { add((Math.random() < 0.4 && exArticle(w)) || exProduce(w, pools, 0), w); });
+    f.slice(0, 5).forEach(function (w, i) { add(exProduce(w, pools, i % 2 ? 1 : 2), w); });
+  } else if (m === "memory") {
+    add({ type: "memory", words: shuffle(l.pool.filter(function (w) { return !isPattern(w); })).slice(0, 6) });
+    shuffle(l.pool.slice()).slice(0, 6).forEach(function (w, i) { add(exProduce(w, pools, i % 2), w); });
+  } else if (m === "phrases") {
+    var ss = shuffle(u.sentences.slice()).slice(0, 10);
+    ss.forEach(function (s, i) { add(exSentence(s, i < 3 ? "listen" : "build", u.sentences)); });
+    ss.slice(0, 2).forEach(function (s) { add(exSentence(s, "type", u.sentences)); });
+  } else if (m === "listen") {
+    shuffle(l.pool.filter(function (w) { return !isPattern(w); })).slice(0, 6).forEach(function (w) {
+      var ch = shuffle([w].concat(drillDistract(w, 3, "en", pools)));
+      add({ type: "mc", prompt: "🎧 Écoute : que veut dire ce mot ?", hear: w.de, choices: ch.map(function (o) { return o.en; }), answer: ch.indexOf(w), note: w.de }, w);
     });
-    /* older words of the unit */
-    older.forEach(function (w) { b.push(it(exProduce(w, pools, Math.random() < 0.5 ? 1 : 2), w)); });
-    /* round 3: harder production for the weakest focus words + real sentences */
-    focus.slice(0, 4).forEach(function (w) { c.push(it(exProduce(w, pools, 2), w)); });
-    sentenceItems(l, focus, 3).forEach(function (x) { c.push(x); });
+    shuffle(u.sentences.slice()).slice(0, 5).forEach(function (s) { add(exSentence(s, "listen", u.sentences)); });
+    shuffle(l.pool.filter(function (w) { return !isPattern(w); })).slice(0, 3).forEach(function (w) { add(exProduce(w, pools, 1), w); });
+  } else if (m === "dialogue") {
+    items = genDialogue(u);
+  } else if (m === "recall") {
+    var ru = recallUnits(u), picks = [], seen = {};
+    var push = function (w, un) { if (w && !seen[w.de]) { seen[w.de] = 1; picks.push({ w: w, u: un }); } };
+    ru.forEach(function (x) { byWeak(x.vocab).slice(0, 2).forEach(function (w) { push(w, x); }); });
+    for (var k = 2; k < 8 && picks.length < 13; k++) ru.forEach(function (x) { if (picks.length < 13) push(byWeak(x.vocab)[k], x); });
+    matchOf(picks.map(function (p) { return p.w; }));
+    picks.slice(0, 13).forEach(function (p) {
+      learnWord(p.w.de);
+      var e = wordEff(state.words[p.w.de]);
+      add((Math.random() < 0.25 && exArticle(p.w)) || (e <= 0 ? exRecognise(p.w, pools) : exProduce(p.w, pools, e === 1 ? Math.floor(Math.random() * 2) : 1 + Math.floor(Math.random() * 2))), p.w, p.u);
+    });
+  } else if (m === "recallS") {
+    var rs = recallUnits(u).filter(function (x) { return x.sentences.length; }), n = Math.max(1, Math.ceil(10 / Math.max(1, rs.length)));
+    rs.forEach(function (x) {
+      shuffle(x.sentences.slice()).slice(0, n).forEach(function (s, i) { if (items.length < 10) add(exSentence(s, ["build", "listen", "type"][(items.length + i) % 3], x.sentences), null, x); });
+    });
+  } else if (m === "chrono") {
+    var extra = learnedVocab().map(function (x) { return x.w; }).filter(function (w) { return l.pool.indexOf(w) === -1; }).slice(-14);
+    add({ type: "blitz", words: l.pool.concat(extra), id: u.id });
+  } else if (m === "write") {
+    byWeak(l.pool).slice(0, 4).forEach(function (w) { add(exProduce(w, pools, 2), w); });
+    shuffle(u.sentences.slice()).slice(0, 7).forEach(function (s) { add(exSentence(s, "type", u.sentences)); });
   } else {
-    focus.forEach(function (w) {
-      var ex = genderOf(w.de) && Math.random() < 0.3 ? exArticle(w) : exProduce(w, pools, Math.random() < 0.4 ? 1 : 2);
-      b.push(it(ex, w));
-    });
-    sentenceItems(l, l.pool, 5).forEach(function (x) { c.push(x); });
+    byWeak(l.pool).slice(0, 8).forEach(function (w, i) { add((i % 3 === 0 && exArticle(w)) || exProduce(w, pools, 1 + i % 2), w); });
+    shuffle(u.sentences.slice()).slice(0, 6).forEach(function (s, i) { add(exSentence(s, ["listen", "build", "type"][i % 3], u.sentences)); });
+    items = shuffle(items);
   }
-  var m1 = matchOf(shuffle(focus.slice()));
-  var m2 = matchOf(shuffle(l.mastery ? byWeak(l.pool).slice(0, 8) : focus.concat(older)).filter(function (w) { return !m1 || m1.ex._words.indexOf(w.de) === -1 || focus.length < 8; }));
-  var items = [];
-  if (m1) items.push(m1);
-  items = items.concat(shuffle(a), shuffle(b));
-  if (m2) items.push(m2);
-  items = items.concat(shuffle(c));
-  var cap = l.mastery ? 16 : 18;
-  items = items.slice(0, cap);
   items.forEach(function (x, i) { if (!x.key) x.key = "drill" + i; });
   return items;
+}
+function genDialogue(u) {
+  var st = u.lessons.filter(function (l) { return l.kind === "story"; })[0], out = [], short = [];
+  if (!st) return out;
+  var L = st.story.lines;
+  L.forEach(function (line, i) {
+    if (!i || line.speaker === "Kartoffel" || wordCount(line.de) < 2) return;
+    var s = { de: line.de, en: line.en }, prev = { speaker: L[i - 1].speaker, de: L[i - 1].de };
+    var ex = exSentence(s, "build", L); ex.prev = prev; ex.me = line.speaker;
+    out.push({ ex: ex, unit: u });
+    if (wordCount(line.de) <= 6) { var t = exSentence(s, "type", L); t.prev = prev; t.me = line.speaker; short.push({ ex: t, unit: u }); }
+  });
+  return out.slice(0, 9).concat(shuffle(short).slice(0, 3));
+}
+function replyContext(ex, area) {
+  if (ex.prev) {
+    area.appendChild(el('<div class="reply"><b>' + esc(ex.prev.speaker) + '</b><div class="speech">' + sayHtml(ex.prev.de) + "</div></div>"));
+    area.appendChild(el('<div class="reply-me">Tu joues <b>' + esc(ex.me) + "</b>. Réponds :</div>"));
+    if (state.settings.autoplay) setTimeout(function () { speak(ex.prev.de); }, 200);
+  }
+}
+
+/* ---- games ---- */
+KIND_LABEL.memory = "Mémoire : retrouve les paires";
+KIND_LABEL.blitz = "Défi chrono";
+RENDER.memory = function (ex, ctx) {
+  var cards = [];
+  ex.words.forEach(function (w, i) { cards.push({ i: i, de: true, t: w.de }); cards.push({ i: i, de: false, t: w.en, e: w.emoji }); });
+  var g = el('<div class="memory"></div>'), open = [], left = ex.words.length, moves = 0, busy = false;
+  shuffle(cards).forEach(function (c) {
+    var b = el('<button class="mcard" aria-label="Carte cachée"><span class="f"></span></button>');
+    b.addEventListener("click", function () {
+      if (S.phase !== "answer" || busy || b.classList.contains("up")) return;
+      b.classList.add("up"); b.setAttribute("aria-label", c.t);
+      b.firstChild.innerHTML = c.de ? "<b>" + esc(c.t) + "</b>" : (c.e ? '<span class="em">' + esc(c.e) + "</span>" : "") + "<span>" + esc(c.t) + "</span>";
+      if (c.de) speak(c.t); else SFX.play("tap");
+      open.push({ c: c, b: b });
+      if (open.length < 2) return;
+      moves++;
+      var a = open[0], z = open[1]; open = [];
+      if (a.c.i === z.c.i) {
+        a.b.classList.add("ok"); z.b.classList.add("ok"); buzz(15); left--;
+        touchWord(ex.words[a.c.i].de, true);
+        if (!left) setTimeout(function () { ctx.auto({ ok: true, noTouch: true, title: "Trouvé en " + moves + " coups !" }); }, 500);
+        return;
+      }
+      busy = true;
+      setTimeout(function () { [a, z].forEach(function (x) { x.b.classList.remove("up"); x.b.firstChild.innerHTML = ""; x.b.setAttribute("aria-label", "Carte cachée"); }); busy = false; }, 900);
+    });
+    g.appendChild(b);
+  });
+  ctx.area.appendChild(g);
+  return { check: function () { return null; } };
+};
+RENDER.blitz = function (ex, ctx) {
+  var session = S, total = window.DW_BLITZ || 60, best = state.chrono[ex.id] || 0, score = 0, started = false, end = 0, cur = null, missed = {}, last = null, over = false;
+  var box = el('<div class="blitz"><div class="btop"><span class="bt">' + total + ' s</span><span class="bs">0</span></div><div class="bbar"><i></i></div>' +
+    '<div class="bword">Prêt ?</div><p class="center muted">Touche la bonne traduction. Record : ' + best + '</p><div class="bans"></div></div>');
+  ctx.area.appendChild(box);
+  var ans = $(".bans", box);
+  function next() {
+    var pool = ex.words.filter(function (w) { return w !== last; });
+    cur = last = pool[Math.floor(Math.random() * pool.length)];
+    $(".bword", box).textContent = cur.de;
+    ans.innerHTML = "";
+    shuffle([cur].concat(drillDistract(cur, 1, "en", [ex.words]))).forEach(function (o) {
+      var b = el('<button class="choice"></button>'); b.textContent = o.en;
+      b.addEventListener("click", function () {
+        if (over || S !== session) return;
+        var ok = o === cur;
+        touchWord(cur.de, ok);
+        if (ok) { score++; SFX.play("tap"); } else { missed[cur.de] = cur; SFX.play("bad"); buzz(40); end -= 2000; }
+        $(".bs", box).textContent = score;
+        next();
+      });
+      ans.appendChild(b);
+    });
+  }
+  function finish() {
+    over = true;
+    var rec = score > best;
+    if (rec) state.chrono[ex.id] = score;
+    Object.keys(missed).slice(0, 5).forEach(function (k, i) {
+      var e = exProduce(missed[k], [ex.words], 0); e._words = [k];
+      S.queue.push({ ex: e, unit: S.item.unit, key: "bz" + i }); S.total++;
+    });
+    ans.innerHTML = "";
+    ctx.auto({ ok: true, noTouch: true, title: score + " mots" + (rec ? ", nouveau record !" : " !") });
+  }
+  function tick() {
+    if (over || S !== session || !document.body.contains(box)) return;
+    var ms = Math.max(0, end - Date.now());
+    $(".bt", box).textContent = Math.ceil(ms / 1000) + " s";
+    $(".bbar i", box).style.width = (100 * ms / (total * 1000)) + "%";
+    if (!ms) finish(); else setTimeout(tick, 100);
+  }
+  var go1 = el('<button class="btn blue">Lancer le chrono</button>');
+  go1.addEventListener("click", function () { if (started) return; started = true; end = Date.now() + total * 1000; next(); tick(); });
+  ans.appendChild(go1);
+  return { check: function () { return null; } };
+};
+
+/* ---- rhythm: two lessons and one practice a day ---- */
+var PLAN_LESSONS = 2;
+function todayPlan() {
+  if (state.plan.d !== dayKey()) state.plan = { d: dayKey(), l: 0, p: 0 };
+  return state.plan;
+}
+function planHtml() {
+  var p = todayPlan(), dots = "";
+  for (var i = 0; i < PLAN_LESSONS; i++) dots += '<span class="pd' + (p.l > i ? " on" : "") + '">' + (p.l > i ? I.check : "") + "Leçon " + (i + 1) + "</span>";
+  return '<div class="plan"><b>' + (p.l >= PLAN_LESSONS && p.p ? "Journée complète, bravo !" : "Aujourd'hui") + '</b><div class="pds">' + dots +
+    '<button class="pd' + (p.p ? " on" : "") + '" data-planp>' + (p.p ? I.check : "") + "Pratique</button></div></div>";
+}
+function endEstimate() {
+  var left = COURSE.lessons.filter(function (l) { return !isDone(l); }).length;
+  if (!left) return "";
+  var d = addDays(new Date(), Math.ceil(left / PLAN_LESSONS));
+  var M = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
+  return "À " + PLAN_LESSONS + " leçons par jour, tu termines vers " + M[d.getMonth()] + " " + d.getFullYear() + ".";
+}
+
+/* ---- saved progress from the first version of the course ---- */
+function migrateContent() {
+  if (state.contentV >= 2) return;
+  state.contentV = 2;
+  var hadA1 = Object.keys(state.done).some(function (k) { return /^a1-u/.test(k); }) || Object.keys(state.skipped).some(function (k) { return /^a1-u/.test(k); });
+  var skipped = state.skipped, open = hadA1;
+  state.skipped = {};
+  COURSE.units.forEach(function (u) {
+    if (u.oldId && skipped[u.oldId]) state.skipped[u.id] = true;
+    if (u.section.id === "a1") {
+      /* a new unit counts as passed when its words were already learned */
+      open = open && u.vocab.filter(function (w) { return state.words[w.de]; }).length >= u.vocab.length - 1;
+      if (open) state.skipped[u.id] = true;
+    }
+  });
+  save();
 }
 
 })();
