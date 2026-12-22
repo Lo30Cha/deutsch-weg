@@ -125,34 +125,6 @@ function startSkipTest(target) {
   runSession({ kind: "test", target: target, items: shuffle(items), useHearts: false, requeue: false });
 }
 
-function renderPractice(v) {
-  var learned = learnedVocab();
-  var weak = learned.filter(function (x) { return wordEff(state.words[x.w.de]) <= 1; }).length;
-  var missed = Object.keys(state.missed).length;
-  refillHearts();
-  v.innerHTML =
-    '<h2 class="title">Pratique</h2>' +
-    '<div class="hero"><h3>🏋️ Entraînement intelligent</h3><p>Révise tes mots les plus faibles et tes erreurs passées. Une séance recharge tous tes cœurs ' +
-    (state.hearts < HEART_MAX ? "(" + state.hearts + "/5 ❤️)" : "❤️") + ".</p>" +
-    '<button class="btn" data-pr="smart">Commencer · +10 XP</button></div>' +
-    '<div class="tiles">' +
-    '<button class="tile" data-pr="words"><span class="e">🧠</span><b>Mots faibles</b><span>' + weak + " mot" + (weak > 1 ? "s" : "") + " à renforcer</span></button>" +
-    '<button class="tile" data-pr="mistakes"' + (missed ? "" : " disabled") + '><span class="e">🔁</span><b>Mes erreurs</b><span>' + missed + " exercice" + (missed > 1 ? "s" : "") + " ratés</span></button>" +
-    '<button class="tile" data-pr="listen"><span class="e">🎧</span><b>Écoute</b><span>Entends et écris</span></button>' +
-    '<button class="tile" data-pr="stories"><span class="e">📖</span><b>Histoires</b><span>' + COURSE.lessons.filter(function (l) { return l.kind === "story" && isDone(l); }).length + " à relire</span></button>" +
-    "</div>" +
-    '<p class="foot-note">Les mots appris : ' + learned.length + ". Ils s'affaiblissent avec le temps — pratique un peu chaque jour !</p>";
-  $$("[data-pr]", v).forEach(function (b) {
-    b.addEventListener("click", safe(function () {
-      var k = b.getAttribute("data-pr");
-      if (k === "smart") startPractice();
-      else if (k === "words") startPractice({ wordsOnly: true });
-      else if (k === "mistakes") startMistakes();
-      else if (k === "listen") startListening();
-      else if (k === "stories") showStoriesList();
-    }));
-  });
-}
 function startMistakes() {
   var keys = Object.keys(state.missed).filter(function (k) { var l = COURSE.lessonById[k.split("#")[0]]; return l && l.exercises[+k.split("#")[1]]; });
   if (!keys.length) { toast("Aucune erreur à revoir. Bravo !"); return; }
@@ -410,13 +382,23 @@ document.addEventListener("click", function (e) {
       else if (a === "goal") showGoalSheet();
       else if (a === "xp") showGoalSheet();
       else if (a === "course") showCourseSheet();
+      else if (a === "fish") openWardrobe();
       return;
     }
     var node = t.closest("[data-lesson]");
     if (node) { onNodeTap(node.getAttribute("data-lesson")); return; }
     var g = t.closest("[data-guide]");
     if (g) { var u = COURSE.unitById[g.getAttribute("data-guide")]; if (u) openGuide(u); return; }
-    if (t.closest("[data-planp]")) { startPractice(); return; }
+    if (t.closest("[data-planp]")) { go("practice"); return; }
+    if (t.closest("[data-gift]")) { openChest("Journée complète !", 25, function () { state.gift = dayKey(); }); return; }
+    if (t.closest(".pathcat")) { speak("Miau!"); FX.at(t.closest(".pathcat"), 16, { v: 260 }); var pc = t.closest(".pathcat"); pc.innerHTML = catSvg("happy"); return; }
+    var ch = t.closest("[data-chest]");
+    if (ch) {
+      var cid = ch.getAttribute("data-chest");
+      if (ch.classList.contains("ready")) openChest("Un coffre !", 15 + Math.floor(Math.random() * 11), function () { state.chest[cid] = 1; });
+      else toast(ch.classList.contains("taken") ? "Déjà ouvert. Le prochain est dans l'unité suivante." : "Termine les leçons au-dessus pour l'ouvrir.");
+      return;
+    }
     var ub = t.closest("[data-unit]");
     if (ub) {
       var bid = ub.getAttribute("data-unit");
@@ -459,7 +441,7 @@ window.addEventListener("pagehide", saveNow);
 setInterval(function () { try { if (!S && $("#app") && !$("#app").classList.contains("hidden")) { var h = state.hearts; refillHearts(); if (h !== state.hearts) renderTopbar(); } } catch (e) {} }, 60000);
 
 /* ------------------------------ boot ------------------------------ */
-if (window.DW_TEST) window.__dw = { S: function () { return S; }, state: function () { return state; }, course: COURSE, go: go, startLesson: startLesson, genDrill: genDrill, valid: validExercise, migrate: migrateContent, render: function () { renderTopbar(); renderView(); }, looksGerman: looksGerman };
+if (window.DW_TEST) window.__dw = { S: function () { return S; }, state: function () { return state; }, course: COURSE, go: go, startLesson: startLesson, startGame: startGame, genDrill: genDrill, valid: validExercise, migrate: migrateContent, render: function () { renderTopbar(); renderView(); }, looksGerman: looksGerman };
 var booted = false;
 function start(hotData) {
   if (booted) return; booted = true;

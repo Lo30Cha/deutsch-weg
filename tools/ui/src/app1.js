@@ -131,6 +131,10 @@ var I = {
   trophy: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 3h10v2h3v3a4 4 0 0 1-4 4h-.3A5 5 0 0 1 13 14.9V18h3v3H8v-3h3v-3.1A5 5 0 0 1 8.3 12H8a4 4 0 0 1-4-4V5h3zm0 4H6v1a2 2 0 0 0 1 1.7zm10 0v2.7A2 2 0 0 0 18 8V7z"/></svg>',
   dumbbell: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 10h2V7h3v10H4v-3H2zm20 0h-2V7h-3v10h3v-3h2zM8 11h8v2H8z"/></svg>',
   crown: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 7l4.5 4L12 4l4.5 7L21 7l-2 11H5zM5 19.5h14V21H5z"/></svg>',
+  fish: '<svg class="fic" viewBox="0 0 32 24"><path d="M20 12l11-8v16z" fill="#ff8a3c"/><ellipse cx="13" cy="12" rx="12" ry="8.500" fill="#ffa94d"/><circle cx="7" cy="10" r="1.800" fill="#25323b"/></svg>',
+  pad: '<svg viewBox="0 0 28 28" fill="currentColor"><path d="M8.500 7h11a7 7 0 0 1 6.900 5.900l1 6.300a3.600 3.600 0 0 1-6.300 2.900L18.500 19h-9l-2.600 3.100a3.600 3.600 0 0 1-6.300-2.900l1-6.300A7 7 0 0 1 8.500 7z"/><path d="M9 10.500v5M6.500 13h5" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="18" cy="14.500" r="1.500" fill="#fff"/><circle cx="21" cy="11.500" r="1.500" fill="#fff"/></svg>',
+  hook: '<svg viewBox="0 0 24 24"><path d="M16 12l7-6v12z" fill="currentColor"/><ellipse cx="10" cy="12" rx="9" ry="6.500" fill="currentColor"/></svg>',
+  abc: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 8h8v8H3zm10-4h8v8h-8zm0 11h7v6h-7z"/></svg>',
   game: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 3h7v8H4zm9 0h7v8h-7zM4 13h7v8H4zm9 0h7v8h-7z"/></svg>',
   chat: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3h14a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-7l-5 4.5V17H5a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3z"/></svg>',
   loop: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.5-3.5M4 13a8 8 0 0 0 14.5 3.5M5 3v5h5M19 21v-5h-5"/></svg>',
@@ -159,7 +163,7 @@ function defaultState() {
   return {
     v: 1, xp: 0, hearts: HEART_MAX, heartsTs: Date.now(),
     streak: 0, bestStreak: 0, lastDay: "", days: {},
-    done: {}, skipped: {}, words: {}, missed: {}, badges: {}, chrono: {}, plan: { d: "", l: 0, p: 0 }, contentV: 2,
+    done: {}, skipped: {}, words: {}, missed: {}, badges: {}, chrono: {}, fish: 0, chest: {}, wear: {}, owned: {}, best: {}, gift: "", plan: { d: "", l: 0, p: 0 }, contentV: 2,
     stats: { lessons: 0, perfect: 0, practice: 0, stories: 0, tests: 0, seconds: 0 },
     settings: { goal: 20, sfx: true, autoplay: true, rate: 0.9, theme: "auto" },
     created: Date.now()
@@ -317,9 +321,10 @@ var SFX = {
       o.connect(g); g.connect(c.destination); o.start(t0); o.stop(t0 + dur + 0.05);
     } catch (e) {}
   },
+  tap: function (n) { if (state.settings.sfx) SFX.tone(440 * Math.pow(1.0595, n * 2), 0, 0.09, "triangle", 0.12); },
   play: function (kind) {
     if (!state.settings.sfx) return;
-    if (kind === "ok") { SFX.tone(660, 0, 0.12); SFX.tone(990, 0.09, 0.2); }
+    if (kind === "ok") { var up = Math.pow(1.0595, Math.min(10, S ? S.combo || 0 : 0)); SFX.tone(660 * up, 0, 0.12); SFX.tone(990 * up, 0.09, 0.2); }
     else if (kind === "bad") { SFX.tone(220, 0, 0.18, "square", 0.08); SFX.tone(165, 0.12, 0.25, "square", 0.08); }
     else if (kind === "tap") { SFX.tone(520, 0, 0.05, "sine", 0.06); }
     else if (kind === "done") { [523, 659, 784, 1047].forEach(function (f, i) { SFX.tone(f, i * 0.11, 0.25, "triangle", 0.15); }); }

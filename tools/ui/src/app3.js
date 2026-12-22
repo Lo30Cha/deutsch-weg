@@ -47,6 +47,9 @@ function runSession(o) {
   var rr = root.querySelector("[data-reread]");
   if (rr) rr.addEventListener("click", safe(function () { showStorySheet(S.story); }));
   $("#mainBtn").addEventListener("click", safe(onMain));
+  FX.clear();
+  S.root.classList.add("k-" + o.kind);
+  if (o.lesson && o.lesson.mastery) bossStrip();
   updateBar();
   S.intro = (o.intro || []).slice();
   if (S.intro.length) nextIntro(); else if (o.story) showStory(); else nextItem();
@@ -115,7 +118,7 @@ function storyLineHtml(line, speakers) {
   var right = si % 2 === 1;
   var name = line.speaker || "";
   var cols = ["#ff9600", "#1fa2ec", "#ce82ff", "#2bb673", "#f0524f", "#00b8b0", "#e85d9b"];
-  return '<div class="line' + (right ? " right" : "") + '"><div class="avatar" style="background:' + (si >= 0 ? cols[si % cols.length] : speakerColor(name)) + '">' + esc(name.charAt(0) || "•") + "</div>" +
+  return '<div class="line' + (right ? " right" : "") + '">' + (faceHtml(name) || '<span class="avatar" style="background:' + (si >= 0 ? cols[si % cols.length] : speakerColor(name)) + '">' + esc(name.charAt(0) || "•") + "</span>") +
     '<div class="bub">' + (name ? '<div class="who">' + esc(name) + "</div>" : "") +
     '<div class="de"><span class="t say" data-say="' + esc(line.de) + '">' + esc(line.de) + '</span><button class="mini" data-say="' + esc(line.de) + '" aria-label="Écouter">' + I.speaker + "</button></div>" +
     (line.en ? '<div class="en">' + esc(line.en) + "</div>" : "") + "</div></div>";
@@ -170,6 +173,7 @@ var KIND_LABEL = {
 function nextItem() {
   if (!S) return;
   resetFoot();
+  if ($("#exArea")) $("#exArea").classList.toggle("isgame", !!(S.queue[0] && GAMES[S.queue[0].ex.type]));
   if (!S.queue.length) { finishSession(); return; }
   var item = S.queue.shift();
   if (S.noListen && item.ex.type === "listen") { S.progress++; updateBar(); nextItem(); return; }
@@ -178,7 +182,7 @@ function nextItem() {
   a.innerHTML = "";
   $("#lMain").scrollTop = 0;
   setMain("Vérifier", false);
-  $("#lFoot").classList.toggle("nobtn", item.ex.type === "memory" || item.ex.type === "blitz");
+  $("#lFoot").classList.toggle("nobtn", !!GAMES[item.ex.type]);
   var ctx = {
     area: a,
     ready: function (on) { if (S && S.phase === "answer") setMain("Vérifier", !!on); },
@@ -222,7 +226,7 @@ function touchItemWords(item, ok) {
   var ws = item.ex._words || wordsIn(item.unit, exText(item.ex));
   ws.forEach(function (w) { touchWord(w, ok); });
 }
-var PRAISE = ["Excellent !", "Bravo !", "Parfait !", "Super !", "Génial !", "Bien joué !"];
+var PRAISE = ["Super!", "Toll!", "Klasse!", "Perfekt!", "Wunderbar!", "Sehr gut!", "Genau!"];
 function showFeedback(res) {
   S.phase = "feedback";
   $("#lFoot").classList.remove("nobtn");
@@ -235,16 +239,23 @@ function showFeedback(res) {
     if (!res.noTouch) touchItemWords(item, true);
     SFX.play("ok"); buzz(20);
     showCombo();
+    if (!GAMES[item.ex.type]) {
+      var src = $("#exArea .sel, #exArea .right") || $("#mainBtn");
+      FX.at(src, 14 + Math.min(20, S.combo * 2), { v: 300 + S.combo * 12 });
+      bossReact(true);
+    }
   } else if (!S.requeue) {
     S.progress++;
   }
+  if (!res.ok) { FX.shake($("#exArea")); bossReact(false); }
+  S.root.classList.toggle("hot", S.combo >= 5);
   updateBar();
   if (S.r && S.r.lock) { try { S.r.lock(res); } catch (e) {} }
   var f = $("#lFoot");
   f.classList.add(res.ok ? "ok" : "bad");
   var title = res.ok ? (res.almost ? res.msg : (res.title || PRAISE[Math.floor(Math.random() * PRAISE.length)])) : "Réponse correcte :";
   var showAns = !res.ok || res.almost || res.showAnswer;
-  var h = '<div class="t"><span class="ic">' + (res.ok ? I.check : I.x) + "</span><span>" + esc(title) + "</span></div>";
+  var h = '<div class="t"><span class="ic">' + (res.ok ? I.check : I.x) + "</span><span>" + esc(title) + "</span></div>" + '<span class="fbcat">' + catSvg(res.ok ? "happy" : "sad") + "</span>";
   if (showAns && res.answer) {
     h += '<div class="ans">' + (res.say ? '<button class="spk" data-say="' + esc(res.say) + '" aria-label="Écouter">' + I.speaker + "</button>" : "") +
       "<span>" + (res.say ? sayHtml(res.answer) : esc(res.answer)) + "</span></div>";
@@ -269,7 +280,7 @@ function finishSession() {
   var ms = Date.now() - s.start;
   var acc = s.total ? Math.round(100 * s.firstOk / s.total) : 100;
   var perfect = s.mistakes === 0;
-  var xp = 0, title = "", sub = "", emoji = "🏆", fail = false;
+  var xp = 0, title = "", sub = "", emoji = "🏆", fail = false, fish = 5;
   state.stats.seconds += Math.round(ms / 1000);
   if (s.kind === "lesson") {
     var l = s.lesson;
@@ -289,6 +300,12 @@ function finishSession() {
     sub = perfect ? "Sans aucune faute, impressionnant ! (+5 XP bonus)" : firstTime ? "Une leçon de plus sur ton chemin." : "Bonne révision !";
     emoji = l.kind === "story" ? "📖" : perfect ? "🌟" : "🏆";
     if (firstTime && unitComplete(l.unit)) { sub = "Unité « " + l.unit.title + " » terminée ! 🎉"; emoji = "🥇"; }
+  } else if (s.kind === "game") {
+    var sc = s.score || 0;
+    xp = clamp(3 + Math.floor(sc / 2), 3, 15); fish = clamp(Math.ceil(sc / 2), 1, 10);
+    if (state.hearts < HEART_MAX) state.hearts++;
+    todayPlan().p++;
+    title = s.record && sc > 2 ? "Nouveau record !" : "Bien joué !"; sub = GAMES[s.game].t;
   } else if (s.kind === "practice") {
     xp = 10 + (perfect ? 5 : 0);
     state.hearts = HEART_MAX; state.heartsTs = Date.now();
@@ -307,6 +324,11 @@ function finishSession() {
     }
   }
   var goal = state.settings.goal, before = todayXp(), streakBefore = currentStreak(), activeBefore = state.lastDay === dayKey();
+  if (s.kind === "lesson" && perfect) fish += 3;
+  if (s.kind === "lesson" && s.lesson.mastery) fish += 10;
+  if (fail) fish = 0;
+  addFish(fish);
+  UI.celebrate = s.kind === "lesson";
   if (xp) addXp(xp);
   var extra = [];
   if (xp && !activeBefore && state.lastDay === dayKey()) extra.push("🔥 Série : " + state.streak + " jour" + (state.streak > 1 ? "s" : "") + (state.streak > streakBefore ? " (+1)" : ""));
@@ -315,36 +337,32 @@ function finishSession() {
   var newBadges = checkBadges();
   if (s.root && s.root.parentNode) s.root.remove();
   S = null;
-  showEnd({ title: title, sub: sub, emoji: emoji, xp: xp, acc: acc, time: fmtTime(ms), fail: fail, badges: newBadges, kind: s.kind, extra: extra,
+  showEnd({ title: title, sub: sub, emoji: emoji, xp: xp, acc: acc, time: fmtTime(ms), fail: fail, badges: newBadges, kind: s.kind, extra: extra, fish: fish, game: s.game, score: s.score || 0,
     say: s.lesson && s.lesson.mastery ? shuffle(s.lesson.unit.sentences.slice()).slice(0, 4) : [] });
 }
 function showEnd(o) {
   if (!o.fail) SFX.play("done");
-  var colors = ["#ffc23d", "#2bb673", "#1fa2ec", "#f0524f", "#ce82ff", "#ff9600"];
-  var conf = "";
-  if (!o.fail && !reducedMotion()) {
-    for (var i = 0; i < 60; i++) {
-      conf += '<i style="left:' + (Math.random() * 100).toFixed(1) + "%;background:" + colors[i % colors.length] + ";animation-duration:" + (1.8 + Math.random() * 1.8).toFixed(2) +
-        "s;animation-delay:" + (Math.random() * 0.8).toFixed(2) + "s;transform:rotate(" + Math.floor(Math.random() * 360) + 'deg)"></i>';
-    }
-  }
-  var e = el('<div class="end' + (o.fail ? " fail" : "") + '" role="dialog" aria-modal="true"><div class="confetti">' + conf + '</div><div class="in">' +
-    '<div class="trophy">' + o.emoji + "</div><h2>" + esc(o.title) + '</h2><p class="sub">' + esc(o.sub) + "</p>" +
+  var e = el('<div class="end' + (o.fail ? " fail" : "") + '" role="dialog" aria-modal="true"><div class="rays" aria-hidden="true"></div><div class="in">' +
+    '<div class="trophy">' + catSvg(o.fail ? "sad" : "happy") + "</div><h2>" + esc(o.title) + '</h2><p class="sub">' + esc(o.sub) + "</p>" +
     '<div class="end-stats">' +
-    '<div class="es" style="--c:var(--gold)"><div class="k">XP gagnés</div><div class="v">⚡' + o.xp + "</div></div>" +
-    '<div class="es" style="--c:var(--pri)"><div class="k">Précision</div><div class="v">🎯' + o.acc + "%</div></div>" +
-    '<div class="es" style="--c:var(--blue)"><div class="k">Temps</div><div class="v">⏱' + esc(o.time) + "</div></div></div>" +
+    '<div class="es" style="--c:var(--gold)"><div class="k">XP gagnés</div><div class="v" data-n="' + o.xp + '">0</div></div>' +
+    '<div class="es" style="--c:#ff8a3c"><div class="k">Poissons</div><div class="v">' + I.fish + '<span data-n="' + o.fish + '">0</span></div></div>' +
+    (o.game ? '<div class="es" style="--c:var(--blue)"><div class="k">Score</div><div class="v" data-n="' + o.score + '">0</div></div></div>' :
+    '<div class="es" style="--c:var(--pri)"><div class="k">Précision</div><div class="v" data-n="' + o.acc + '" data-post="%">0</div></div></div>') +
     (o.extra && o.extra.length ? '<p class="sub" style="margin-top:18px;color:var(--text)">' + o.extra.map(esc).join("<br>") + "</p>" : "") +
     (o.say.length ? '<div class="cando"><b>Tu sais maintenant dire</b>' + o.say.map(function (x) {
       return '<button class="ex-item" data-say="' + esc(x.de) + '"><span class="spk" aria-hidden="true">' + I.speaker + '</span><span><span class="de">' + esc(x.de) + '</span><br><span class="en">' + esc(x.en) + "</span></span></button>";
     }).join("") + "</div>" : "") +
     (o.badges.length ? '<p class="sub" style="margin-top:18px">Nouveau badge : <b>' + o.badges.map(function (b) { return esc(b.e + " " + b.t); }).join(", ") + "</b></p>" : "") +
-    '</div><div class="foot"><button class="btn" data-cont>Continuer</button></div></div>');
+    '</div><div class="foot">' + (o.game ? '<button class="btn blue" data-again>Rejouer</button>' : "") + '<button class="btn" data-cont>Continuer</button></div></div>');
   $("#layer").appendChild(e);
   document.documentElement.style.overflow = "hidden";
+  $$("[data-n]", e).forEach(function (n, i) { setTimeout(function () { countUp(n, +n.getAttribute("data-n"), "", n.getAttribute("data-post") || ""); }, 250 + i * 200); });
+  if (!o.fail) setTimeout(FX.confetti, 200);
+  if (o.game) e.querySelector("[data-again]").addEventListener("click", safe(function () { e.remove(); startGame(o.game); }));
   e.querySelector("[data-cont]").addEventListener("click", safe(function () {
     e.remove(); document.documentElement.style.overflow = "";
-    go(o.kind === "practice" ? "practice" : "learn");
+    go(o.kind === "practice" || o.kind === "game" ? "practice" : "learn");
   }));
 }
 

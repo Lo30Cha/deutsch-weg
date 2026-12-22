@@ -3,7 +3,7 @@
 var UI = { tab: "learn", vocabQuery: "", open: {} };
 var TABS = [
   { id: "learn", label: "Apprendre", icon: I.path },
-  { id: "practice", label: "Pratique", icon: I.practice },
+  { id: "practice", label: "Jouer", icon: I.pad },
   { id: "vocab", label: "Mots", icon: I.vocab },
   { id: "profile", label: "Profil", icon: I.profile }
 ];
@@ -24,7 +24,7 @@ function renderTopbar() {
     '<button class="stat" data-act="course" aria-label="Cours"><span class="flag">🇩🇪</span></button>' +
     '<button class="stat fire' + (activeToday ? "" : " off") + '" data-act="streak" aria-label="Série : ' + st + ' jours"><span class="e">🔥</span>' + st + "</button>" +
     '<button class="stat heart' + (state.hearts ? "" : " off") + '" data-act="hearts" aria-label="Cœurs : ' + state.hearts + '"><span class="e">❤️</span>' + state.hearts + "</button>" +
-    '<button class="stat xp" data-act="xp" aria-label="XP : ' + state.xp + '"><span class="e">⚡</span>' + state.xp + "</button>" +
+    '<button class="stat fishes" data-act="fish" aria-label="Chez Kartoffel, ' + state.fish + ' poissons">' + I.fish + state.fish + "</button>" +
     '<button class="stat" data-act="goal" aria-label="Objectif du jour : ' + tx + " sur " + goal + ' XP">' +
     '<svg class="ring" viewBox="0 0 34 34"><circle class="bgc" cx="17" cy="17" r="' + r + '"/><circle class="fgc" cx="17" cy="17" r="' + r +
     '" stroke-dasharray="' + circ.toFixed(1) + '" stroke-dashoffset="' + (circ * (1 - frac)).toFixed(1) + '"/>' +
@@ -45,8 +45,10 @@ function renderView(opts) {
   var v = $("#view");
   var jb = $(".jumpbtn"); if (jb) jb.remove();
   try {
+    drawScene();
+    v.className = "view v-" + UI.tab;
     if (UI.tab === "learn") renderPath(v, opts);
-    else if (UI.tab === "practice") renderPractice(v);
+    else if (UI.tab === "practice") renderPlay(v);
     else if (UI.tab === "vocab") renderVocab(v);
     else renderProfile(v);
   } catch (e) {
@@ -193,12 +195,15 @@ function openGuide(unit) {
   if (unit.vocab.length) {
     html += '<section class="guide-sec"><h3>Mots de l\'unité</h3><div class="vlist">' + unit.vocab.map(vocabRowHtml).join("") + "</div></section>";
   }
-  openPage(unit.title, html, unit.section.color);
+  openPage(unit.title, html, unitColor(unit));
 }
 
 /* ------------------------------ path ------------------------------ */
 var ZIG = [0, 1, 2, 1, 0, -1, -2, -1];
 function nodeIcon(l) { return l.kind === "story" ? I.book : l.kind === "review" ? I.trophy : l.kind === "drill" ? I[MODES[l.mode].ic] : I.star; }
+/* each unit has its own colour, so the path keeps changing as you climb */
+var UNIT_COLORS = ["#e2572b", "#0d86c9", "#8f4ad1", "#d63f72", "#0f9169", "#b87400"];
+function unitColor(u) { return UNIT_COLORS[u.index % UNIT_COLORS.length]; }
 function renderPath(v, opts) {
   if (!COURSE.units.length) {
     v.innerHTML = '<div class="empty-msg"><div style="font-size:56px">📦</div>Aucune unité n\'a pu être chargée pour le moment.<br>Réessaie un peu plus tard.</div>';
@@ -217,23 +222,29 @@ function renderPath(v, opts) {
       var isCur = cur && cur.unit === u, openU = UI.open[u.id] === undefined ? isCur : UI.open[u.id];
       var nDone = u.lessons.filter(isDone).length;
       if (isCur) h += planHtml();
-      h += '<div class="unit-banner' + (locked ? " locked" : "") + (openU ? "" : " mini") + '" role="button" tabindex="0" aria-expanded="' + openU + '" data-unit="' + esc(u.id) + '" style="--uc:' + esc(sec.color) + '" id="u-' + esc(u.id) + '">' +
+      h += '<div class="unit-banner' + (locked ? " locked" : "") + (openU ? "" : " mini") + '" role="button" tabindex="0" aria-expanded="' + openU + '" data-unit="' + esc(u.id) + '" style="--uc:' + unitColor(u) + '" id="u-' + esc(u.id) + '">' +
         '<div class="txt"><div class="k">' + esc(sec.cefr || sec.id.toUpperCase()) + " · Unité " + unitNo + (locked ? "" : " · " + nDone + "/" + u.lessons.length) + "</div><h3>" + esc(u.title) + "</h3><p>" + esc(u.description) + "</p></div>" +
         '<button class="gbtn" data-guide="' + esc(u.id) + '" aria-label="Guide de l\'unité">' + I.guide + "<span>Guide</span></button></div>";
       if (!openU) return;
       if (locked) h += '<button class="skipbtn" data-skip="' + esc(u.id) + '">🔑 Tester pour sauter ici</button>';
       h += '<div class="path">';
-      var mid = Math.floor(u.lessons.length / 2);
+      var mid = Math.floor(u.lessons.length / 2), chestAt = Math.max(2, Math.round(u.lessons.length * 0.6));
       var decoEmoji = (u.vocab.filter(function (w) { return w.emoji; })[0] || {}).emoji || "⭐";
       u.lessons.forEach(function (l, i) {
         var st = lessonState(l);
         var off = ZIG[(i + u.index * 2) % ZIG.length] * step;
-        h += '<div class="node-wrap' + (st === "current" && i > 0 ? " cur" : "") + '">' +
-          '<button class="node ' + st + '" data-lesson="' + esc(l.id) + '" style="left:' + off.toFixed(0) + 'px;--sc:' + esc(sec.color) + '" aria-label="' + esc(l.title || "Leçon") + " (" + st + ')">' +
+        if (i === chestAt) {
+          var cs = state.chest[u.id] ? "taken" : isDone(u.lessons[i - 1]) ? "ready" : "shut";
+          h += '<div class="node-wrap chestrow"><button class="chest ' + cs + '" data-chest="' + esc(u.id) + '" aria-label="Coffre (' + (cs === "ready" ? "à ouvrir" : cs === "taken" ? "déjà ouvert" : "fermé") + ')">' + chestSvg() + "</button></div>";
+        }
+        h += '<div class="node-wrap' + (st === "current" && i > 0 ? " cur" : "") + (l.mastery ? " bossrow" : "") + '" style="--i:' + i + '">' +
+          '<button class="node ' + st + '" data-lesson="' + esc(l.id) + '" style="left:' + off.toFixed(0) + 'px;--sc:' + unitColor(u) + '" aria-label="' + esc(l.title || "Leçon") + " (" + st + ')">' +
           (st === "current" ? '<span class="bubble">' + (l.pos === 0 && !state.stats.lessons ? "Commencer" : "Commencer") + "</span>" : "") +
           (st === "locked" ? (l.kind === "lesson" ? I.lock : nodeIcon(l)) : nodeIcon(l)) +
           (st === "done" ? '<span class="chk">' + I.check + "</span>" : "") + "</button>";
-        if (i === mid) {
+        if (st === "current") {
+          h += '<span class="pathcat" style="left:calc(50% + ' + (off > 0 ? off - 128 : off + 48).toFixed(0) + 'px)">' + catSvg("idle") + "</span>";
+        } else if (i === mid && !(cur && cur.unit === u && Math.abs(cur.pos - i) < 2)) {
           var side = off >= 0 ? -1 : 1;
           var dx = side * Math.min(125, step * 2 + 45);
           h += '<span class="deco' + (locked ? " locked" : "") + '" style="left:calc(50% + ' + dx.toFixed(0) + 'px - 27px);top:10px" aria-hidden="true">' + esc(decoEmoji) + "</span>";
@@ -265,7 +276,10 @@ function renderPath(v, opts) {
       io.observe(node);
     }
   }
-  if (!opts || !opts.keepScroll) setTimeout(function () { scrollToCurrent(false); }, 30);
+  if (!opts || !opts.keepScroll) setTimeout(function () {
+    scrollToCurrent(false);
+    if (UI.celebrate) { UI.celebrate = false; setTimeout(function () { var n = $("#view .node.current"); if (n) { n.classList.add("fresh"); FX.at(n, 26, { v: 360 }); } }, 250); }
+  }, 30);
 }
 function scrollToCurrent(smooth) {
   var n = $("#view .node.current");
@@ -279,7 +293,7 @@ function onNodeTap(lessonId) {
   var st = lessonState(l);
   var u = l.unit;
   var kindLabel = l.kind === "story" ? "Histoire" : l.kind === "review" ? "Révision" : l.kind === "drill" ? MODES[l.mode].t : "Leçon";
-  var head = '<div class="center" style="color:' + esc(u.section.color) + ';font-weight:900;font-size:13px;text-transform:uppercase;letter-spacing:.8px">' +
+  var head = '<div class="center" style="color:' + unitColor(u) + ';font-weight:900;font-size:13px;text-transform:uppercase;letter-spacing:.8px">' +
     esc(u.title) + "</div><h3 class=\"center\">" + esc(l.title || kindLabel) + '</h3><p class="center muted">' + kindLabel + " " + (l.pos + 1) + " sur " + u.lessons.length +
     (l.exercises.length ? " · " + l.exercises.length + " exercices" : "") + "</p>" +
     '<p class="center muted" style="margin-top:0">' + (l.kind === "drill" ? esc(MODES[l.mode].d) :

@@ -14,9 +14,12 @@ var MODES = {
   dialogue: { t: "Dialogue", ic: "chat", d: "Joue l'histoire : c'est toi qui réponds." },
   recall: { t: "Rappel · mots", ic: "loop", d: "Les mots des unités précédentes reviennent." },
   recallS: { t: "Rappel · phrases", ic: "loop", d: "Les phrases des unités précédentes reviennent." },
+  fish: { t: "La pêche", ic: "hook", d: "Jeu : attrape le poisson qui porte le bon mot." },
+  spell: { t: "Lettres mêlées", ic: "abc", d: "Jeu : remets les lettres dans l'ordre." },
+  gender: { t: "Der, die, das", ic: "game", d: "Jeu : lance chaque nom dans le bon panier." },
   chrono: { t: "Défi chrono", ic: "timer", d: "60 secondes, un maximum de mots." },
   write: { t: "Écriture", ic: "pen", d: "Écris les phrases toi-même." },
-  mastery: { t: "Maîtrise", ic: "crown", d: "Le bilan de l'unité, tes mots les plus faibles d'abord." }
+  mastery: { t: "Maîtrise", ic: "crown", d: "Combat de boss : chaque bonne réponse lui fait mal." }
 };
 function mkDrill(unit, suffix, mode, focus, pool, title) {
   var d = { id: unit.id + "-" + suffix, title: title || MODES[mode].t, kind: "drill", mode: mode, mastery: mode === "mastery", exercises: [], story: null, unit: unit, focus: focus, pool: pool };
@@ -33,13 +36,16 @@ function addRepetition(unit) {
     out.push(l);
     out.push(mkDrill(unit, "r" + (i + 1), "rep", l.newWords, cum.slice(), content.length > 1 ? "Répétition " + (i + 1) : "Répétition"));
   });
-  out.push(mkDrill(unit, "mem", "memory", all, all));
+  var at = COURSE.sections.reduce(function (n, s) { return n + s.units.length; }, 0);
+  var g1 = ["memory", "fish", "spell"][at % 3];
+  if (g1 === "spell" && spellable(all).length < 4) g1 = "fish";
+  out.push(mkDrill(unit, "mem", g1, all, all));
   if (unit.sentences.length >= 4) out.push(mkDrill(unit, "ph", "phrases", all, all));
   out.push(mkDrill(unit, "li", "listen", all, all));
   var story = unit.lessons.filter(function (l) { return l.kind === "story"; })[0];
   if (story) { out.push(story); out.push(mkDrill(unit, "dlg", "dialogue", all, all)); }
   if (!first) { out.push(mkDrill(unit, "rc", "recall", [], [])); out.push(mkDrill(unit, "rs", "recallS", [], [])); }
-  out.push(mkDrill(unit, "ch", "chrono", all, all));
+  out.push(mkDrill(unit, "ch", at % 2 && nounsOf(all).length >= 5 ? "gender" : "chrono", all, all));
   if (unit.sentences.length >= 4) out.push(mkDrill(unit, "wr", "write", all, all));
   unit.lessons.forEach(function (l) { if (l.kind === "review") out.push(l); });
   out.push(mkDrill(unit, "m", "mastery", all, all));
@@ -195,8 +201,10 @@ function genDrill(l) {
     matchOf(shuffle(f.concat(older)));
     shuffle(f.concat(older)).forEach(function (w) { add((Math.random() < 0.4 && exArticle(w)) || exProduce(w, pools, 0), w); });
     f.slice(0, 5).forEach(function (w, i) { add(exProduce(w, pools, i % 2 ? 1 : 2), w); });
-  } else if (m === "memory") {
-    add({ type: "memory", words: shuffle(l.pool.filter(function (w) { return !isPattern(w); })).slice(0, 6) });
+  } else if (m === "gender") {
+    add({ type: "gender", words: l.pool });
+  } else if (m === "memory" || m === "fish" || m === "spell") {
+    add({ type: m, words: m === "memory" ? shuffle(l.pool.filter(function (w) { return !isPattern(w); })).slice(0, 6) : l.pool });
     shuffle(l.pool.slice()).slice(0, 6).forEach(function (w, i) { add(exProduce(w, pools, i % 2), w); });
   } else if (m === "phrases") {
     var ss = shuffle(u.sentences.slice()).slice(0, 10);
@@ -256,8 +264,8 @@ function genDialogue(u) {
 }
 function replyContext(ex, area) {
   if (ex.prev) {
-    area.appendChild(el('<div class="reply"><b>' + esc(ex.prev.speaker) + '</b><div class="speech">' + sayHtml(ex.prev.de) + "</div></div>"));
-    area.appendChild(el('<div class="reply-me">Tu joues <b>' + esc(ex.me) + "</b>. Réponds :</div>"));
+    area.appendChild(el('<div class="reply">' + faceHtml(ex.prev.speaker) + '<div class="rb"><b>' + esc(ex.prev.speaker) + '</b><div class="speech">' + sayHtml(ex.prev.de) + "</div></div></div>"));
+    area.appendChild(el('<div class="reply-me">' + faceHtml(ex.me) + '<span>Tu joues <b>' + esc(ex.me) + "</b>. Réponds :</span></div>"));
     if (state.settings.autoplay) setTimeout(function () { speak(ex.prev.de); }, 200);
   }
 }
@@ -351,8 +359,9 @@ function todayPlan() {
 function planHtml() {
   var p = todayPlan(), dots = "";
   for (var i = 0; i < PLAN_LESSONS; i++) dots += '<span class="pd' + (p.l > i ? " on" : "") + '">' + (p.l > i ? I.check : "") + "Leçon " + (i + 1) + "</span>";
-  return '<div class="plan"><b>' + (p.l >= PLAN_LESSONS && p.p ? "Journée complète, bravo !" : "Aujourd'hui") + '</b><div class="pds">' + dots +
-    '<button class="pd' + (p.p ? " on" : "") + '" data-planp>' + (p.p ? I.check : "") + "Pratique</button></div></div>";
+  var full = p.l >= PLAN_LESSONS && p.p;
+  return '<div class="plan"><b>' + (p.l >= PLAN_LESSONS && p.p ? (state.gift === dayKey() ? "Journée complète, bravo !" : "Ton coffre est prêt !") : "Aujourd'hui") + '</b><div class="pds">' + dots +
+    '<button class="pd' + (p.p ? " on" : "") + '" data-planp>' + (p.p ? I.check : "") + 'Un jeu</button><button class="gift' + (full && state.gift !== dayKey() ? " ready" : "") + '" data-gift' + (full && state.gift !== dayKey() ? "" : " disabled") + ' aria-label="Coffre du jour">' + chestSvg() + "</button></div></div>";
 }
 function endEstimate() {
   var left = COURSE.lessons.filter(function (l) { return !isDone(l); }).length;
