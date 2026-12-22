@@ -1,17 +1,17 @@
 const fs=require('fs'),vm=require('vm'),path=require('path');
-const OLD='/home/user/repo/content/',OUT='/root/newcontent/';
+const OLD=__dirname+'/../v1/',OUT=__dirname+'/../../content/';
 let seed=7;const rnd=()=>(seed=(seed*1103515245+12345)&0x7fffffff)/0x7fffffff;
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const load=f=>{const c={window:{}};vm.createContext(c);vm.runInContext(fs.readFileSync(f,'utf8'),c);return c.window.COURSE_UNITS};
 const lc=s=>String(s).toLowerCase().replace(/[^\p{L}\p{N}\s]/gu,' ').replace(/\s+/g,' ').trim(),tok=s=>lc(s).split(' ').filter(Boolean);
 const words=s=>s.replace(/[.,!?…„“:;]/g,'').split(/\s+/).filter(Boolean);
-const V={};for(let i=1;i<=14;i++)for(const u of load('/root/a1old/a1-u'+String(i).padStart(2,'0')+'.js'))for(const w of u.vocab)V[w.de]??=w;
+const V={};for(let i=1;i<=14;i++)for(const u of load(OLD+'a1-u'+String(i).padStart(2,'0')+'.js'))for(const w of u.vocab)V[w.de]??=w;
 const FIXEN={'mein / meine':'my','dein / deine':'your','die Frau':'the woman','der Mann':'the man','das Bad':'the bathroom'};
 const FAM=['bin bist ist sind','komme kommst kommt','wohne wohnst wohnt','spreche sprichst spricht','habe hast hat','esse isst essen','trinke trinkst trinkt','möchte möchtest möchten','nehme nimmst nimmt','arbeite arbeitest arbeitet','lerne lernst lernt','stehe stehst steht','dusche duschst duscht','gehe gehst geht','koche kochst kocht','schlafe schläfst schläft','mache machst macht','kaufe kaufst kauft','sehe siehst sieht','fahre fährst fährt','brauche brauchst braucht','spiele spielst spielt','höre hörst hört','lese liest lesen','kann kannst können','will willst wollen','trage trägst trägt','muss musst müssen','soll sollst sollen','darf darfst dürfen','mein meine meinen','ein eine einen','kein keine keinen'].map(s=>s.split(' '));
 const NAMES=tok('Restaurant Luc Lena Paul Paula Kartoffel Weber Helga Anna Berlin Lyon Siemens Chrzanowski Lucs Lenas Pauls Omas Miau Bonjour Opa Foto Yoga Euro');
 // harmless words met only inside stories, always with their translation next to them
 const PASSIVE=tok('sagt nie auch dort da nichts warten man für jedes aber schöner schöne Tag Tage Kinder Bananen Sprachen Österreich Studentin von ihn er viel große nicht den dem der die das ein eine einen es sie ihr ihre Ihnen');
-const txt=['p1','p2','p3','p4'].map(f=>fs.readFileSync('/root/a1src/'+f+'.txt','utf8')).join('\n').split('\n').filter(Boolean);
+const txt=['p1','p2','p3','p4'].map(f=>fs.readFileSync(__dirname+'/'+f+'.txt','utf8')).join('\n').split('\n').filter(Boolean);
 const units=[];let u;
 for(const l of txt){const k=l[0],r=l.slice(1).trim();
  if(k==='#'){const[t,d]=r.split(' | ');u={t,d,G:[],W:[],X:[],S:[],R:[],O:null,Q:[],L:[]};units.push(u)}

@@ -24,4 +24,4 @@ Ouvrir `index.html` dans un navigateur, ou servir le dossier : `python3 -m http.
 
 ## Modifier
 
-- Contenu A1 : `tools/a1/*.txt`, puis `compile.js`. Interface : `tools/ui/src`, puis `build.js`. Les chemins en tête des deux scripts sont à adapter.
+- Contenu A1 : `tools/a1/*.txt`, puis `compile.js`. Interface : `tools/ui/src`, puis `build.js`. `tools/v1` garde les anciennes unités, qui servent de source.
